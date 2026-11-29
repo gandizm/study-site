@@ -14,8 +14,12 @@ manifest = json.loads((parts / 'manifest.json').read_text())
 assert max(p.stat().st_size for p in parts.iterdir() if p.is_file()) < 100000
 verified = module.read_verified(parts)
 assert len(verified) == 2
-assert len(dict(verified)['site/em-week1011-homework.html']) > 1000000
-assert dict(verified)['site/em-week1011-homework.html'].count(b'data-tex=') > 250
+lesson = dict(verified)['site/em-week1011-homework.html']
+copy = dict(verified)['site/em-week1011-answers.html']
+assert lesson.count(b'class="em-foundations"') == 6
+assert b'class="em-foundations"' not in copy
+assert copy.count(b'<section class="em-answer"') == 6
+assert lesson.count(b'data-tex=') > copy.count(b'data-tex=') > 0
 with tempfile.TemporaryDirectory() as temp:
     root = Path(temp)
     module.assemble(root, parts)

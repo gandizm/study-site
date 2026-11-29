@@ -1,2 +1,14 @@
 /* Familiar homework layout with six-question navigation. */
 .em-roadmap{grid-template-columns:repeat(3,minmax(0,1fr))}.em-roadmap span{font-size:15px}.em-label{font-size:14px}.hw-hero .source-note{font-size:15px}.em-body{overflow-wrap:anywhere}.em-body .hw-math{overflow-wrap:normal}.em-answer h2{font-size:23px}.em-source img{max-height:540px}.em-answer-only .em-answer{background:white}.em-answer-only .hw-tools{margin-bottom:24px}.em-answer-only .em-section{margin-bottom:36px}.em-note{border-left:3px solid #317078;padding:8px 16px;margin:20px 0;background:#edf7f6}.em-body figure img{max-width:100%}.em-ppt-links a:focus-visible,.em-roadmap a:focus-visible{outline:3px solid #318c95;outline-offset:4px}@media(max-width:850px){.em-roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.em-roadmap{grid-template-columns:1fr}.em-source img{max-height:none}}@media print{.em-source,.em-ppt-links,.hw-tools{display:none!important}.em-answer-only .em-section:first-child{break-before:auto}.em-note{background:white}}
+
+/* Separate the first-pass lesson from the printable worked answer. */
+.em-foundations{padding:16px 18px;background:#eff9f7;border:1px solid #b8dfd7;border-radius:12px;margin:20px 0 16px}
+.em-foundations h3{margin:0 0 10px;color:#125650;font-size:1.22rem}
+.em-foundations p:last-child,.em-foundations ol:last-child{margin-bottom:0}
+.em-ppt-links .em-main-link{background:#18595c;color:white;border-color:#18595c}
+.em-copy-link{margin:12px 0 4px;font-weight:650;scroll-margin-top:5rem}
+.em-copy-link a,.em-answer-only .em-section > p a{color:#165f62;text-underline-offset:3px}
+.em-answer-only .em-answer{margin-top:12px}
+.em-answer-only .em-section > p{font-size:1rem;margin:10px 0 0}
+@media(max-width:550px){.em-foundations{padding:14px}}
+@media print{.em-copy-link,.em-answer-only .em-section > p,.em-answer-only .em-roadmap{display:none!important}.em-foundations{background:white;border-color:#999}}

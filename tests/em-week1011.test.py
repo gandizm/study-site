@@ -18,7 +18,22 @@ for f in ['em-week1011-homework.html','em-week1011-answers.html']:
  t=(S/f).read_text();p=Page(t)
  assert all(q in p.ids and q+'-answer' in p.ids for q in IDS)
  assert len(p.ids)==len(set(p.ids)),f
- assert len(p.math)==(375 if f.endswith('homework.html') else 84) and p.svg>=len(p.math)
+ assert p.svg>=len(p.math)>0
+ learning=f.endswith('homework.html')
+ articles=dict(re.findall(r'<article class="em-section" id="(q\d+)">(.*?)</article>',t,re.S))
+ assert list(articles)==IDS
+ for q,section in articles.items():
+  assert section.count('data-tex=')>=3, (f,q,'missing equations')
+  has_foundation='class="em-foundations"' in section
+  has_answer='class="em-answer"' in section
+  if learning:
+   assert has_foundation and not has_answer, (f,q,'learning and copy not separated')
+   assert section.count('<summary>方法一')==1 and section.count('<summary>方法二')==1, (f,q,'missing two methods')
+   assert f'em-week1011-answers.html#{q}' in section
+   assert 'data-tex=' in section.split('class="em-foundations"',1)[1].split('</section>',1)[0]
+  else:
+   assert has_answer and not has_foundation and '<details' not in section, (f,q,'teaching in copy view')
+   assert f'em-week1011-homework.html#{q}' in section
  assert all(a['role']=='math' and a['aria-label']==a['data-tex'] for a in p.math)
  assert not any(w in t for w in ['EMMATHPLACEHOLDER','data-mml-node="merror"','/tmp/','/workspace/','localhost','chatgpt.com/api/library','drive.google.com'])
  assert not any(re.search(r'^\s*#{1,6} |\*\*',v) for v in p.text)
