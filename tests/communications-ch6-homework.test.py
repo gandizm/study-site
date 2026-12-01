@@ -24,13 +24,19 @@ def checkpage(name,short):
     refs=[a.get('href') for t,a in r.tags if t=='a']
     for anchor in targets: assert other+'#'+anchor in refs and '#'+anchor in refs
     assert not any(h.lower().startswith(('https:','http:','//')) for h in refs if h)
-    images=[a for t,a in r.tags if t=='img']; assert len(images)==(2 if short else 6)
+    images=[a for t,a in r.tags if t=='img']; assert len(images)==(2 if short else 7)
     for a in images:
         assert a['alt'] and (site/a['src']).exists()
         svg=ET.parse(site/a['src']).getroot()
         assert svg.tag.split('}')[-1]=='svg' and 'viewBox'in svg.attrib
         assert '<script' not in (site/a['src']).read_text().lower()
-    if not short: assert sum(t=='summary' and not a for t,a in r.tags)>=6
+    assert '码元' in s and '6.7.1' in s
+    assert ('平移叠加' if short else '切开、平移、叠加') in s
+    if short:
+        assert '3.01573' in s and 'Q^{-1}' not in s
+    else:
+        assert sum(t=='summary' and not a for t,a in r.tags)>=6
+        assert 'eyes-input.svg' in s and '标准正态表' in s
     assert 'referenceserver' not in s and 'drive.google.com' not in s
 checkpage('communications-ch6-homework.html',False);checkpage('communications-ch6-answers.html',True)
 # Q1. Reversibility of differential coding; groups preserve the total duration.
@@ -43,7 +49,11 @@ sinc=lambda x: sin(pi*x)/(pi*x) if x else 1.
 assert abs(sinc(.5)**2-4/pi**2)<1e-14 and abs(sinc(1))<1e-14
 for n in [1,2,3]:
     assert max(abs(sinc(2*n)**2),abs(sinc(2*n)),abs(sinc(n)**2))<1e-13
-for w in [0,.1,.5,.9,1]:assert abs((1-w)+w-1)<1e-14
+def tri(f,width): return max(0,1-abs(f)/width)
+for w in [F(0),F(1,4),F(2,5)]:
+    assert sum(tri(w+i,2) for i in range(-3,4))==2
+    assert sum(tri(w+i,1) for i in range(-3,4))==1
+assert sum(tri(F(1,2)+2*i,1) for i in range(-3,4))==F(1,2)
 # Q15. Tail vs inverse target and Q17 geometry for both sweep windows.
 Q=lambda z: erfc(z/sqrt(2))/2
 assert abs(Q(2.5)-.0062096653)<1e-9 and Q(1.70/.4)>1e-5>Q(1.706/.4)

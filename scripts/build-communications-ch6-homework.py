@@ -33,7 +33,8 @@ def qcard(q,short):
     if short:
         body=md(q['short'])+(fig(q) if q['paperFigure'] else '')
     else:
-        body=fig(q)+md(q['lesson'])+f'<div class="check6"><strong>自测</strong>　{basic(q["check"])}<details><summary>看答案和理由</summary><p>{basic(q["reveal"])}</p></details></div>'
+        extra=q.get('extraFigure')
+        body=(fig(dict(extra,title=q['title'])) if extra else '')+fig(q)+md(q['lesson'])+f'<div class="check6"><strong>自测</strong>　{basic(q["check"])}<details><summary>看答案和理由</summary><p>{basic(q["reveal"])}</p></details></div>'
     label='这道题怎么想' if short else '看本题简洁手写版'
     return (f'<article class="qcard" id="{anchor}" aria-labelledby="{anchor}-title">'
             f'<span class="qtag">6.10.{n} · {attr(q["tag"])}</span><h2 id="{anchor}-title">{basic(q["title"])}</h2>'
