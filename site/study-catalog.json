@@ -189,6 +189,25 @@
           "url": "em-week1011-answers.txt"
         }
       ]
+    },
+    {
+      "subject": "communications",
+      "title": "第六章 · 数字基带传输六题",
+      "url": "communications-ch6-homework.html",
+      "published_on": "2026-12-01",
+      "description": "6.10.1、7、10、15、17、18：六码型作图、奈奎斯特判据、单极性误码率、眼图和三抽头均衡。简洁手写版与逐题辅导分开。",
+      "action": "打开逐题辅导",
+      "links": [
+        {
+          "label": "简洁手写版 / 打印",
+          "url": "communications-ch6-answers.html"
+        },
+        {
+          "label": "纯文字答案",
+          "url": "communications-ch6-answers.txt"
+        }
+      ]
     }
   ]
 }
+

@@ -114,9 +114,28 @@ def simplify_old_navigation(text):
         return block.replace('<nav', '<nav aria-label="本课阅读工具"', 1)
     return re.sub(r'<nav\b[^>]*>.*?</nav>', change, text, flags=re.S)
 
+def chapter6_homework_crosslinks(text):
+    """Put each practice link inside its matching lesson, also for old rendered copies."""
+    text = re.sub(r'<!-- ch6-practice:start -->.*?<!-- ch6-practice:end -->', '', text, flags=re.S)
+    text = text.replace('作业页应单独核对后再解答。', '本次六道作业已按这版教材的题目和图号另作解答。')
+    groups = {'00':[], '01':[1], '03':[7,10], '06':[15], '07':[17], '08':[18], '09':[]}
+    for suffix, nums in groups.items():
+        title = '本节配套作业' if nums else '本章配套作业'
+        target = 'communications-ch6-homework.html'
+        links = (' · '.join(f'<a href="{target}#q{n}">6.10.{n} 详解</a>' for n in nums)
+                 if nums else f'<a href="{target}">第六章六题辅导</a>')
+        hand = 'communications-ch6-answers.html' + (f'#q{nums[0]}' if nums else '')
+        box = ('<!-- ch6-practice:start --><p class="start-note"><strong>'+title+'</strong>：'+links
+               + f' · <a href="{hand}">简洁手写版</a></p><!-- ch6-practice:end -->')
+        outer = r'(<article\b[^>]*\bid="ch6-' + suffix + r'"[^>]*>\s*<header\b[^>]*>.*?</header>)'
+        text, count = re.subn(outer, lambda m: m.group(1) + box, text, count=1, flags=re.S)
+        if count != 1: raise ValueError('Missing communications unit ch6-' + suffix)
+    return text
+
 def install(path):
     rel = path.relative_to(SITE)
     text = path.read_text()
+    if rel.as_posix() == 'communications-course-redraw.html': text = chapter6_homework_crosslinks(text)
     # Two legacy information pages rely on HTML's implicit head/body elements.
     if not re.search(r'<body\b', text):
         text = re.sub(r'(<html\b[^>]*>)', r'\1<head>', text, count=1)
@@ -152,3 +171,4 @@ if __name__ == '__main__':
         if not is_preview(path.relative_to(SITE)):
             install(path); count += 1
     print(f'Rendered two homepages, {len(SUBJECTS)} subject homework sections and {count} subject-only navigation bars.')
+

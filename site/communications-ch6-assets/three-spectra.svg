@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 535" role="img" aria-label="三种数字基带传输特性的谱形与单边带宽对照">
+<rect x="1" y="1" width="498" height="533" rx="18" fill="#f8fafc" stroke="#dbe4ef"/>
+<style>text{font-family:system-ui,'Microsoft YaHei',sans-serif;font-size:20px;fill:#1b2b42} .sub{font-size:18px;fill:#3e526c} .name{font-weight:700} .line{fill:none;stroke:#657c95;stroke-width:1.5} .grid{fill:none;stroke:#b9cbdc;stroke-dasharray:5 5} .wave{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}</style>
+<defs><g id="axis"><path class="grid" d="M75 34H435 M165 34V100 M255 34V100 M345 34V100"/><path class="line" d="M58 100H461l-8-4m8 4-8 4 M75 96v8m90-8v8m90-8v8m90-8v8m90-8v8"/><text class="sub" x="42" y="40">1</text><g class="sub" text-anchor="middle"><text x="75" y="124">−2</text><text x="165" y="124">−1</text><text x="255" y="124">0</text><text x="345" y="124">1</text><text x="435" y="124">2</text></g></g></defs>
+<text x="24" y="35" class="name">三种频谱，用同一把尺量带宽</text><text x="24" y="62" class="sub">横轴 f（kHz）＝ω/(2π)，纵轴 H(ω)</text>
+<g transform="translate(0 77)"><text x="24" y="21" class="name">(a) 宽三角</text><text x="475" y="21" text-anchor="end">单边带宽 2 kHz</text><use href="#axis"/><path class="wave" d="M61 100H75L255 34L435 100H450" stroke="#3277c6"/></g>
+<g transform="translate(0 222)"><text x="24" y="21" class="name">(b) 矩形</text><text x="475" y="21" text-anchor="end">单边带宽 1 kHz</text><use href="#axis"/><path class="wave" d="M61 100H165V34H345V100H450" stroke="#7350aa"/></g>
+<g transform="translate(0 367)"><rect x="12" y="-5" width="476" height="148" rx="11" fill="#e5f5ef"/><text x="24" y="21" class="name">(c) 窄三角 · 选它</text><text x="475" y="21" text-anchor="end">单边带宽 1 kHz</text><use href="#axis"/><path class="wave" d="M61 100H165L255 34L345 100H450" stroke="#137c61"/></g>
+</svg>
+
