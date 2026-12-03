@@ -1,0 +1,976 @@
+% !TeX program = xelatex
+% 仅生成此可编辑源文件；打印 PDF 待本人审定后另行制作。
+
+\documentclass[UTF8,11pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=17mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor,hyperref,needspace}
+\hypersetup{hidelinks,unicode=true}
+\setlength{\parindent}{0pt}\setlength{\parskip}{1.8pt}
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+\newcommand{\emvec}[1]{\mathord{\mkern1.15mu\overline{\mkern-1.15mu#1\mkern-.2mu}\mkern.2mu}}
+\newcommand{\emunit}[1]{\hat{#1}}
+\newcommand{\emdiff}[1]{\overline{\mathrm d #1}}
+\newsavebox{\EqBox}
+\newcommand{\EqFit}[1]{\par\begingroup\sbox{\EqBox}{$\displaystyle #1$}\noindent\ifdim\wd\EqBox>\dimexpr\linewidth-2pt\relax\resizebox{\dimexpr\linewidth-2pt\relax}{!}{\usebox{\EqBox}}\else\usebox{\EqBox}\fi\par\endgroup}
+\begin{document}
+\begin{center}{\LARGE\bfseries 电磁场与电磁波：彩底公式背诵册}\\[2pt]{\small 按课件原页整理 · 审阅稿}\end{center}
+
+本稿收录 260 张公式卡，其中 233 张为绿底。已核对 330/330 张现有课件原页。\par
+第 4 章未获原课件，不能据此判断有无标注。\par
+每条保留底色名、原页号和原页链接；表格及并列式可合并为一张。带横线的是矢量、带尖帽的是单位矢量。每页的适用条件是学习提示，不代表课件的逐字转录。\par
+\section*{第 1 章 · 矢量分析}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{矢量的直角坐标分解}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p02}{原 PPT 第 2 页}}\par
+\EqFit{\emvec{A}=\emunit{x}A_x+\emunit{y}A_y+\emunit{z}A_z}
+{\small 适用／易错：三条单位轴相互垂直；分量是带正负号的投影。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿给定矢量的单位方向}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p02}{原 PPT 第 2 页}}\par
+\EqFit{\begin{aligned}\emunit{A}&=\frac{\emvec{A}}{A}=\emunit{x}\frac{A_x}{A}+\emunit{y}\frac{A_y}{A}+\emunit{z}\frac{A_z}{A}\\&=\emunit{x}\cos\alpha+\emunit{y}\cos\beta+\emunit{z}\cos\gamma\end{aligned}}
+{\small 适用／易错：A 是矢量的模，A\ensuremath{\ne}0；三个角分别是与正 x、y、z 轴的夹角。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两矢量点乘}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emvec{A}\cdot\emvec{B}=AB\cos\alpha_{AB}}
+{\small 适用／易错：A、B 是模长，两矢量夹角取 0 至 \ensuremath{\pi}；结果是标量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{点乘的直角坐标分量式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emvec{A}\cdot\emvec{B}=A_xB_x+A_yB_y+A_zB_z}
+{\small 适用／易错：使用同一组正交单位基矢。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{正交单位基矢的点积}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emunit{x}_i\cdot\emunit{x}_j=\begin{cases}1,&i=j\\0,&i\ne j\end{cases}}
+{\small 适用／易错：同一组正交归一基中，同一根正向轴点乘得 1，不同轴得 0；不能把反向平行的向量也判为 1。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两矢量叉乘}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p04}{原 PPT 第 4 页}}\par
+\EqFit{\emvec{A}\times\emvec{B}=\emunit{n}AB\sin\alpha_{AB}}
+{\small 适用／易错：按从 A 转向 B 的右手法则确定法向；交换顺序，符号相反。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{正交单位基矢的叉积}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p04}{原 PPT 第 4 页}}\par
+\EqFit{\emunit{x}_i\times\emunit{x}_j=\begin{cases}0,&i=j\\\emunit{n},&i\ne j\end{cases}}
+{\small 适用／易错：不同轴的结果沿右手法向；换序后法向反转。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{叉积的展开与行列式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p04}{原 PPT 第 4 页}}\par
+\EqFit{\begin{aligned}\emvec{A}\times\emvec{B}&=(\emunit{x}A_x+\emunit{y}A_y+\emunit{z}A_z)\times(\emunit{x}B_x+\emunit{y}B_y+\emunit{z}B_z)\\&=\emunit{x}(A_yB_z-A_zB_y)+\emunit{y}(A_zB_x-A_xB_z)+\emunit{z}(A_xB_y-A_yB_x)\\&=\begin{vmatrix}\emunit{x}&\emunit{y}&\emunit{z}\\ A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}\end{aligned}}
+{\small 适用／易错：右手直角坐标系；展开时留意 y 分量的符号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标量三重积的循环置换}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{\emvec{A}\cdot(\emvec{B}\times\emvec{C})=\emvec{B}\cdot(\emvec{C}\times\emvec{A})=\emvec{C}\cdot(\emvec{A}\times\emvec{B})}
+{\small 适用／易错：循环调换 A、B、C 不改数值；只交换其中两个会变号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{矢量三重积}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{\emvec{A}\times(\emvec{B}\times\emvec{C})=\emvec{B}(\emvec{A}\cdot\emvec{C})-\emvec{C}(\emvec{A}\cdot\emvec{B})}
+{\small 适用／易错：括号不能任意移动；结果是 B、C 两个矢量的线性组合。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{穿过曲面的通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p06}{原 PPT 第 6 页}}\par
+\EqFit{\Psi=\int_S\emvec{A}\cdot\emdiff{s}=\int_S\emvec{A}\cdot\emunit{n}\,\mathrm ds}
+{\small 适用／易错：开曲面先指定正法向；闭曲面通常取外法向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{散度的通量定义}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p07}{原 PPT 第 7 页}}\par
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\int_S\emvec{A}\cdot\emdiff{s}}{\Delta V}}
+{\small 适用／易错：S 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{一对相对侧面的净通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p08}{原 PPT 第 8 页}}\par
+\EqFit{\Delta\Psi_{rl}=\Delta\Psi_r+\Delta\Psi_l=\frac{\partial A_y}{\partial y}\,\Delta x\,\Delta y\,\Delta z+\cdots}
+{\small 适用／易错：长方体的这两面垂直 y 轴且法向相反；省略项为高阶小量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{散度的算符记号}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\nabla\cdot\emvec{A}}
+{\small 适用／易错：结果是标量，不是矢量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{从闭面通量到散度分量式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+{\small 适用／易错：场可微；分量式在直角坐标系下使用。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{直角坐标中的哈密顿算符}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{\nabla=\emunit{x}\frac{\partial}{\partial x}+\emunit{y}\frac{\partial}{\partial y}+\emunit{z}\frac{\partial}{\partial z}}
+{\small 适用／易错：它是作用在后方函数或场上的微分算符。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{散度定理}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{\int_V\nabla\cdot\emvec{A}\,\mathrm dv=\oint_S\emvec{A}\cdot\emdiff{s}}
+{\small 适用／易错：S 是 V 的闭合边界，取外法向；普通形式要求场在域内足够光滑。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标量乘矢量的散度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{\nabla\cdot(\phi\emvec{A})=\phi\,\nabla\cdot\emvec{A}+\emvec{A}\cdot\nabla\phi}
+{\small 适用／易错：\ensuremath{\varphi} 是可微标量，A 是可微矢量场；结果是标量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{梯度的直角坐标展开}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{\nabla\phi=\left(\emunit{x}\frac{\partial}{\partial x}+\emunit{y}\frac{\partial}{\partial y}+\emunit{z}\frac{\partial}{\partial z}\right)\phi=\emunit{x}\frac{\partial\phi}{\partial x}+\emunit{y}\frac{\partial\phi}{\partial y}+\emunit{z}\frac{\partial\phi}{\partial z}}
+{\small 适用／易错：\ensuremath{\varphi} 是可微标量场；梯度是矢量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿闭合曲线的环量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p14}{原 PPT 第 14 页}}\par
+\EqFit{\Gamma=\oint_l\emvec{A}\cdot\emdiff{l}}
+{\small 适用／易错：先选绕行正向；反向积分，环量反号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{旋度的环量密度定义}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{\operatorname{curl}\emvec{A}=\emunit{n}\lim_{\Delta s\to0}\frac{\left[\oint_l\emvec{A}\cdot\emdiff{l}\right]_{\max}}{\Delta s}}
+{\small 适用／易错：对经过该点的面元取向寻找最大环量密度，其正法向即旋度方向；绕行与法向按右手关系相配。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{旋度的直角坐标分量式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\begin{aligned}\operatorname{curl}\emvec{A}={}&\emunit{x}\left(\frac{\partial A_z}{\partial y}-\frac{\partial A_y}{\partial z}\right)+\emunit{y}\left(\frac{\partial A_x}{\partial z}-\frac{\partial A_z}{\partial x}\right)\\&+\emunit{z}\left(\frac{\partial A_y}{\partial x}-\frac{\partial A_x}{\partial y}\right)\end{aligned}}
+{\small 适用／易错：三个分量都是横向偏导之差；按 x、y、z 顺序循环。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{旋度的直角坐标行列式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\nabla\times\emvec{A}=\begin{vmatrix}\emunit{x}&\emunit{y}&\emunit{z}\\\partial/\partial x&\partial/\partial y&\partial/\partial z\\A_x&A_y&A_z\end{vmatrix}}
+{\small 适用／易错：仅适用于直角坐标；第二行偏导作用在第三行分量上。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{旋度的算符记号}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\operatorname{curl}\emvec{A}=\nabla\times\emvec{A}}
+{\small 适用／易错：结果是矢量；叉乘符号不是点乘。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标量乘矢量的旋度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\nabla\times(\phi\emvec{A})=\phi(\nabla\times\emvec{A})+(\nabla\phi)\times\emvec{A}}
+{\small 适用／易错：第二项先写梯度再叉乘 A；对调会变号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两矢量叉积的散度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\nabla\cdot(\emvec{A}\times\emvec{B})=\emvec{B}\cdot(\nabla\times\emvec{A})-\emvec{A}\cdot(\nabla\times\emvec{B})}
+{\small 适用／易错：A、B 为可微矢量场；结果为标量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{旋度的散度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\nabla\cdot(\nabla\times\emvec{A})=0}
+{\small 适用／易错：混合二阶偏导可交换时成立。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{双重旋度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\nabla\times(\nabla\times\emvec{A})=\nabla(\nabla\cdot\emvec{A})-\nabla^2\emvec{A}}
+{\small 适用／易错：要求相应二阶导数存在；后一项是矢量拉普拉斯算符。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{斯托克斯定理}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p18}{原 PPT 第 18 页}}\par
+\EqFit{\int_S(\nabla\times\emvec{A})\cdot\emdiff{s}=\oint_l\emvec{A}\cdot\emdiff{l}}
+{\small 适用／易错：l 为 S 的正向边界，法向和绕行方向按右手关系确定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{面积矢量参与的标量三重积}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p20}{原 PPT 第 20 页}}\par
+\EqFit{(\emvec{C}\times\emvec{A})\cdot\emdiff{s}=\emdiff{s}\cdot(\emvec{C}\times\emvec{A})=\emvec{C}\cdot(\emvec{A}\times\emdiff{s})}
+{\small 适用／易错：点乘结果为标量；适用于该页由散度定理推导矢量积分恒等式的换序步骤。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{比较表：散度的定义与分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{\nabla\cdot\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+{\small 适用／易错：S 取闭合外法面；散度衡量单位体积的净通出量，是标量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{比较表：旋度的定义与分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{\begin{aligned}\nabla\times\emvec{A}&=\emunit{n}\lim_{\Delta s\to0}\frac{\left[\oint_l\emvec{A}\cdot\emdiff{l}\right]_{\max}}{\Delta s}\\&=\emunit{x}\!\left(\frac{\partial A_z}{\partial y}-\frac{\partial A_y}{\partial z}\right)+\emunit{y}\!\left(\frac{\partial A_x}{\partial z}-\frac{\partial A_z}{\partial x}\right)+\emunit{z}\!\left(\frac{\partial A_y}{\partial x}-\frac{\partial A_x}{\partial y}\right)\end{aligned}}
+{\small 适用／易错：旋度指向最大环量密度对应的正法向；分量写法取直角坐标。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿指定方向的导数：链式法则}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p23}{原 PPT 第 23 页}}\par
+\EqFit{\frac{\partial\phi}{\partial l}=\frac{\partial\phi}{\partial x}\frac{\partial x}{\partial l}+\frac{\partial\phi}{\partial y}\frac{\partial y}{\partial l}+\frac{\partial\phi}{\partial z}\frac{\partial z}{\partial l}=\frac{\partial\phi}{\partial x}\cos\alpha+\frac{\partial\phi}{\partial y}\cos\beta+\frac{\partial\phi}{\partial z}\cos\gamma}
+{\small 适用／易错：l 为沿指定单位方向的长度；三个余弦分别是该方向在正 x、y、z 轴上的投影。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{方向导数是梯度的投影}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p23}{原 PPT 第 23 页}}\par
+\EqFit{\frac{\partial\phi}{\partial l}=\nabla\phi\cdot\emunit{l}=|\nabla\phi|\cos\angle(\nabla\phi,\emunit{l})}
+{\small 适用／易错：方向矢量必须归一化，否则得到的不是单位长度上的变化率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{方向导数中用到的梯度展开}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p23}{原 PPT 第 23 页}}\par
+\EqFit{\nabla\phi=\left(\emunit{x}\frac{\partial}{\partial x}+\emunit{y}\frac{\partial}{\partial y}+\emunit{z}\frac{\partial}{\partial z}\right)\phi=\emunit{x}\frac{\partial\phi}{\partial x}+\emunit{y}\frac{\partial\phi}{\partial y}+\emunit{z}\frac{\partial\phi}{\partial z}}
+{\small 适用／易错：该式在本页为黄底；与绿底的方向导数结论分开标注。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{梯度的定义记号与分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p24}{原 PPT 第 24 页}}\par
+\EqFit{\operatorname{grad}\phi=\nabla\phi=\emunit{x}\frac{\partial\phi}{\partial x}+\emunit{y}\frac{\partial\phi}{\partial y}+\emunit{z}\frac{\partial\phi}{\partial z}}
+{\small 适用／易错：在梯度非零点，梯度方向为标量场增长最快的方向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{等值面方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\phi(x,y,z)=\mathrm{const}}
+{\small 适用／易错：同一等值面上场值相同；在梯度非零处，梯度垂直于等值面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两个标量乘积的梯度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla(\phi\psi)=\phi\nabla\psi+\psi\nabla\phi}
+{\small 适用／易错：\ensuremath{\varphi}、\ensuremath{\psi} 均为可微标量场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两个标量商的梯度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla\!\left(\frac{\phi}{\psi}\right)=\frac{\psi\nabla\phi-\phi\nabla\psi}{\psi^2}}
+{\small 适用／易错：\ensuremath{\varphi}、\ensuremath{\psi} 可微且 \ensuremath{\psi}\ensuremath{\ne}0；分子减号顺序不能颠倒。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{复合函数的梯度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla f(\phi)=f'(\phi)\nabla\phi}
+{\small 适用／易错：一元函数 f 与标量场 \ensuremath{\varphi} 可微。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{梯度的旋度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla\times\nabla\phi=0}
+{\small 适用／易错：混合二阶偏导可交换时成立。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{梯度的散度与标量拉普拉斯}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla\cdot\nabla\phi=\nabla^2\phi=\frac{\partial^2\phi}{\partial x^2}+\frac{\partial^2\phi}{\partial y^2}+\frac{\partial^2\phi}{\partial z^2}}
+{\small 适用／易错：最后一项为直角坐标下三个纯二阶偏导之和。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{格林第一恒等式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\begin{aligned}\int_V(\phi\nabla^2\psi+\nabla\psi\cdot\nabla\phi)\,\mathrm dv&=\oint_S(\phi\nabla\psi)\cdot\emunit{n}\,\mathrm ds\\&=\oint_S\phi\,\frac{\partial\psi}{\partial n}\,\mathrm ds\end{aligned}}
+{\small 适用／易错：S=\ensuremath{\partial}V 取外法向；\ensuremath{\varphi}、\ensuremath{\psi} 具有所需导数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{格林第二恒等式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\int_V(\phi\nabla^2\psi-\psi\nabla^2\phi)\,\mathrm dv=\oint_S\left(\phi\frac{\partial\psi}{\partial n}-\psi\frac{\partial\phi}{\partial n}\right)\mathrm ds}
+{\small 适用／易错：交换 \ensuremath{\varphi}、\ensuremath{\psi} 后用第一恒等式相减；法向导数均取外法向。标量与拉普拉斯项相乘，不是点积。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小结：直角坐标的梯度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\operatorname{grad}\phi=\nabla\phi=\emunit{x}\frac{\partial\phi}{\partial x}+\emunit{y}\frac{\partial\phi}{\partial y}+\emunit{z}\frac{\partial\phi}{\partial z}}
+{\small 适用／易错：梯度作用于标量，结果是矢量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小结：散度与净通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\nabla\cdot\emvec{A}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+{\small 适用／易错：闭面取外法向；最后一式限直角坐标。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小结：旋度与环量密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\operatorname{curl}\emvec{A}=\emunit{n}\lim_{\Delta s\to0}\frac{\left[\oint_l\emvec{A}\cdot\emdiff{l}\right]_{\max}}{\Delta s}=\nabla\times\emvec{A}=\begin{vmatrix}\emunit{x}&\emunit{y}&\emunit{z}\\\partial/\partial x&\partial/\partial y&\partial/\partial z\\A_x&A_y&A_z\end{vmatrix}}
+{\small 适用／易错：l 正向依右手法则；行列式写法限直角坐标。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标的矢量分解}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p32}{原 PPT 第 32 页}}\par
+\EqFit{\emvec{A}=\emunit{\rho}A_\rho+\emunit{\varphi}A_\varphi+\emunit{z}A_z}
+{\small 适用／易错：\ensuremath{\rho} 是到 z 轴的距离；两条水平基矢随方位角改变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标的三个长度元}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p32}{原 PPT 第 32 页}}\par
+\EqFit{\mathrm dl_\rho=\mathrm d\rho,\quad\mathrm dl_\varphi=\rho\,\mathrm d\varphi,\quad\mathrm dl_z=\mathrm dz}
+{\small 适用／易错：角度用弧度；方位角乘半径才是弧长。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标的体积元}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p33}{原 PPT 第 33 页}}\par
+\EqFit{\mathrm dv=\mathrm dl_\rho\,\mathrm dl_\varphi\,\mathrm dl_z=\rho\,\mathrm d\rho\,\mathrm d\varphi\,\mathrm dz}
+{\small 适用／易错：三个相互垂直的局部长度相乘。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标的矢量分解}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\emvec{A}=\emunit{r}A_r+\emunit{\theta}A_\theta+\emunit{\varphi}A_\varphi}
+{\small 适用／易错：\ensuremath{\theta} 自正 z 轴量起，\ensuremath{\varphi} 为方位角；基矢随位置变化。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标的三个长度元}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\mathrm dl_r=\mathrm dr,\quad\mathrm dl_\theta=r\,\mathrm d\theta,\quad\mathrm dl_\varphi=r\sin\theta\,\mathrm d\varphi}
+{\small 适用／易错：角度用弧度；方位方向的转动半径是 r sin\ensuremath{\theta}，而非 r。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标的体积元}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p35}{原 PPT 第 35 页}}\par
+\EqFit{\mathrm dv=\mathrm dl_r\,\mathrm dl_\theta\,\mathrm dl_\varphi=r^2\sin\theta\,\mathrm dr\,\mathrm d\theta\,\mathrm d\varphi}
+{\small 适用／易错：极角自正 z 轴量起；不要漏掉 sin\ensuremath{\theta}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{三种坐标转换：绿底示意图中的投影}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p36}{原 PPT 第 36 页}}\par
+\EqFit{z=r\cos\theta,\quad x=\rho\cos\varphi,\quad y=\rho\sin\varphi}
+{\small 适用／易错：此处是绿底图中直接印出的三条等式；右边白底公式组不算额外彩底公式。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{方向余弦表：柱坐标基相对于直角坐标基}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p37}{原 PPT 第 37 页}}\par
+\EqFit{\begin{pmatrix}\emunit{\rho}\\\emunit{\varphi}\\\emunit{z}\end{pmatrix}=\begin{pmatrix}\cos\varphi&\sin\varphi&0\\-\sin\varphi&\cos\varphi&0\\0&0&1\end{pmatrix}\begin{pmatrix}\emunit{x}\\\emunit{y}\\\emunit{z}\end{pmatrix}}
+{\small 适用／易错：等价整理绿底表1.6-1：每一行是左侧单位矢量在右侧三个轴上的投影。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{方向余弦表：球坐标基相对于柱坐标基}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p37}{原 PPT 第 37 页}}\par
+\EqFit{\begin{pmatrix}\emunit{r}\\\emunit{\theta}\\\emunit{\varphi}\end{pmatrix}=\begin{pmatrix}\sin\theta&0&\cos\theta\\\cos\theta&0&-\sin\theta\\0&1&0\end{pmatrix}\begin{pmatrix}\emunit{\rho}\\\emunit{\varphi}\\\emunit{z}\end{pmatrix}}
+{\small 适用／易错：等价整理绿底表1.6-2；此处柱坐标按 \ensuremath{\rho}、\ensuremath{\varphi}、z 排列。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{方向余弦表：球坐标基相对于直角坐标基}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p38}{原 PPT 第 38 页}}\par
+\EqFit{\begin{pmatrix}\emunit{r}\\\emunit{\theta}\\\emunit{\varphi}\end{pmatrix}=\begin{pmatrix}\sin\theta\cos\varphi&\sin\theta\sin\varphi&\cos\theta\\\cos\theta\cos\varphi&\cos\theta\sin\varphi&-\sin\theta\\-\sin\varphi&\cos\varphi&0\end{pmatrix}\begin{pmatrix}\emunit{x}\\\emunit{y}\\\emunit{z}\end{pmatrix}}
+{\small 适用／易错：按表1.6-3三行读取；若把直角坐标基写成球坐标基的组合，需沿列读取。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{径向单位矢量在直角坐标中的展开}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p38}{原 PPT 第 38 页}}\par
+\EqFit{\emunit{r}=\emunit{x}\sin\theta\cos\varphi+\emunit{y}\sin\theta\sin\varphi+\emunit{z}\cos\theta}
+{\small 适用／易错：对应绿表中 \ensuremath{\emunit{r}} 行；\ensuremath{\theta} 自正 z 轴量起。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{x 轴单位矢量在球坐标中的展开}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p38}{原 PPT 第 38 页}}\par
+\EqFit{\emunit{x}=\emunit{r}\sin\theta\cos\varphi+\emunit{\theta}\cos\theta\cos\varphi-\emunit{\varphi}\sin\varphi}
+{\small 适用／易错：读取绿表中 \ensuremath{\emunit{x}} 列；注意方位项为负号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标分量换算为 x 分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p38}{原 PPT 第 38 页}}\par
+{\small\bfseries 背诵采用（已校正）：}\par
+\EqFit{A_x=\emvec{A}\cdot\emunit{x}=A_r\sin\theta\cos\varphi+A_\theta\cos\theta\cos\varphi-A_\varphi\sin\varphi}
+{\small 适用／易错：投影使用本页表1.6-3的 x 列，末项是负号。}\par
+{\small\bfseries 原课件写法（仅供核对）：}\par
+\EqFit{A_x=\emvec{A}\cdot\emunit{x}=A_r\sin\theta\cos\varphi+A_\theta\cos\theta\cos\varphi+A_\varphi\sin\varphi}
+{\small 校正理由：同页表 1.6-3 与上方 x 轴单位矢量展开均给出 \ensuremath{\emunit{\varphi}}·\ensuremath{\emunit{x}} = \ensuremath{-}sin\ensuremath{\varphi}；原页最下方把最后一项印成加号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{直角坐标中的 \ensuremath{\nabla}}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{\nabla=\emunit{x}\frac{\partial}{\partial x}+\emunit{y}\frac{\partial}{\partial y}+\emunit{z}\frac{\partial}{\partial z}}
+{\small 适用／易错：直角坐标的基矢不随位置改变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标中的 \ensuremath{\nabla}}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{\nabla=\emunit{\rho}\frac{\partial}{\partial\rho}+\emunit{\varphi}\frac1{\rho}\frac{\partial}{\partial\varphi}+\emunit{z}\frac{\partial}{\partial z}}
+{\small 适用／易错：在 \ensuremath{\rho}\ensuremath{\ne}0 的坐标图中使用；若作用于矢量，还要对基矢求导。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标中的 \ensuremath{\nabla}}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{\nabla=\emunit{r}\frac{\partial}{\partial r}+\emunit{\theta}\frac1r\frac{\partial}{\partial\theta}+\emunit{\varphi}\frac1{r\sin\theta}\frac{\partial}{\partial\varphi}}
+{\small 适用／易错：在 r\ensuremath{\ne}0 且 sin\ensuremath{\theta}\ensuremath{\ne}0 的坐标图中使用；球坐标基矢不是常矢量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标量乘矢量对一个坐标求偏导}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{\frac{\partial(\psi\emvec{F})}{\partial u_1}=\psi\frac{\partial\emvec{F}}{\partial u_1}+\emvec{F}\frac{\partial\psi}{\partial u_1}}
+{\small 适用／易错：\ensuremath{\psi} 是标量，F 是矢量；其余自变量固定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱基矢对方位角求导}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p40}{原 PPT 第 40 页}}\par
+\EqFit{\begin{aligned}\frac{\partial\emunit{\rho}}{\partial\varphi}&=-\emunit{x}\sin\varphi+\emunit{y}\cos\varphi=\emunit{\varphi}\\\frac{\partial\emunit{\varphi}}{\partial\varphi}&=-\emunit{x}\cos\varphi-\emunit{y}\sin\varphi=-\emunit{\rho}\end{aligned}}
+{\small 适用／易错：旋转等距的两条单位矢量方向不同；第二式负号不可省略。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标的散度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p40}{原 PPT 第 40 页}}\par
+\EqFit{\nabla\cdot\emvec{A}=\frac1{\rho}\frac{\partial(\rho A_\rho)}{\partial\rho}+\frac1{\rho}\frac{\partial A_\varphi}{\partial\varphi}+\frac{\partial A_z}{\partial z}}
+{\small 适用／易错：\ensuremath{\rho}\ensuremath{\ne}0；第一项偏导作用在整体 \ensuremath{\rho}A\ensuremath{\rho} 上。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆柱坐标旋度的行列式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p40}{原 PPT 第 40 页}}\par
+\EqFit{\nabla\times\emvec{A}=\frac1{\rho}\begin{vmatrix}\emunit{\rho}&\rho\emunit{\varphi}&\emunit{z}\\\partial/\partial\rho&\partial/\partial\varphi&\partial/\partial z\\ A_\rho&\rho A_\varphi&A_z\end{vmatrix}}
+{\small 适用／易错：\ensuremath{\rho}\ensuremath{\ne}0；方位列的首行和末行都带 \ensuremath{\rho}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标的散度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p41}{原 PPT 第 41 页}}\par
+\EqFit{\nabla\cdot\emvec{A}=\frac1{r^2}\frac{\partial(r^2 A_r)}{\partial r}+\frac1{r\sin\theta}\frac{\partial(\sin\theta A_\theta)}{\partial\theta}+\frac1{r\sin\theta}\frac{\partial A_\varphi}{\partial\varphi}}
+{\small 适用／易错：r\ensuremath{\ne}0 且 sin\ensuremath{\theta}\ensuremath{\ne}0。第一项的 r\ensuremath{{}^{2}}、第二项的 sin\ensuremath{\theta} 都在偏导里面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{球坐标旋度的行列式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p41}{原 PPT 第 41 页}}\par
+\EqFit{\nabla\times\emvec{A}=\frac1{r^2\sin\theta}\begin{vmatrix}\emunit{r}&r\emunit{\theta}&r\sin\theta\emunit{\varphi}\\\partial/\partial r&\partial/\partial\theta&\partial/\partial\varphi\\A_r&rA_\theta&r\sin\theta A_\varphi\end{vmatrix}}
+{\small 适用／易错：r\ensuremath{\ne}0 且 sin\ensuremath{\theta}\ensuremath{\ne}0；首末两行的三个尺度因子分别是 1、r、r sin\ensuremath{\theta}。}\par
+\section*{第 2 章 · 电磁场基本方程}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{静态场的微分方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\nabla\times \emvec{E}=0}
+\EqFit{\nabla\cdot \emvec{D}=\rho_v}
+\EqFit{\nabla\times \emvec{H}=\emvec{J}}
+\EqFit{\nabla\cdot \emvec{B}=0}
+{\small 适用／易错：静电场和恒定磁场；这里没有时变项。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{静态场的积分方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=0}
+\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=I}
+\EqFit{\oint_S\emvec{B}\cdot \emdiff{s}=0}
+\EqFit{\oint_S\emvec{D}\cdot \emdiff{s}=Q}
+{\small 适用／易错：环路积分与闭合面通量不要混淆；Q 是包围的电荷。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线介质内的径向电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{\emvec{D}=\emunit{\rho}\frac{\rho_l}{2\pi\rho}}
+\EqFit{\emvec{E}=\frac{\emvec{D}}{\varepsilon}=\emunit{\rho}\frac{\rho_l}{2\pi\varepsilon\rho}}
+{\small 适用／易错：长直同轴线，内外导体之间；\ensuremath{\rho} 是离轴距离，\ensuremath{\rho}\ensuremath{{}_{l}} 是线电荷密度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{用导体间电压表示电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p06}{原 PPT 第 6 页}}\par
+\EqFit{\emvec{E}=\emunit{\rho}\frac{U}{\rho\ln(b/a)}}
+\EqFit{E_M=\frac{U}{a\ln(b/a)}}
+{\small 适用／易错：a、b 是内、外导体的相邻半径；在给定几何下场强最大处是内导体表面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{优化内导体半径：驻点条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p06}{原 PPT 第 6 页}}\par
+{\small\bfseries 背诵采用（已校正）：}\par
+\EqFit{\frac{dE_M}{da}=\frac{U[1-\ln(b/a)]}{[a\ln(b/a)]^2}}
+\EqFit{\frac{dE_M}{da}=0\ \Longrightarrow\ \ln(b/a)=1,\quad a=b/e}
+{\small 适用／易错：固定外半径 b 和电压幅值 U>0，0<a<b。这一驻点使内导体表面的最大场强最小。}\par
+{\small\bfseries 原课件写法（仅供核对）：}\par
+\EqFit{\frac{dE_M}{da}=\frac{U}{[a\ln(b/a)]^2}[\ln(b/a)-1]=0}
+{\small 校正理由：由上一行 E\_M=U/[a ln(b/a)] 对 a 求导，括号次序应为 1\ensuremath{-}ln(b/a)。令导数为零时，两种写法给出同一个半径，但不能据原印式判断增减性。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴内、外导体各自的电流密度大小}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p08}{原 PPT 第 8 页}}\par
+\EqFit{J_b=\frac{I}{\pi(c^2-b^2)}}
+\EqFit{J_a=\frac{I}{\pi a^2}}
+{\small 适用／易错：电流各自在截面上均匀分布；两导体电流方向相反，这里写大小。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴内导体内的磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p08}{原 PPT 第 8 页}}\par
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I\rho}{2\pi a^2}}
+{\small 适用／易错：内导体半径 a，0\ensuremath{\le}\ensuremath{\rho}<a；安培环路只包围部分电流。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线其余三个区域的磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I}{2\pi\rho}\quad(a<\rho<b)}
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I(c^2-\rho^2)}{2\pi\rho(c^2-b^2)}\quad(b<\rho<c)}
+\EqFit{\emvec{H}=0\quad(\rho>c)}
+{\small 适用／易错：内导体及外导体回流大小相等、方向相反。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{法拉第电磁感应定律}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{\varepsilon=-\frac{d\Psi_m}{dt}}
+{\small 适用／易错：电动势由磁链随时间的变化产生；负号对应楞次定律。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{感应电场的旋度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\nabla\times \emvec{E}=-\frac{\partial \emvec{B}}{\partial t}}
+{\small 适用／易错：微分形式；空间同一点的磁场随时间改变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{感生电动势}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\varepsilon=-\frac{d\Psi}{dt}=-\int_S\frac{\partial \emvec{B}}{\partial t}\cdot \emdiff{s}}
+{\small 适用／易错：回路固定，穿过固定面的磁通量随时间改变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{动生电动势}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\varepsilon=-\frac{d\Psi}{dt}=\oint_l(\emvec{v}\times\emvec{B})\cdot \emdiff{l}}
+{\small 适用／易错：静磁场中导体运动；这里 v 是导体速度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电荷连续性方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p12}{原 PPT 第 12 页}}\par
+\EqFit{\nabla\cdot \emvec{J}=-\frac{\partial\rho_v}{\partial t}}
+{\small 适用／易错：某处若净流出电流，那里储存的电荷就减少。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{从静态推广到时变时仍成立的三式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p13}{原 PPT 第 13 页}}\par
+\EqFit{\nabla\times \emvec{E}=-\frac{\partial \emvec{B}}{\partial t}}
+\EqFit{\nabla\cdot \emvec{D}=\rho_v}
+\EqFit{\nabla\cdot \emvec{B}=0}
+{\small 适用／易错：注意磁场旋度方程还需要另作修正。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{未经位移电流修正的安培定律}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p13}{原 PPT 第 13 页}}\par
+\EqFit{\nabla\times \emvec{H}=\emvec{J}}
+{\small 适用／易错：原页特意拿这条旧式检查连续性；不能当作一般时变场的结论。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{用连续性检验电流项}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p13}{原 PPT 第 13 页}}\par
+\EqFit{\nabla\cdot \emvec{J}=-\frac{\partial\rho_v}{\partial t}}
+{\small 适用／易错：检查为什么时变问题不能只保留传导或运流电流。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{安培–麦克斯韦定律和位移电流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p14}{原 PPT 第 14 页}}\par
+\EqFit{\nabla\times \emvec{H}=\emvec{J}+\frac{\partial\emvec{D}}{\partial t}}
+\EqFit{\emvec{J}_d=\frac{\partial\emvec{D}}{\partial t}}
+{\small 适用／易错：位移电流密度来自电通量密度变化，不要求带电粒子穿过绝缘介质。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{全电流的环路定律}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}}
+{\small 适用／易错：l 为 S 的边界；环路与面元取向服从右手定则。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{三类电流密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\emvec{J}_c=\sigma\emvec{E}}
+\EqFit{\emvec{J}_v=\rho_v\emvec{v}}
+\EqFit{\emvec{J}_d=\frac{\partial\emvec{D}}{\partial t}}
+{\small 适用／易错：依次为传导、运流和位移电流密度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{全电流连续性}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\emvec{J}_t=\emvec{J}_c+\emvec{J}_v+\emvec{J}_d=\emvec{J}+\emvec{J}_d}
+\EqFit{I_c+I_v+I_d=0}
+{\small 适用／易错：第二式说穿出任意闭合面的各电流代数和为零，不是对任意截面都为零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电容器中的位移电流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p18}{原 PPT 第 18 页}}\par
+\EqFit{I_d=\int_S J_D\,dS=\frac{\varepsilon A_0}{d}\frac{dU}{dt}=C\frac{dU}{dt}=I}
+{\small 适用／易错：忽略边缘效应的平行板电容；方向采用与端口电流一致的参考方向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{麦克斯韦方程组：微分形式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p19}{原 PPT 第 19 页}}\par
+\EqFit{\nabla\times \emvec{E}=-\frac{\partial\emvec{B}}{\partial t}}
+\EqFit{\nabla\times \emvec{H}=\emvec{J}+\frac{\partial\emvec{D}}{\partial t}}
+\EqFit{\nabla\cdot \emvec{D}=\rho_v}
+\EqFit{\nabla\cdot \emvec{B}=0}
+{\small 适用／易错：旋度描述局部环流，散度描述局部通量源。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{麦克斯韦方程组：积分形式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p19}{原 PPT 第 19 页}}\par
+\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=-\int_S\frac{\partial\emvec{B}}{\partial t}\cdot \emdiff{s}}
+\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}}
+\EqFit{\oint_S\emvec{D}\cdot \emdiff{s}=Q}
+\EqFit{\oint_S\emvec{B}\cdot \emdiff{s}=0}
+{\small 适用／易错：前两式使用固定环路及其跨面，后两式是闭面通量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电荷守恒的两种形式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p20}{原 PPT 第 20 页}}\par
+\EqFit{\nabla\cdot \emvec{J}=-\frac{\partial\rho_v}{\partial t}}
+\EqFit{\oint_S\emvec{J}\cdot \emdiff{s}=-\frac{dQ}{dt}}
+{\small 适用／易错：Q 是固定闭面 S 内的总自由电荷。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{简单媒质的本构关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p28}{原 PPT 第 28 页}}\par
+\EqFit{\emvec{D}=\varepsilon\emvec{E}}
+\EqFit{\emvec{B}=\mu\emvec{H}}
+\EqFit{\emvec{J}=\sigma\emvec{E}}
+{\small 适用／易错：线性、各向同性媒质；最后一式指欧姆传导电流。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{无源均匀区的齐次波动方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\nabla^2\emvec{E}-\mu\varepsilon\frac{\partial^2\emvec{E}}{\partial t^2}=0}
+\EqFit{\nabla^2\emvec{H}-\mu\varepsilon\frac{\partial^2\emvec{H}}{\partial t^2}=0}
+{\small 适用／易错：均匀、线性、各向同性且无自由电荷/电流的区域。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{均匀简单媒质中的场方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\nabla\times \emvec{E}=-\mu\frac{\partial\emvec{H}}{\partial t}}
+\EqFit{\nabla\times \emvec{H}=\emvec{J}+\varepsilon\frac{\partial\emvec{E}}{\partial t}}
+\EqFit{\nabla\cdot \emvec{E}=\rho_v/\varepsilon}
+\EqFit{\nabla\cdot \emvec{H}=0}
+{\small 适用／易错：这是有源的一般起点；求齐次波动方程时再令源项为零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{有源区的波动方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{\nabla^2\emvec{E}-\mu\varepsilon\frac{\partial^2\emvec{E}}{\partial t^2}=\mu\frac{\partial\emvec{J}}{\partial t}+\nabla(\rho_v/\varepsilon)}
+\EqFit{\nabla^2\emvec{H}-\mu\varepsilon\frac{\partial^2\emvec{H}}{\partial t^2}=-\nabla\times \emvec{J}}
+{\small 适用／易错：均匀简单媒质；电流和电荷的分布提供源项。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标势与矢势定义场量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\emvec{B}=\nabla\times \emvec{A}}
+\EqFit{\emvec{H}=\frac1\mu \nabla\times \emvec{A}}
+\EqFit{\emvec{E}+\frac{\partial\emvec{A}}{\partial t}=-\nabla\varphi}
+{\small 适用／易错：在时变场里电场不仅由标势的梯度决定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{洛伦兹规范与势函数方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p32}{原 PPT 第 32 页}}\par
+\EqFit{\nabla\cdot \emvec{A}=-\mu\varepsilon\frac{\partial\varphi}{\partial t}}
+\EqFit{\nabla^2\emvec{A}-\mu\varepsilon\frac{\partial^2\emvec{A}}{\partial t^2}=-\mu\emvec{J}}
+\EqFit{\nabla^2\varphi-\mu\varepsilon\frac{\partial^2\varphi}{\partial t^2}=-\rho_v/\varepsilon}
+{\small 适用／易错：采用该规范后，两种势的源分别为电流密度和电荷密度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{静态势函数泊松方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p33}{原 PPT 第 33 页}}\par
+\EqFit{\nabla^2\emvec{A}=-\mu\emvec{J}}
+\EqFit{\nabla^2\varphi=-\rho_v/\varepsilon}
+{\small 适用／易错：由时变势方程令时间导数为零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{闭合回路的感应电压}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=-\frac{d\psi}{dt}}
+{\small 适用／易错：固定闭合路径；磁链的变化体现电磁感应。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{串联 RLC 的时域与正弦稳态关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p35}{原 PPT 第 35 页}}\par
+\EqFit{IR+L\frac{dI}{dt}+\frac1C\int I\,dt=U_e}
+\EqFit{U_e=IR+jI\left(\omega L-\frac{1}{\omega C}\right)}
+{\small 适用／易错：第二式中的 U、I 是同频相量；电容的积分常数须与初值一致。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导电媒质中的电荷弛豫}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p36}{原 PPT 第 36 页}}\par
+\EqFit{\rho_v=\rho_{v0}e^{-(\sigma/\varepsilon)t}}
+\EqFit{\tau_{\rm Cu}\simeq1.5\times10^{-19}\,\mathrm{s}}
+{\small 适用／易错：均匀导体内 \ensuremath{\tau}=\ensuremath{\varepsilon}/\ensuremath{\sigma}。第二式只指本页按 \ensuremath{\sigma}=5.8\ensuremath{\times}10\ensuremath{{}^{7}} S/m、\ensuremath{\varepsilon}\ensuremath{\approx}\ensuremath{\varepsilon}\ensuremath{{}_{0}} 计算的铜。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电场与磁场的切向边界条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p38}{原 PPT 第 38 页}}\par
+\EqFit{E_{1t}=E_{2t}}
+\EqFit{H_{1t}-H_{2t}=J_s}
+{\small 适用／易错：第二式按课件小环路的切向正方向取标量分量；一般方向用矢量叉积式。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电通量与磁通量的法向边界条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{D_{1n}-D_{2n}=\rho_s}
+\EqFit{B_{1n}=B_{2n}}
+{\small 适用／易错：法向从媒质 2 指向媒质 1；小柱体跨过界面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{理想导体表面的场与面源}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p43}{原 PPT 第 43 页}}\par
+\EqFit{\emunit{n}\times\emvec{H}_1=\emvec{J}_s}
+\EqFit{\emunit{n}\cdot\emvec{D}_1=\rho_s}
+{\small 适用／易错：媒质 2 是理想导体，n 指向外侧媒质 1；场取界面外侧的极限。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线实例：电流密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p44}{原 PPT 第 44 页}}\par
+\EqFit{J_b=\frac{I}{\pi(c^2-b^2)}}
+\EqFit{J_a=\frac I{\pi a^2}}
+{\small 适用／易错：均匀直流；内外导体电流方向反向，此处列大小。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线实例：内导体区域}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p44}{原 PPT 第 44 页}}\par
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I\rho}{2\pi a^2}}
+{\small 适用／易错：0\ensuremath{\le}\ensuremath{\rho}<a。先算安培环路包围的部分电流。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{稳态时全电流环路定律的化简}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p44}{原 PPT 第 44 页}}\par
+\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}=\int_S\emvec{J}\cdot \emdiff{s}}
+{\small 适用／易错：最后一步只在本直流例题成立。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线实例：介质、外导体、外部}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p45}{原 PPT 第 45 页}}\par
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I}{2\pi\rho}\quad(a<\rho<b)}
+\EqFit{\emvec{H}=\emunit{\varphi}\frac{I(c^2-\rho^2)}{2\pi\rho(c^2-b^2)}\quad(b<\rho<c)}
+\EqFit{\emvec{H}=0\quad(\rho>c)}
+{\small 适用／易错：穿过外导体时包围的净电流逐渐减至零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{耗散功率密度与电、磁场能量密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p48}{原 PPT 第 48 页}}\par
+\EqFit{p_\sigma=\sigma E^2}
+\EqFit{w_m=\tfrac12\mu H^2}
+\EqFit{w_e=\tfrac12\varepsilon E^2}
+{\small 适用／易错：简单、线性、非色散媒质的瞬时量。p 的单位 W/m\ensuremath{{}^{3}}，w 的单位 J/m\ensuremath{{}^{3}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{坡印廷能量守恒积分式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p48}{原 PPT 第 48 页}}\par
+\EqFit{-\oint_S(\emvec{E}\times\emvec{H})\cdot \emdiff{s}=\frac{\partial}{\partial t}\int_V\left(\frac{\varepsilon E^2}{2}+\frac{\mu H^2}{2}\right)dv+\int_V\sigma E^2\,dv}
+{\small 适用／易错：左边是净流入 V 的功率；等于储能的增加率加焦耳损耗。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{坡印廷矢量与功率平衡}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p49}{原 PPT 第 49 页}}\par
+\EqFit{\emvec{S}=\emvec{E}\times\emvec{H}}
+\EqFit{-\oint_S\emvec{S}\cdot \emdiff{s}=\frac{\partial}{\partial t}\int_V(w_e+w_m)dv+\int_V p_\sigma\,dv}
+{\small 适用／易错：S 方向是瞬时能流方向，单位 W/m\ensuremath{{}^{2}}；负的外向通量表示输入功率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{稳恒电流导线的输入功率}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p51}{原 PPT 第 51 页}}\par
+\EqFit{P=-\oint_S(\emvec{E}\times\emvec{H})\cdot \emdiff{s}=I^2\frac{l}{\pi a^2\sigma}=I^2R}
+{\small 适用／易错：半径 a、长 l 的均匀圆柱导体；流入导体侧面的电磁功率转化为焦耳热。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{焦耳损耗密度的等价写法}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p51}{原 PPT 第 51 页}}\par
+\EqFit{p_\sigma=\emvec{E}\cdot\emvec{J}=\sigma E^2=\frac{J^2}{\sigma}}
+{\small 适用／易错：均匀欧姆导体；E、J 是场矢量的大小。}\par
+\section*{第 3 章 · 静电场及其边值问题解法}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{第一类边界：给定电位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p02}{原 PPT 第 2 页}}\par
+\EqFit{\left.\phi\right|_S=f_1(s)}
+{\small 适用／易错：函数 f\ensuremath{{}_{1}} 给出边界各点的电位；不是给定导数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{第二类边界：给定法向导数}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p02}{原 PPT 第 2 页}}\par
+\EqFit{\left.\frac{\partial\phi}{\partial n}\right|_S=f_2(s)}
+{\small 适用／易错：纯第二类问题的电位还差一个任意常量；求导须按题目约定的法向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{课件所列的分段混合边界}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p02}{原 PPT 第 2 页}}\par
+\EqFit{\left.\phi\right|_{S_1}=f_3(s)}
+\EqFit{\left.\frac{\partial\phi}{\partial n}\right|_{S_2}=f_4(s)}
+{\small 适用／易错：本页具体写成在 S\ensuremath{{}_{1}} 给定电位、在 S\ensuremath{{}_{2}} 给定法向导数；不是在同一点同时强加两条条件。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电位的泊松方程与拉普拉斯方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p04}{原 PPT 第 4 页}}\par
+\EqFit{\nabla^2\phi=-\frac{\rho_v}{\varepsilon}}
+\EqFit{\rho_v=0\ \Longrightarrow\ \nabla^2\phi=0}
+{\small 适用／易错：静电场、均匀线性各向同性介质；无体电荷区可化为第二式。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{接地无限导体平面的镜像电荷}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{\phi=\frac{q}{4\pi\varepsilon R}+\frac{q'}{4\pi\varepsilon R'}}
+\EqFit{q'=-q}
+{\small 适用／易错：真实点位于均匀介质一侧；镜像在导体平面另一侧对称位置。R、R\ensuremath{{}^{\prime}}分别到真实电荷和镜像电荷，场解仅用于真实空间。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{接地导体夹角的镜像电荷数}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\alpha=\frac{\pi}{n}\quad\Longrightarrow\quad N=2n-1}
+{\small 适用／易错：n 为正整数；N 只数镜像电荷，不包含真实电荷。例如直角夹角有三个镜像。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{二维无源区的电位方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{\frac{\partial}{\partial z}=0}
+\EqFit{\frac{\partial^2\phi}{\partial x^2}+\frac{\partial^2\phi}{\partial y^2}=0}
+{\small 适用／易错：电位与 z 无关；在均匀、无体电荷区域使用。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{分离变量得到两个常微分方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{\frac{\mathrm d^2X}{\mathrm dx^2}+k_x^2X=0}
+\EqFit{\frac{\mathrm d^2Y}{\mathrm dy^2}+k_y^2Y=0}
+{\small 适用／易错：代入 \ensuremath{\varphi}=XY 后，两个分离常数满足 k\ensuremath{{}_{x}}\ensuremath{{}^{2}}+k\ensuremath{{}_{y}}\ensuremath{{}^{2}}=0；这里的平方符号不表示两者都必须是非负实数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{双曲正弦与双曲余弦}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p19}{原 PPT 第 19 页}}\par
+\EqFit{\operatorname{sh}x=\frac{e^x-e^{-x}}{2}}
+\EqFit{\operatorname{ch}x=\frac{e^x+e^{-x}}{2}}
+{\small 适用／易错：对应现代记号 sinh、cosh；前者差、后者和，用来表示指数型解。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{半无限平行板槽的三条边界}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{\phi(0,y)=U_0\quad(0<y<d)}
+\EqFit{\phi(x,0)=\phi(x,d)=0\quad(x>0)}
+{\small 适用／易错：绿色原图中左端面标 U\ensuremath{{}_{0}}、上下板标零电位；端面与板的两个交点不在这些开区间内。用这组边界检查下一页的级数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{半无限平行板槽的电位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p22}{原 PPT 第 22 页}}\par
+\EqFit{\phi(x,y)=\frac{4U_0}{\pi}\sum_{n=1,3,5,\ldots}\frac{e^{-n\pi x/d}}{n}\sin\frac{n\pi y}{d}}
+{\small 适用／易错：x=0 端面给定 U\ensuremath{{}_{0}}，y=0 和 d 的两壁接地，向 +x 衰减。仅奇数项非零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{正弦展开的周期对应}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p22}{原 PPT 第 22 页}}\par
+\EqFit{A_n\longleftrightarrow b_n}
+\EqFit{\frac{\pi}{d}\longleftrightarrow\Omega=\frac{2\pi}{T}\quad\Longrightarrow\quad T=2d}
+{\small 适用／易错：把 0<y<d 的边值作奇延拓后，T 指空间周期，而非秒。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{上侧接地壁内表面的面电荷}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p23}{原 PPT 第 23 页}}\par
+\EqFit{\left.\rho_s\right|_{y=d}=-\emunit{y}\cdot\left.\varepsilon_0\emvec{E}\right|_{y=d}=\frac{4U_0\varepsilon_0}{d}\sum_{n=1,3,5,\ldots}(-1)^n e^{-n\pi x/d}}
+{\small 适用／易错：上侧导体对槽内的外法向为 \ensuremath{-}\ensuremath{\emunit{y}}；cos(n\ensuremath{\pi})=(\ensuremath{-}1)\ensuremath{{}^{n}}，奇数项均为负。U\ensuremath{{}_{0}}>0 时上壁电荷为负。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{取电位负梯度求槽内电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p23}{原 PPT 第 23 页}}\par
+\EqFit{\emvec{E}(x,y)=-\nabla\phi=\frac{4U_0}{d}\sum_{n=1,3,5,\ldots}e^{-n\pi x/d}\left(\emunit{x}\sin\frac{n\pi y}{d}-\emunit{y}\cos\frac{n\pi y}{d}\right)}
+{\small 适用／易错：分别对 x、y 求偏导；衰减指数导数的负号与梯度外面的负号抵消，y 分量仍带负号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{从静电位求电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt3.html\#p24}{原 PPT 第 24 页}}\par
+\EqFit{\emvec{E}=-\nabla\phi}
+{\small 适用／易错：静电场；电场指向电位下降最快的方向。}\par
+\section*{第 5 章 · 时变电磁场和平面电磁波}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{余弦、正弦与复指数的对应}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\cos(\omega t\pm\phi)=\operatorname{Re}[e^{\pm j\phi}e^{j\omega t}]}
+\EqFit{\sin(\omega t\pm\phi)=\operatorname{Re}[-je^{\pm j\phi}e^{j\omega t}]}
+\EqFit{-\sin(\omega t\pm\phi)=\operatorname{Re}[je^{\pm j\phi}e^{j\omega t}]}
+{\small 适用／易错：本课以余弦及 \ensuremath{e^{j\omega t}} 为参考。正弦写成余弦要退 90\ensuremath{{}^{\circ}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{瞬时分量、相量和时间微分}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{E_x(x,y,z,t)\longleftrightarrow\dot E_x(x,y,z)}
+\EqFit{E_x(t)=\operatorname{Re}[\dot E_x e^{j\omega t}]}
+\EqFit{\frac{\partial E_x(t)}{\partial t}\longleftrightarrow j\omega\dot E_x}
+{\small 适用／易错：点号标相量而非求导。相量保留幅度、初相与位置，不再含时间因子。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由电场矢量相量还原瞬时电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p06}{原 PPT 第 6 页}}\par
+\EqFit{\emvec{E}(t)=\operatorname{Re}[\dot{\emvec{E}} e^{j\omega t}]}
+{\small 适用／易错：各方向分量分别还原；点记相量、横线记矢量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{负初相的余弦和正弦}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p08}{原 PPT 第 8 页}}\par
+\EqFit{\cos(\omega t-\phi)=\operatorname{Re}[e^{-j\phi}e^{j\omega t}]}
+\EqFit{\sin(\omega t-\phi)=\operatorname{Re}[-je^{-j\phi}e^{j\omega t}]}
+\EqFit{-\sin(\omega t-\phi)=\operatorname{Re}[je^{-j\phi}e^{j\omega t}]}
+{\small 适用／易错：这是第 3 页一般公式在负初相时的写法。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{简单媒质的相量本构关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\dot{\emvec{D}}=\varepsilon\dot{\emvec{E}}}
+\EqFit{\dot{\emvec{B}}=\mu\dot{\emvec{H}}}
+\EqFit{\dot{\emvec{J}}=\sigma\dot{\emvec{E}}}
+{\small 适用／易错：同一频率下比较各相量；最后一式指欧姆传导。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{复数形式的麦克斯韦方程组}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\nabla\times \dot{\emvec{E}}=-j\omega\mu\dot{\emvec{H}}}
+\EqFit{\nabla\times \dot{\emvec{H}}=\dot{\emvec{J}}+j\omega\varepsilon\dot{\emvec{E}}}
+\EqFit{\nabla\cdot \dot{\emvec{E}}=\dot\rho_v/\varepsilon}
+\EqFit{\nabla\cdot \dot{\emvec{H}}=0}
+{\small 适用／易错：\ensuremath{e^{j\omega t}} 约定、均匀简单媒质；正负号取决于时间因子的约定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{相量形式的界面条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p12}{原 PPT 第 12 页}}\par
+\EqFit{\emunit{n}\times(\dot{\emvec{E}}_1-\dot{\emvec{E}}_2)=0}
+\EqFit{\emunit{n}\times(\dot{\emvec{H}}_1-\dot{\emvec{H}}_2)=\dot{\emvec{J}}_s}
+\EqFit{\emunit{n}\cdot(\dot{\emvec{D}}_1-\dot{\emvec{D}}_2)=\dot\rho_s}
+\EqFit{\emunit{n}\cdot(\dot{\emvec{B}}_1-\dot{\emvec{B}}_2)=0}
+{\small 适用／易错：法向由媒质 2 指向媒质 1；面电流和面电荷分别决定 H 切向、D 法向的跃变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电磁场的亥姆霍兹方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p12}{原 PPT 第 12 页}}\par
+\EqFit{\nabla^2\dot{\emvec{E}}+k^2\dot{\emvec{E}}=0}
+\EqFit{\nabla^2\dot{\emvec{H}}+k^2\dot{\emvec{H}}=0}
+{\small 适用／易错：无源、均匀、理想媒质的正弦稳态。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{复坡印廷矢量不是瞬时量的相量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\dot{\emvec{S}}\ne\dot{\emvec{E}}\times\dot{\emvec{H}}}
+\EqFit{\emvec{S}(t)\ne\operatorname{Re}[\dot{\emvec{S}} e^{j\omega t}]}
+{\small 适用／易错：两个时谐量的乘积不再是同频时谐量；不要照搬电场的相量还原公式。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{瞬时坡印廷矢量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\emvec{S}(t)=\emvec{E}(t)\times\emvec{H}(t)}
+{\small 适用／易错：两个因子均为真实瞬时场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平均能流与复能流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p18}{原 PPT 第 18 页}}\par
+\EqFit{\emvec{S}^{av}=\frac1T\int_0^T\emvec{S}(t)\,dt}
+\EqFit{\dot{\emvec{S}}=\tfrac12\dot{\emvec{E}}\times\dot{\emvec{H}}^{*}}
+\EqFit{\emvec{S}^{av}=\operatorname{Re}[\tfrac12\dot{\emvec{E}}\times\dot{\emvec{H}}^{*}]=\operatorname{Re}[\dot{\emvec{S}}]}
+{\small 适用／易错：这里采用峰值相量。H 要取共轭；有效值相量时不另乘 1/2。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{瞬时、平均、复坡印廷矢量对照}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p20}{原 PPT 第 20 页}}\par
+\EqFit{\emvec{S}(t)=\emvec{E}(t)\times\emvec{H}(t)}
+\EqFit{\emvec{S}^{av}=\operatorname{Re}[\dot{\emvec{S}}]}
+\EqFit{\dot{\emvec{S}}=\tfrac12\dot{\emvec{E}}\times\dot{\emvec{H}}^{*}}
+{\small 适用／易错：同一页对照三种 S；先判断题目要的是哪一种再代数值。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{复坡印廷定理}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{-\oint_S\tfrac12(\dot{\emvec{E}}\times\dot{\emvec{H}}^{*})\cdot \emdiff{s}=j2\omega\int_V\left(\tfrac14\mu H^2-\tfrac14\varepsilon E^2\right)dv+\int_V\tfrac12\dot{\emvec{E}}\cdot\dot{\emvec{J}}^{*}\,dv}
+{\small 适用／易错：峰值相量。能量项中的 E\ensuremath{{}^{2}}、H\ensuremath{{}^{2}} 指幅值平方；左边为净输入复功率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{瞬时磁能与电能密度}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{W_m(t)=\tfrac12\mu H^2(t)}
+\EqFit{W_e(t)=\tfrac12\varepsilon E^2(t)}
+{\small 适用／易错：简单、线性、非色散媒质；与复定理中取时间平均后的 1/4 区别开。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{无损媒质中沿正、负 z 的两列波}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p26}{原 PPT 第 26 页}}\par
+\EqFit{E_x=C_1e^{-jkz}+C_2e^{jkz}}
+\EqFit{E_x(t)=\operatorname{Re}[E_xe^{j\omega t}]=C_1\cos(\omega t-kz)+C_2\cos(\omega t+kz)}
+{\small 适用／易错：第二式按课件取 C\ensuremath{{}_{1}}、C\ensuremath{{}_{2}} 为实振幅；负空间相位对应 +z 传播。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{正、反向波的瞬时叠加}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p27}{原 PPT 第 27 页}}\par
+\EqFit{E_x(t)=\operatorname{Re}[E_xe^{j\omega t}]=C_1\cos(\omega t-kz)+C_2\cos(\omega t+kz)}
+{\small 适用／易错：固定同一相位并随时间观察，能判断传播方向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{波数与波长}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{k=2\pi/\lambda}
+{\small 适用／易错：距离走过一个波长，空间相位变化 2\ensuremath{\pi}；k 的单位为 rad/m。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{理想媒质中的相速}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{v_p=\frac{dz}{dt}=\frac{\omega}{k}=\frac1{\sqrt{\mu\varepsilon}}}
+{\small 适用／易错：沿等相位点求导，非物质质点的运动速度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{理想媒质的本征阻抗}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\eta=\frac{E_0}{H_0}=\frac{\omega\mu}{k}=\sqrt{\frac{\mu}{\varepsilon}}\quad(\Omega)}
+{\small 适用／易错：均匀无损媒质的均匀行波；不能套用在入射和反射叠加后的总场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{自由空间本征阻抗}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{\eta_0=\sqrt{\mu_0/\varepsilon_0}\simeq377\,\Omega\simeq120\pi\,\Omega}
+{\small 适用／易错：工程常用近似，记住它是阻抗而不是电阻率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平面波电磁场的空间相量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p32}{原 PPT 第 32 页}}\par
+\EqFit{\emvec{E}=\emunit{x} E_0e^{-jkz}}
+\EqFit{\emvec{H}=\emunit{y} H_0e^{-jkz}}
+{\small 适用／易错：沿 +z 传播，电场沿 x，磁场沿 y。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{均匀平面波的横向场关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p32}{原 PPT 第 32 页}}\par
+\EqFit{\emvec{H}=\frac1\eta\emunit{z}\times\emvec{E}}
+\EqFit{\emvec{E}=-\eta\emunit{z}\times\emvec{H}}
+\EqFit{\emunit{z}\cdot\emvec{E}=\emunit{z}\cdot\emvec{H}=0}
+\EqFit{\frac{\omega\mu}{k}=\frac{k}{\omega\varepsilon}=\eta}
+{\small 适用／易错：无损、沿 +z 单向传播；E、H、传播方向互相正交。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{横电磁波关系（图旁回顾）}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p33}{原 PPT 第 33 页}}\par
+\EqFit{\emvec{H}=\frac1\eta\emunit{z}\times\emvec{E}}
+\EqFit{\emvec{E}=-\eta\emunit{z}\times\emvec{H}}
+\EqFit{\emunit{z}\cdot\emvec{E}=\emunit{z}\cdot\emvec{H}=0}
+{\small 适用／易错：橙底公式，而非同页图例里的彩色 E、S 字母。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{无损均匀行波的平均能流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\emvec{S}^{av}=\emunit{z}\frac{E_0^2}{2\eta}}
+{\small 适用／易错：E\ensuremath{{}_{0}} 为峰值，沿 +z 传播。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电磁能流方向}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\emvec{S}=\emvec{E}\times\emvec{H}}
+{\small 适用／易错：原图上的公式；Poynting 方向用右手规则。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{把导电损耗写入复介电常数}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p41}{原 PPT 第 41 页}}\par
+\EqFit{\varepsilon\longrightarrow\varepsilon_c=\varepsilon-j\frac{\sigma}{\omega}=\varepsilon\left(1-j\frac{\sigma}{\omega\varepsilon}\right)}
+{\small 适用／易错：\ensuremath{e^{j\omega t}} 约定，\ensuremath{\sigma} 为电导率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{传导电流与位移电流的幅值比}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p41}{原 PPT 第 41 页}}\par
+\EqFit{\frac{\lvert J_c\rvert}{\lvert J_d\rvert}=\frac{\lvert\sigma E\rvert}{\lvert j\omega\varepsilon E\rvert}=\frac{\sigma}{\omega\varepsilon}}
+{\small 适用／易错：无量纲；判断某一频率下的良导体或低损耗介质近似。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导电媒质中均匀行波的电磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p43}{原 PPT 第 43 页}}\par
+\EqFit{\emvec{E}=\emunit{x} E_0e^{-jk_cz}}
+\EqFit{\emvec{H}=\frac1{\eta_c}\emunit{z}\times\emvec{E}=\emunit{y}\frac{E_0}{\eta_c}e^{-jk_cz}}
+{\small 适用／易错：沿 +z 传播；\ensuremath{\eta}c 是复数，电磁场一般不同相。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{相位推进与振幅衰减}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p43}{原 PPT 第 43 页}}\par
+\EqFit{k_c=\beta-j\alpha}
+\EqFit{\emvec{E}=\emunit{x} E_0 e^{-\alpha z}e^{-j\beta z}}
+\EqFit{\emvec{E}(t)=\emunit{x} E_0e^{-\alpha z}\cos(\omega t-\beta z)}
+{\small 适用／易错：\ensuremath{\alpha} 是衰减常数（Np/m），\ensuremath{\beta} 是相位常数（rad/m）。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{经过长度 l 后的场振幅}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p44}{原 PPT 第 44 页}}\par
+\EqFit{E_1=E_0e^{-\alpha l}}
+{\small 适用／易错：这是场振幅而非功率，功率的衰减指数要加倍。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导电媒质的复本征阻抗}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p46}{原 PPT 第 46 页}}\par
+\EqFit{\eta_c=\sqrt{\frac{\mu}{\varepsilon-j\sigma/\omega}}=\sqrt{\frac{\mu}{\varepsilon}}\left(1-j\frac{\sigma}{\omega\varepsilon}\right)^{-1/2}=\lvert\eta_c\rvert e^{j\zeta}}
+{\small 适用／易错：阻抗相角 \ensuremath{\zeta} 同时给出 E 与 H 的相位差。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导电媒质中的平均功率流密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p49}{原 PPT 第 49 页}}\par
+\EqFit{\emvec{S}^{av}=\operatorname{Re}(\emvec{S})=\emunit{z}\frac{E_0^2}{2\lvert\eta_c\rvert}e^{-2\alpha z}\cos\zeta}
+{\small 适用／易错：幅值衰减因子在功率中被平方；取复能流的实部。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{从理想媒质到导电媒质的三个替换}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p52}{原 PPT 第 52 页}}\par
+\EqFit{\varepsilon\to\varepsilon_c=\varepsilon\left(1-j\frac{\sigma}{\omega\varepsilon}\right)}
+\EqFit{k\to k_c=\beta-j\alpha}
+\EqFit{\eta\to\eta_c=\lvert\eta_c\rvert e^{j\zeta}}
+{\small 适用／易错：按本课时间约定；注意复波数的虚部为 \ensuremath{-}\ensuremath{\alpha}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导电媒质行波的场和复能流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p52}{原 PPT 第 52 页}}\par
+\EqFit{\emvec{E}=\emvec{E}_0e^{-jk_cl}=\emunit{x} E_0e^{-\alpha l}e^{-j\beta l}}
+\EqFit{\emvec{H}=\frac1{\eta_c}\emunit{z}\times\emvec{E}=\emvec{H}_0e^{-jk_cl}=\emunit{y}\frac{E_0}{\lvert\eta_c\rvert}e^{-\alpha l}e^{-j\beta l}e^{-j\zeta}}
+\EqFit{\emvec{S}=\tfrac12\emvec{E}\times\emvec{H}^{*}=\emunit{z}\frac{E_0^2}{2\lvert\eta_c\rvert}e^{-2\alpha l}e^{j\zeta}}
+{\small 适用／易错：l 是传播距离。E、H 的公共传播相位在共轭乘积中抵消。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{良导体表面吸收的平均功率密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p57}{原 PPT 第 57 页}}\par
+\EqFit{S^{av}_{z=0}=\operatorname{Re}[S(z=0)]=\frac12 E_0^2\sqrt{\frac{\sigma}{4\pi f\mu}}}
+{\small 适用／易错：良导体、平面波正向进入导体，E\ensuremath{{}_{0}} 是导体表面电场幅值。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{良导体的趋肤深度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p59}{原 PPT 第 59 页}}\par
+\EqFit{\delta=\frac1\alpha=\sqrt{\frac1{\pi f\mu\sigma}}}
+{\small 适用／易错：场振幅减至表面值的 1/e 所需距离。良导体近似。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导体表面的损耗功率密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p60}{原 PPT 第 60 页}}\par
+\EqFit{p_\sigma=\frac12\lvert J_s\rvert^2R_s=\frac12H_0^2 R_s}
+{\small 适用／易错：良导体表面，按单位面积计；峰值面电流密度或切向磁场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿 +z 传播的两正交电场分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p64}{原 PPT 第 64 页}}\par
+\EqFit{E_x(t)=E_1\cos(\omega t-kz)}
+\EqFit{E_y(t)=E_2\cos(\omega t-kz+\phi)}
+{\small 适用／易错：\ensuremath{\varphi} 为 y 分量相对 x 分量的相位；在固定位置看端点轨迹。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{线极化的相位条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p65}{原 PPT 第 65 页}}\par
+\EqFit{\phi=0\quad\text{或}\quad\phi=\pi}
+{\small 适用／易错：两正交非零分量同相或反相时，端点沿直线往返。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{线极化的分量关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p65}{原 PPT 第 65 页}}\par
+\EqFit{E_y(t)=\frac{E_2}{E_1}E_x(t)\quad(\phi=0)}
+\EqFit{E_y(t)=-\frac{E_2}{E_1}E_x(t)\quad(\phi=\pi)}
+{\small 适用／易错：正、负斜率分别对应同相、反相。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆极化的幅度和相位条件}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p66}{原 PPT 第 66 页}}\par
+\EqFit{\phi=\pm\frac{\pi}{2},\qquad E_1=E_2=E_0}
+{\small 适用／易错：缺一不可：仅相差 90\ensuremath{{}^{\circ}} 不保证为圆。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆极化的轨迹方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p66}{原 PPT 第 66 页}}\par
+\EqFit{E_x^2(t)+E_y^2(t)=E_0^2}
+{\small 适用／易错：固定 z，时刻变化但矢量长度保持 E\ensuremath{{}_{0}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{左右旋圆极化的相量与基矢}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p67}{原 PPT 第 67 页}}\par
+\EqFit{\mathrm{LHCP}:\ E_y=jE_x,\quad \emvec{E}=(\emunit{x}+j\emunit{y})E_0e^{-jkz}=\emunit{L}\sqrt2E_0e^{-jkz}}
+\EqFit{\mathrm{RHCP}:\ E_y=-jE_x,\quad \emvec{E}=(\emunit{x}-j\emunit{y})E_0e^{-jkz}=\emunit{R}\sqrt2E_0e^{-jkz}}
+\EqFit{\emunit{L}=(\emunit{x}+j\emunit{y})/\sqrt2,\quad\emunit{R}=(\emunit{x}-j\emunit{y})/\sqrt2}
+{\small 适用／易错：按本课的 \ensuremath{e^{j\omega t}} 约定及 +z 传播。换时间约定或观察方向，不要沿用同一旋向口诀。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两种圆极化的相位差}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p67}{原 PPT 第 67 页}}\par
+\EqFit{\phi=+\frac{\pi}{2}\ (\mathrm{LHCP}),\qquad \phi=-\frac{\pi}{2}\ (\mathrm{RHCP})}
+{\small 适用／易错：正交分量等幅，符号与同页 E\ensuremath{{}_{y}}=\ensuremath{\pm}jE\ensuremath{{}_{x}} 配对。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{圆极化分量判据回顾}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p68}{原 PPT 第 68 页}}\par
+\EqFit{\mathrm{LHCP}:\ E_y=jE_x}
+\EqFit{\mathrm{RHCP}:\ E_y=-jE_x}
+{\small 适用／易错：相同传播方向、相同时间因子下比较。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{椭圆极化的轨迹方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p72}{原 PPT 第 72 页}}\par
+\EqFit{\frac{E_x^2(t)}{E_1^2}-\frac{2E_x(t)E_y(t)}{E_1E_2}\cos\phi+\frac{E_y^2(t)}{E_2^2}=\sin^2\phi}
+{\small 适用／易错：消去时间得到；E\ensuremath{{}_{1}}、E\ensuremath{{}_{2}} 是正交分量的幅值，不一定等于椭圆两半轴。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{极化椭圆轴比}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p72}{原 PPT 第 72 页}}\par
+\EqFit{r_A=\frac AB,\qquad 1\le r_A\le\infty}
+{\small 适用／易错：A、B 分别为长、短半轴；圆为 1，直线是极限。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{用复分量比描述极化}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p73}{原 PPT 第 73 页}}\par
+\EqFit{\frac{E_y}{E_x}=ae^{j\phi},\qquad a=\frac{E_2}{E_1}}
+{\small 适用／易错：模表示幅比，辐角表示相位差。}\par
+\section*{第 6 章 · 平面电磁波的反射和折射}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{理想导体表面的切向场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emunit{n}\times\emvec{H}_1=\emvec{J}_s}
+\EqFit{\emunit{n}\times\emvec{E}_1=0}
+{\small 适用／易错：原图的媒质 1 是无损介质（\ensuremath{\sigma}\ensuremath{{}_{1}}=0），媒质 2 是理想导体（\ensuremath{\sigma}\ensuremath{{}_{2}}→∞）。n 从理想导体指向外侧媒质 1；表面电场切向分量为零，外侧磁场决定面电流。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直入射时反射波的电磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p04}{原 PPT 第 4 页}}\par
+\EqFit{\emvec{E}_r=\emunit{x} E_{r0}e^{jk_1z}}
+\EqFit{\emvec{H}_r=\frac1{\eta_1}(-\emunit{z})\times\emvec{E}_r=-\emunit{y}\frac{E_{r0}}{\eta_1}e^{jk_1z}}
+{\small 适用／易错：同页示意图仍取 \ensuremath{\sigma}\ensuremath{{}_{1}}=0、\ensuremath{\sigma}\ensuremath{{}_{2}}→∞。反射波沿 \ensuremath{-}z 行进，计算磁场要使用反射波的传播方向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{理想导体反射形成驻波}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{E_{r0}=-E_{i0}}
+\EqFit{\emvec{E}_1(t)=\emunit{x}\,2E_{i0}\sin(k_1z)\sin(\omega t)}
+\EqFit{\emvec{H}_1(t)=\emunit{y}\,\frac{2E_{i0}}{\eta_1}\cos(k_1z)\cos(\omega t)}
+{\small 适用／易错：界面取 z=0；电场相消，磁场相加。瞬时电、磁场的空间节点错开 \ensuremath{\lambda}\ensuremath{{}_{1}}/4。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{驻波电场的波节与波腹}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p06}{原 PPT 第 6 页}}\par
+\EqFit{z_{\text{节}}=0,-\lambda_1/2,-\lambda_1,\ldots}
+\EqFit{z_{\text{腹}}=-\lambda_1/4,-3\lambda_1/4,-5\lambda_1/4,\ldots}
+{\small 适用／易错：关注入射媒质 z\ensuremath{\le}0。相邻同类点间距 \ensuremath{\lambda}\ensuremath{{}_{1}}/2。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{导体表面的感应面电流}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{\emvec{J}_s=\emunit{n}\times\emvec{H}_1\big\vert_{z=0}=(-\emunit{z})\times(\emunit{y}\,2H_{i0})=\emunit{x}\,2H_{i0}}
+{\small 适用／易错：入射和反射磁场在理想导体表面相加。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直入射时透射场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p14}{原 PPT 第 14 页}}\par
+\EqFit{\emvec{E}_t=\emunit{x} E_{t0}e^{-jk_2z}}
+\EqFit{\emvec{H}_t=\frac1{\eta_2}\emunit{z}\times\emvec{E}_t=\emunit{y}\frac{E_{t0}}{\eta_2}e^{-jk_2z}}
+{\small 适用／易错：透射波位于媒质 2，所以用 k\ensuremath{{}_{2}} 和 \ensuremath{\eta}\ensuremath{{}_{2}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直入射的电场反射、透射系数}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{R=\frac{E_{r0}}{E_{i0}}=\frac{\eta_2-\eta_1}{\eta_2+\eta_1},\quad E_{r0}=R E_{i0}}
+\EqFit{T=\frac{E_{t0}}{E_{i0}}=\frac{2\eta_2}{\eta_2+\eta_1},\quad E_{t0}=T E_{i0}}
+\EqFit{1+R=T}
+{\small 适用／易错：这是电场振幅系数，不是反射和透射功率百分比。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{入射媒质的合成场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\emvec{E}_1=\emvec{E}_i+\emvec{E}_r=\emunit{x} E_{i0}(e^{-jk_1z}+Re^{jk_1z})}
+\EqFit{\emvec{H}_1=\emvec{H}_i+\emvec{H}_r=\emunit{y}\frac{E_{i0}}{\eta_1}(e^{-jk_1z}-Re^{jk_1z})}
+{\small 适用／易错：R 是电场反射系数；反射磁场因传播方向逆转而多一个负号。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{透射媒质的总电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{\emvec{E}_2=\emvec{E}_t=\emunit{x} TE_{i0}e^{-jk_2z}}
+{\small 适用／易错：半无限媒质 2 内只有朝 +z 的透射行波。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{透射媒质的总磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p16}{原 PPT 第 16 页}}\par
+{\small\bfseries 背诵采用（已校正）：}\par
+\EqFit{\emvec{H}_2=\emvec{H}_t=\emunit{y}\frac{TE_{i0}}{\eta_2}e^{-jk_2z}}
+{\small 适用／易错：透射波只在媒质 2 中传播，k\ensuremath{{}_{2}} 与 \ensuremath{\eta}\ensuremath{{}_{2}} 必须配对。}\par
+{\small\bfseries 原课件写法（仅供核对）：}\par
+\EqFit{\emvec{H}_2=\emvec{H}_t=\emunit{y}\frac{TE_{i0}}{\eta_1}e^{-jk_2z}}
+{\small 校正理由：透射场满足 H\_t=(\ensuremath{\emunit{z}}\ensuremath{\times}E\_t)/\ensuremath{\eta}\ensuremath{{}_{2}}。可对照同章第14页的透射场表达式和第21页的功率流密度；第16页这一行误印成 \ensuremath{\eta}\ensuremath{{}_{1}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{负反射系数时的行驻波}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\emvec{E}_1=\emunit{x} E_{i0}(1-\lvert R\rvert e^{j2k_1z})e^{-jk_1z}}
+\EqFit{\emvec{H}_1=\emunit{y}\frac{E_{i0}}{\eta_1}(1+\lvert R\rvert e^{j2k_1z})e^{-jk_1z}}
+{\small 适用／易错：本例是 R 为负实数 的两个无损介质界面。反射相位改变，波节位置也会改变。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{行驻波的电场振幅极值}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{\lvert E_1\rvert_{\min}=E_{i0}(1-\lvert R\rvert)\quad(e^{j2k_1z}=1)}
+\EqFit{\lvert E_1\rvert_{\max}=E_{i0}(1+\lvert R\rvert)\quad(e^{j2k_1z}=-1)}
+{\small 适用／易错：相位条件专指本页 R<0 的情况；R=0 时不再有起伏。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电压驻波比}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p20}{原 PPT 第 20 页}}\par
+\EqFit{S=\frac{\lvert E\rvert_{\max}}{\lvert E\rvert_{\min}}=\frac{1+\lvert R\rvert}{1-\lvert R\rvert},\qquad 1\le S\le\infty}
+{\small 适用／易错：匹配时 S=1；全反射时波节为零，S 趋向无穷。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{两侧的平均功率流密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{\emvec{S}_1^{av}=\operatorname{Re}[\tfrac12\emvec{E}_1\times\emvec{H}_1^*]=\emunit{z}\frac{E_{i0}^2}{2\eta_1}(1-\lvert R\rvert^2)=\emvec{S}_i^{av}(1-\lvert R\rvert^2)}
+\EqFit{\emvec{S}_2^{av}=\emvec{S}_t^{av}=\operatorname{Re}[\tfrac12\emvec{E}_t\times\emvec{H}_t^*]=\emunit{z}\frac{\lvert T\rvert^2E_{i0}^2}{2\eta_2}=\frac{\eta_1}{\eta_2}\lvert T\rvert^2\emvec{S}_i^{av}}
+{\small 适用／易错：垂直入射、两理想介质、峰值电场。透射功率系数需要阻抗比。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{无损界面的平均能流连续}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p22}{原 PPT 第 22 页}}\par
+\EqFit{\emvec{S}_1^{av}=\emvec{S}_2^{av}}
+{\small 适用／易错：本页垂直入射，通量全部沿法线；不能把相量 E 的相等误当作功率守恒。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿 z 的行波写成空间点积}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p26}{原 PPT 第 26 页}}\par
+\EqFit{\emvec{E}=\emvec{E}_0e^{-jk\emunit{z}\cdot\emvec{r}}}
+{\small 适用／易错：将 z 写成位置矢量在传播方向的投影。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{任意方向均匀平面波}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p27}{原 PPT 第 27 页}}\par
+\EqFit{\emvec{E}=\emvec{E}_0e^{-jk\emunit{s}\cdot\emvec{r}}=\emvec{E}_0e^{-j\emvec{k}\cdot\emvec{r}}}
+\EqFit{\emvec{E}=\emvec{E}_0e^{-j(k_xx+k_yy+k_zz)}}
+{\small 适用／易错：波矢 k 的方向是传播方向，大小是波数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平面波上的空间微分运算}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p28}{原 PPT 第 28 页}}\par
+\EqFit{\nabla\ \longleftrightarrow\ -jk\emunit{z}}
+\EqFit{\nabla\ \longleftrightarrow\ -jk\emunit{s}=-j\emvec{k}}
+{\small 适用／易错：仅表示作用在相应单一平面指数因子上的效果，不是一般算符恒等式。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平面波平均能流方向}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\emvec{S}^{av}=\frac{\lvert\emvec{E}\rvert^2}{2\eta}\emunit{s}=\emunit{s}\frac{E_0^2}{2\eta}}
+{\small 适用／易错：无损均匀媒质、峰值电场的单向波。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{从空间相位读传播方向}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{\emvec{E}=\emvec{E}_0e^{-j(k_xx+k_yy+k_zz)}}
+{\small 适用／易错：先找出 x、y、z 的相位系数，再组成波矢。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直极化波在理想导体上的反射}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{\theta_i=\theta_r=\theta_1}
+\EqFit{E_{r0}=-E_{i0},\qquad R_\perp=\frac{E_{r0}}{E_{i0}}=-1}
+{\small 适用／易错：垂直极化指电场垂直于入射面，而不是垂直于界面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{沿界面的能速与相速}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p39}{原 PPT 第 39 页}}\par
+\EqFit{v_e=v_1\sin\theta_1,\qquad v_xv_e=v_1^2}
+{\small 适用／易错：理想导体斜入射形成的合成场；v\ensuremath{{}_{1}} 是该介质中的行波相速，v\ensuremath{{}_{x}} 不是传信息的速度。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化波在理想导体上的反射}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p44}{原 PPT 第 44 页}}\par
+\EqFit{\theta_i=\theta_r=\theta_1,\qquad E_{r0}=E_{i0}}
+{\small 适用／易错：这里振幅依附于课件中彼此不同的入、反射极化基矢，不能误读为界面切向电场同向相加。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直极化：入射波的方向、场与相位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p46}{原 PPT 第 46 页}}\par
+\EqFit{\emunit{s}_i=\emunit{x}\sin\theta_1+\emunit{z}\cos\theta_1}
+\EqFit{\Phi_i=k_1(x\sin\theta_1+z\cos\theta_1)}
+\EqFit{\emvec{E}_i=\emunit{y} E_{i0}e^{-j\Phi_i}}
+\EqFit{\emvec{H}_i=(-\emunit{x}\cos\theta_1+\emunit{z}\sin\theta_1)(E_{i0}/\eta_1)e^{-j\Phi_i}}
+{\small 适用／易错：绿底只标出方向或相位中的关键项。\ensuremath{\Phi}\ensuremath{{}_{i}} 是此处为简写定义的相位。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直极化：反射波的方向、场与相位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p46}{原 PPT 第 46 页}}\par
+\EqFit{\emunit{s}_r=\emunit{x}\sin\theta_1-\emunit{z}\cos\theta_1}
+\EqFit{\Phi_r=k_1(x\sin\theta_1-z\cos\theta_1)}
+\EqFit{\emvec{E}_r=-\emunit{y} E_{i0}e^{-j\Phi_r}}
+\EqFit{\emvec{H}_r=(\emunit{x}\cos\theta_1+\emunit{z}\sin\theta_1)(-E_{i0}/\eta_1)e^{-j\Phi_r}}
+{\small 适用／易错：黄底只标反射后被翻转的项；界面平行方向的传播相位保持。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直极化的反射振幅}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p46}{原 PPT 第 46 页}}\par
+\EqFit{E_{r0\perp}=-E_{i0\perp}}
+{\small 适用／易错：整个等式为橙底；切向电场在理想导体表面相消。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化：入射波的方向、场与相位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p47}{原 PPT 第 47 页}}\par
+\EqFit{\emunit{s}_i=\emunit{x}\sin\theta_1+\emunit{z}\cos\theta_1}
+\EqFit{\Phi_i=k_1(x\sin\theta_1+z\cos\theta_1)}
+\EqFit{\emvec{E}_i=(\emunit{x}\cos\theta_1-\emunit{z}\sin\theta_1)E_{i0}e^{-j\Phi_i}}
+\EqFit{\emvec{H}_i=\emunit{y}(E_{i0}/\eta_1)e^{-j\Phi_i}}
+{\small 适用／易错：绿底只标出本页入射场的方向或相位项；磁场垂直于入射面。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化：反射波的方向、场与相位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p47}{原 PPT 第 47 页}}\par
+\EqFit{\emunit{s}_r=\emunit{x}\sin\theta_1-\emunit{z}\cos\theta_1}
+\EqFit{\Phi_r=k_1(x\sin\theta_1-z\cos\theta_1)}
+\EqFit{\emvec{E}_r=(-\emunit{x}\cos\theta_1-\emunit{z}\sin\theta_1)E_{i0}e^{-j\Phi_r}}
+\EqFit{\emvec{H}_r=\emunit{y}(E_{i0}/\eta_1)e^{-j\Phi_r}}
+{\small 适用／易错：黄底提示法向传播分量翻号，切向相位保持；\ensuremath{\Phi}\ensuremath{{}_{r}} 是简写。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化的反射振幅}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p47}{原 PPT 第 47 页}}\par
+\EqFit{E_{r0\parallel}=E_{i0\parallel}}
+{\small 适用／易错：按此页的极化基矢定义，符号与垂直极化情形不同。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{斜入射实例的入射电场}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p49}{原 PPT 第 49 页}}\par
+\EqFit{\emvec{E}_i=\left(\emunit{x}\frac{\sqrt3}{2}+\emunit{y}j-\emunit{z}\frac12\right)e^{-j\pi(x+\sqrt3 z)/2}}
+{\small 适用／易错：本例的矢量系数是电场极化，指数给波矢，两者不要混读。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{界面相位匹配}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p51}{原 PPT 第 51 页}}\par
+\EqFit{k_{ix}=k_{rx}=k_{tx}=k_x}
+\EqFit{k_{iy}=k_{ry}=k_{ty}=k_y}
+{\small 适用／易错：平面界面为 xy 面；切向波矢相同，不要求法向波矢相同。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{反射定律与折射定律}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p52}{原 PPT 第 52 页}}\par
+\EqFit{\theta_i=\theta_r=\theta_1}
+\EqFit{\frac{\sin\theta_2}{\sin\theta_1}=\frac{k_1}{k_2}=\sqrt{\frac{\mu_1\varepsilon_1}{\mu_2\varepsilon_2}}=\frac{n_1}{n_2}}
+{\small 适用／易错：角从界面法线量起；来自切向波矢匹配。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{垂直极化反射场的振幅}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p53}{原 PPT 第 53 页}}\par
+\EqFit{E_{r0\perp}=R_\perp E_{i0\perp}}
+{\small 适用／易错：理想介质界面；R\ensuremath{\perp} 不必为 \ensuremath{-}1，符号及相位由菲涅耳系数决定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由入射场写垂直极化透射场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p54}{原 PPT 第 54 页}}\par
+\EqFit{\theta_1\to\theta_2,\qquad E_{i0}\to T_\perp E_{i0},\qquad (k_1,\eta_1)\to(k_2,\eta_2)}
+{\small 适用／易错：切向相位不变，透射波，同时换角、振幅和媒质参数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化斜入射要投影到切向}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p57}{原 PPT 第 57 页}}\par
+\EqFit{T_\parallel\ne1+R_\parallel\quad\text{（一般情形）}}
+{\small 适用／易错：这是本课极化基矢的约定。边界条件是切向 E 连续，不是任意方向的电场振幅直接相加。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{布儒斯特角}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p63}{原 PPT 第 63 页}}\par
+\EqFit{\theta_B=\arcsin\sqrt{\frac{\varepsilon_2}{\varepsilon_2+\varepsilon_1}}=\arctan\sqrt{\frac{\varepsilon_2}{\varepsilon_1}}}
+{\small 适用／易错：平行极化、理想非磁性介质（\ensuremath{\mu}\ensuremath{{}_{1}}=\ensuremath{\mu}\ensuremath{{}_{2}}），此角的平行极化反射系数为零。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{全反射临界角}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p65}{原 PPT 第 65 页}}\par
+\EqFit{\theta_c=\arcsin\sqrt{\frac{\varepsilon_2}{\varepsilon_1}}}
+{\small 适用／易错：此写法假定 \ensuremath{\mu}\ensuremath{{}_{1}}=\ensuremath{\mu}\ensuremath{{}_{2}}、\ensuremath{\varepsilon}\ensuremath{{}_{1}}>\ensuremath{\varepsilon}\ensuremath{{}_{2}}；角大于 \ensuremath{\theta}c 时为全反射。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{平行极化的反射系数}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p65}{原 PPT 第 65 页}}\par
+\EqFit{R_\parallel=\frac{\sqrt{\varepsilon_2/\varepsilon_1}\cos\theta_1-\sqrt{1-(\varepsilon_1/\varepsilon_2)\sin^2\theta_1}}{\sqrt{\varepsilon_2/\varepsilon_1}\cos\theta_1+\sqrt{1-(\varepsilon_1/\varepsilon_2)\sin^2\theta_1}}}
+{\small 适用／易错：无损介质，\ensuremath{\mu}\ensuremath{{}_{1}}=\ensuremath{\mu}\ensuremath{{}_{2}}；根式变为虚数时须选择满足透射场沿法向衰减的分支。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{全反射时媒质 2 一侧的倏逝场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p70}{原 PPT 第 70 页}}\par
+\EqFit{E_2=E_t=E_{i0}\lvert T_\perp\rvert e^{-\alpha z}e^{-j(k_1x\sin\theta_1-\phi_\perp)}}
+{\small 适用／易错：沿 x 推进相位，沿 z 指数衰减；这种衰减不表示存在欧姆耗散。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{淡水到空气实例的反射功率占比}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt6.html\#p72}{原 PPT 第 72 页}}\par
+\EqFit{\frac{S^{av}_{r\perp}}{S_i^{av}}=\frac{S^{av}_{r\perp}}{S^{av}_{i\perp}}\frac{S^{av}_{i\perp}}{S^{av}_{i}}=R_\perp^2\sin^2 60^\circ=0.714=71.4\%}
+{\small 适用／易错：本例入射电场与入射面夹角 60\ensuremath{{}^{\circ}}，平行极化在布儒斯特角不反射。计算针对该例，不是通用固定效率。}\par
+\section*{第 7 章 · 电磁波的辐射}
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由磁矢位求磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emvec{B}=\nabla\times \emvec{A},\qquad \emvec{H}=\frac1\mu \nabla\times \emvec{A}}
+{\small 适用／易错：在线性各向同性媒质中 B=\ensuremath{\mu}H；先取旋度，再除以磁导率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由磁矢位求电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\emvec{E}=-j\omega\emvec{A}+\frac1{j\omega\mu\varepsilon}\nabla(\nabla\cdot \emvec{A})}
+{\small 适用／易错：均匀媒质、正弦稳态；使用洛伦兹规范与本课 \ensuremath{e^{j\omega t}} 约定。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{标量位和矢量位的波动方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p03}{原 PPT 第 3 页}}\par
+\EqFit{\nabla^2\phi+k^2\phi=-\frac{\rho_v}{\varepsilon}}
+\EqFit{\nabla^2\emvec{A}+k^2\emvec{A}=-\mu\emvec{J}}
+{\small 适用／易错：频域、均匀媒质；体电荷激励电位，体电流激励磁矢位。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{均匀无源区球对称电位的通解}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p05}{原 PPT 第 5 页}}\par
+\EqFit{\phi=\frac{C_1e^{-jkr}+C_2e^{jkr}}r}
+{\small 适用／易错：在 \ensuremath{e^{j\omega t}} 约定下，两项分别向外、向内传播；无穷远辐射条件只保留向外波。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{点源格林函数与球波通解}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p06}{原 PPT 第 6 页}}\par
+\EqFit{\phi=G(r)=\frac{e^{-jkr}}{4\pi\varepsilon r}}
+\EqFit{\phi=\frac{C_1e^{-jkr}+C_2e^{jkr}}r}
+{\small 适用／易错：无界均匀媒质的单位点源放在原点。1/r 表示球面扩展，指数给传播相位。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{将点源格林函数叠加为连续源电位}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p07}{原 PPT 第 7 页}}\par
+\EqFit{\phi(\emvec{r})=\int_V G(\emvec{r}-\emvec{r}')\rho_v(\emvec{r}')\,dv'}
+\EqFit{\phi(\emvec{r})=\frac1{4\pi\varepsilon}\int_V\rho_v(\emvec{r}')\frac{e^{-jkR}}R\,dv'}
+{\small 适用／易错：R 是从源点 r\ensuremath{{}^{\prime}} 到观察点 r 的距离；积分变量是源点位置。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电位积分采用的点源格林函数}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p07}{原 PPT 第 7 页}}\par
+\EqFit{G(r)=\frac{e^{-jkr}}{4\pi\varepsilon r}}
+{\small 适用／易错：同页的黄色系方框回顾单位点源；代入积分时，r 要换成各源点到观察点的距离 R。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流源的磁矢位积分}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p08}{原 PPT 第 8 页}}\par
+\EqFit{\emvec{A}(\emvec{r})=\frac{\mu}{4\pi}\int_V \emvec{J}(\emvec{r}')\frac{e^{-jkR}}R\,dv'}
+{\small 适用／易错：电流密度是矢量，在各源点乘传播因子再叠加。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元的尺度、分布与电流元矩}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p09}{原 PPT 第 9 页}}\par
+\EqFit{l\ll\lambda,\qquad I(z)\simeq I,\qquad Il}
+{\small 适用／易错：短直电流元沿长度方向取近似均匀的电流；Il 是电流元矩，不是静电偶极矩 ql。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元的完整磁场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+{\small 适用／易错：沿 z 轴的短电流元只产生 \ensuremath{\varphi} 分量磁场。未作远场近似。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{先算磁矢位，再求电流元磁场}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p10}{原 PPT 第 10 页}}\par
+\EqFit{\emvec{A}(\emvec{r})=\frac{\mu}{4\pi}\int_V \emvec{J}(\emvec{r}')\frac{e^{-jkR}}R\,dv'}
+{\small 适用／易错：利用 A 积分和 H=旋度 A/\ensuremath{\mu}；图中的 r 与 R 分别是观察点位置大小与源点至观察点距离。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元的完整电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{E_r=\eta\frac{Il}{2\pi r^2}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+{\small 适用／易错：电场有径向和 \ensuremath{\theta} 两个分量；括号内不同阶的 1/(kr) 决定近场与远场的差别。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由磁场反求电场时用到的磁场}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p11}{原 PPT 第 11 页}}\par
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+{\small 适用／易错：取源区外的场点，用频域麦克斯韦方程联系电、磁场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{分析近远场前的完整场}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p13}{原 PPT 第 13 页}}\par
+\EqFit{E_r=\eta\frac{Il}{2\pi r^2}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+{\small 适用／易错：这是未略去任一幂次的电流元场；选择近似的依据是 kr，而不是只看 r 的数值。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{近区的相位近似}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p14}{原 PPT 第 14 页}}\par
+\EqFit{e^{-jkr}\simeq1}
+{\small 适用／易错：kr\ensuremath{\ll}1；传播相移很小，但场强中不能删去 1/r\ensuremath{{}^{2}}、1/r\ensuremath{{}^{3}} 主导项。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元近区的主导场}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p14}{原 PPT 第 14 页}}\par
+\EqFit{E_r=-j\eta\frac{Il}{2\pi k r^3}\cos\theta}
+\EqFit{E_\theta=-j\eta\frac{Il}{4\pi k r^3}\sin\theta}
+\EqFit{H_\varphi=\frac{Il}{4\pi r^2}\sin\theta}
+{\small 适用／易错：仅保留 kr\ensuremath{\ll}1 的主导项；电场随 1/r\ensuremath{{}^{3}}、磁场随 1/r\ensuremath{{}^{2}} 衰减，不能简单取 E/H=\ensuremath{\eta}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元远场只剩横向辐射场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{\eta Il}{2\lambda r}\sin\theta\,e^{-jkr}}
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{Il}{2\lambda r}\sin\theta\,e^{-jkr}=\frac{E_\theta}{\eta}}
+{\small 适用／易错：kr\ensuremath{\gg}1，忽略相对更小的近场项；E\ensuremath{\theta}、H\ensuremath{\varphi} 和径向传播方向组成右手系。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{取远区近似前的完整场}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p15}{原 PPT 第 15 页}}\par
+\EqFit{E_r=\eta\frac{Il}{2\pi r^2}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+{\small 适用／易错：从各分量中保留随 1/r 衰减的项，便得到同页绿色方框。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{远场电场、磁场的波阻抗关系}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p16}{原 PPT 第 16 页}}\par
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{\eta Il}{2\lambda r}\sin\theta\,e^{-jkr}}
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{Il}{2\lambda r}\sin\theta\,e^{-jkr}=\frac{E_\theta}{\eta}}
+{\small 适用／易错：远场；E\ensuremath{\theta} 与 H\ensuremath{\varphi} 同相，E\ensuremath{\theta}/H\ensuremath{\varphi}=\ensuremath{\eta}，能量沿径向流出。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元远场的方向因子}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p17}{原 PPT 第 17 页}}\par
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{\eta Il}{2\lambda r}\sin\theta\,e^{-jkr}}
+\EqFit{H_\varphi=j\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{Il}{2\lambda r}\sin\theta\,e^{-jkr}=\frac{E_\theta}{\eta}}
+{\small 适用／易错：两式均含 sin\ensuremath{\theta}；沿电流元轴向辐射为零，垂直轴向最大。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{归一化方向函数与电流元方向图}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p18}{原 PPT 第 18 页}}\par
+\EqFit{F(\theta,\varphi)=\frac{\lvert E(\theta,\varphi)\rvert}{E_M}}
+\EqFit{F(\theta,\varphi)=\sin\theta}
+{\small 适用／易错：固定远场观察距离，E\_M 为同一距离的最大场强。方向函数是场幅而非功率。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流元方向函数}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p19}{原 PPT 第 19 页}}\par
+\EqFit{F(\theta,\varphi)=\sin\theta}
+{\small 适用／易错：与方位角 \ensuremath{\varphi} 无关；\ensuremath{\theta} 从电流元轴线起算。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{计算辐射功率采用的电场}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p21}{原 PPT 第 21 页}}\par
+\EqFit{E_\theta=j\eta\frac{kIl}{4\pi r}\sin\theta\,e^{-jkr}=j\frac{\eta Il}{2\lambda r}\sin\theta\,e^{-jkr}}
+{\small 适用／易错：先求平均功率流密度，再在包围天线的远区球面上积分。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{辐射电阻与电流元长度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p22}{原 PPT 第 22 页}}\par
+\EqFit{P_r=\tfrac12 I^2R_r}
+\EqFit{R_r=80\pi^2\left(\frac l\lambda\right)^2}
+{\small 适用／易错：自由空间、均匀电流的短电流元。I 指峰值幅度；若代入有效值，前面的 1/2 不保留。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{短电流元的总辐射功率}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p22}{原 PPT 第 22 页}}\par
+\EqFit{P_r=40\pi^2\left(\frac{Il}{\lambda}\right)^2}
+{\small 适用／易错：自由空间，I 为峰值幅度；系数来自对整个球面积分，而非对单一方向取值。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{同时有电流源与等效磁流源的旋度方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p25}{原 PPT 第 25 页}}\par
+\EqFit{\nabla\times \emvec{E}=-\emvec{J}^m-j\omega\mu\emvec{H}}
+\EqFit{\nabla\times \emvec{H}=\emvec{J}+j\omega\varepsilon\emvec{E}}
+{\small 适用／易错：\ensuremath{e^{j\omega t}} 约定；磁流是用于等效和对偶的源，磁流项和电流项的符号并不相同。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{电流源与磁流源的对偶替换表}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p26}{原 PPT 第 26 页}}\par
+\EqFit{\emvec{E}^e\leftrightarrow\emvec{H}^m,\quad \emvec{H}^e\leftrightarrow-\emvec{E}^m}
+\EqFit{\emvec{J}\leftrightarrow\emvec{J}^m,\quad \emvec{A}\leftrightarrow\emvec{F}}
+\EqFit{\varepsilon\leftrightarrow\mu,\quad\mu\leftrightarrow\varepsilon,\quad k\leftrightarrow k,\quad\eta\leftrightarrow1/\eta}
+{\small 适用／易错：只讨论单一类型源；电场变磁场，而电源的磁场要变成负的磁源电场。每次变换都要同时替换媒质常数。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{仅有电流源时的场方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p26}{原 PPT 第 26 页}}\par
+\EqFit{\nabla\times \emvec{E}^e=-j\omega\mu\emvec{H}^e}
+\EqFit{\nabla\times \emvec{H}^e=\emvec{J}+j\omega\varepsilon\emvec{E}^e}
+{\small 适用／易错：磁流密度为零，上标 e 表示电流源产生的场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{仅有磁流源时的场方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p26}{原 PPT 第 26 页}}\par
+\EqFit{\nabla\times \emvec{H}^m=j\omega\varepsilon\emvec{E}^m}
+\EqFit{\nabla\times \emvec{E}^m=-\emvec{J}^m-j\omega\mu\emvec{H}^m}
+{\small 适用／易错：电流密度为零，上标 m 表示等效磁流源产生的场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{磁流元的尺度与磁流元矩}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p27}{原 PPT 第 27 页}}\par
+\EqFit{l\ll\lambda,\qquad I^m(z)\simeq I^m,\qquad I^m l}
+{\small 适用／易错：短段上磁流近似均匀；磁流元矩是电流元矩的对偶量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{磁流元的完整场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p28}{原 PPT 第 28 页}}\par
+\EqFit{E_\varphi=-j\frac{kI^m l}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_r=\frac{I^m l}{2\pi r^2\eta}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_\theta=j\frac{kI^m l}{4\pi r\eta}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+{\small 适用／易错：由电流元作对偶变换；电场在 \ensuremath{\varphi} 方向，磁场有 r 和 \ensuremath{\theta} 分量。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{磁流元远区辐射场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p28}{原 PPT 第 28 页}}\par
+\EqFit{E_\varphi=-j\frac{kI^m l}{4\pi r}\sin\theta\,e^{-jkr}=-j\frac{I^m l}{2\lambda r}\sin\theta\,e^{-jkr}}
+\EqFit{H_\theta=j\frac{kI^m l}{4\pi r\eta_0}\sin\theta\,e^{-jkr}=j\frac{I^m l}{2\lambda r\eta_0}\sin\theta\,e^{-jkr}=-\frac{E_\varphi}{120\pi}}
+{\small 适用／易错：自由空间、kr\ensuremath{\gg}1；E\ensuremath{\varphi} 与 H\ensuremath{\theta} 的相对负号保证能流向外，\ensuremath{\eta}\ensuremath{{}_{0}}\ensuremath{\approx}120\ensuremath{\pi} \ensuremath{\Omega}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{由电流元转换场分量时的三步替换}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p28}{原 PPT 第 28 页}}\par
+\EqFit{E_r^e\longleftrightarrow H_r^m,\quad E_\theta^e\longleftrightarrow H_\theta^m}
+\EqFit{H_\varphi^e\longleftrightarrow-E_\varphi^m,\quad\eta\longleftrightarrow1/\eta}
+{\small 适用／易错：原页分别标亮相应分量及阻抗，合并成一条便于核对的转换关系。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{读小圆环源点图：环元弧长与极角}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\mathrm d l'=a\,\mathrm d\varphi',\qquad \theta'=\pi/2}
+{\small 适用／易错：积分源点位于 xy 平面上，a 是环半径，\ensuremath{\varphi}\ensuremath{{}^{\prime}} 以弧度计；\ensuremath{\theta}\ensuremath{{}^{\prime}} 是源点极角，不是场点极角 \ensuremath{\theta}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小圆电流环的矢位起点}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p29}{原 PPT 第 29 页}}\par
+\EqFit{\emvec{A}(\emvec{r})=\frac{\mu}{4\pi}\int_V \emvec{J}(\emvec{r}')\frac{e^{-jkR}}R\,dv'}
+{\small 适用／易错：观察点到不同环元的距离不同；对各源点的矢量贡献积分。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小电流环的等效磁流元矩}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{I^m l=jk a^2 I\pi\eta=j\omega\mu I A_0}
+{\small 适用／易错：半径为 a 的单匝圆环，面积 A\ensuremath{{}_{0}}=\ensuremath{\pi}a\ensuremath{{}^{2}}，电流取峰值；该等效只在电小环近似下成立。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{与小圆环对照的磁流元场}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{E_\varphi=-j\frac{kI^m l}{4\pi r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_r=\frac{I^m l}{2\pi r^2\eta}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_\theta=j\frac{kI^m l}{4\pi r\eta}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+{\small 适用／易错：用等效磁流元矩替换 I\ensuremath{{}^{m}}l，才得到同页的小电流环场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小电流环的完整场分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p30}{原 PPT 第 30 页}}\par
+\EqFit{E_\varphi=\frac{\eta(ka)^2 I}{4r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_r=\frac{jka^2I}{2r^2}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_\theta=-\frac{(ka)^2 I}{4r}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+{\small 适用／易错：半径 a 远小于波长，环上电流近似均匀。式子尚包含感应区、近区项。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小电流环的自由空间远场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{E_\varphi=\frac{\eta_0(ka)^2 I}{4r}\sin\theta\,e^{-jkr}=\frac{120\pi^2 A_0 I}{r\lambda^2}\sin\theta\,e^{-jkr}}
+\EqFit{H_\theta=-\frac{(ka)^2 I}{4r}\sin\theta\,e^{-jkr}=-\frac{\pi A_0 I}{r\lambda^2}\sin\theta\,e^{-jkr}}
+{\small 适用／易错：kr\ensuremath{\gg}1；A\ensuremath{{}_{0}} 是小环面积，E\ensuremath{\varphi} 与 H\ensuremath{\theta} 的符号确保功率沿 +r 方向。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{取小电流环远场近似前的完整场}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p31}{原 PPT 第 31 页}}\par
+\EqFit{E_\varphi=\frac{\eta(ka)^2 I}{4r}\sin\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_r=\frac{jka^2I}{2r^2}\cos\theta\left(1+\frac1{jkr}\right)e^{-jkr}}
+\EqFit{H_\theta=-\frac{(ka)^2 I}{4r}\sin\theta\left(1+\frac1{jkr}-\frac1{k^2r^2}\right)e^{-jkr}}
+{\small 适用／易错：同页黄色系方框保留各阶项；将完整场中的 1/r 项单独取出即为远场。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小电流环方向图的半功率波束宽度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p33}{原 PPT 第 33 页}}\par
+\EqFit{F(\theta)=\sin\theta,\qquad HP=90^\circ}
+{\small 适用／易错：绿底方向图标出 sin\ensuremath{\theta} 与 90\ensuremath{{}^{\circ}}。功率正比于 sin\ensuremath{{}^{2}}\ensuremath{\theta}，两侧半功率角分别为 45\ensuremath{{}^{\circ}}、135\ensuremath{{}^{\circ}}，两者相差 90\ensuremath{{}^{\circ}}。}\par
+\Needspace{4\baselineskip}\medskip\noindent\textbf{小电流环的辐射电阻}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt7.html\#p34}{原 PPT 第 34 页}}\par
+\EqFit{P_r=\tfrac12 I^2 R_r}
+\EqFit{R_r=320\pi^4\left(\frac{A_0}{\lambda^2}\right)^2\simeq31200\left(\frac{A_0}{\lambda^2}\right)^2\simeq197\left(\frac C\lambda\right)^4}
+{\small 适用／易错：单匝电小圆环，自由空间、峰值电流；C=2\ensuremath{\pi}a 为周长。197 和 31200 均为约数。}\par
+\end{document}

@@ -1,0 +1,4231 @@
+{
+  "version": "2026-12-03",
+  "coverage": "范围为现有教师原课件。彩底必须在公式下方；不计字体颜色、空心边框、题号、标题和无公式的配图。相邻同主题色块按同一页分组，不同页的重复提示各留原页入口。",
+  "chapters": [
+    {
+      "id": 0,
+      "title": "绪论",
+      "pages": 20,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt0.html#p01",
+      "cardCount": 0
+    },
+    {
+      "id": 1,
+      "title": "第 1 章 · 矢量分析",
+      "pages": 42,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt1.html#p01",
+      "cardCount": 69
+    },
+    {
+      "id": 2,
+      "title": "第 2 章 · 电磁场基本方程",
+      "pages": 57,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt2.html#p01",
+      "cardCount": 46
+    },
+    {
+      "id": 3,
+      "title": "第 3 章 · 静电场及其边值问题解法",
+      "pages": 24,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt3.html#p01",
+      "cardCount": 15
+    },
+    {
+      "id": 4,
+      "title": "第 4 章 · 原课件未提供",
+      "pages": null,
+      "reviewed": [],
+      "sourceState": "notProvided",
+      "cardCount": 0
+    },
+    {
+      "id": 5,
+      "title": "第 5 章 · 时变电磁场和平面电磁波",
+      "pages": 78,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt5.html#p01",
+      "cardCount": 48
+    },
+    {
+      "id": 6,
+      "title": "第 6 章 · 平面电磁波的反射和折射",
+      "pages": 74,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt6.html#p01",
+      "cardCount": 40
+    },
+    {
+      "id": 7,
+      "title": "第 7 章 · 电磁波的辐射",
+      "pages": 35,
+      "reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "sourceState": "verified",
+      "deckUrl": "https://gandizm.github.io/study-site/ppt7.html#p01",
+      "cardCount": 42
+    }
+  ],
+  "formulas": [
+    {
+      "id": "em1-p02-b004",
+      "chapter": 1,
+      "page": 2,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "矢量的直角坐标分解",
+      "tex": [
+        "\\emvec{A}=\\emunit{x}A_x+\\emunit{y}A_y+\\emunit{z}A_z"
+      ],
+      "condition": "三条单位轴相互垂直；分量是带正负号的投影。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p02",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p02-b005",
+      "chapter": 1,
+      "page": 2,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿给定矢量的单位方向",
+      "tex": [
+        "\\begin{aligned}\\emunit{A}&=\\frac{\\emvec{A}}{A}=\\emunit{x}\\frac{A_x}{A}+\\emunit{y}\\frac{A_y}{A}+\\emunit{z}\\frac{A_z}{A}\\\\&=\\emunit{x}\\cos\\alpha+\\emunit{y}\\cos\\beta+\\emunit{z}\\cos\\gamma\\end{aligned}"
+      ],
+      "condition": "A 是矢量的模，A≠0；三个角分别是与正 x、y、z 轴的夹角。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p02",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p03-b007",
+      "chapter": 1,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两矢量点乘",
+      "tex": [
+        "\\emvec{A}\\cdot\\emvec{B}=AB\\cos\\alpha_{AB}"
+      ],
+      "condition": "A、B 是模长，两矢量夹角取 0 至 π；结果是标量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p03-b009",
+      "chapter": 1,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "点乘的直角坐标分量式",
+      "tex": [
+        "\\emvec{A}\\cdot\\emvec{B}=A_xB_x+A_yB_y+A_zB_z"
+      ],
+      "condition": "使用同一组正交单位基矢。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p03-b010",
+      "chapter": 1,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "正交单位基矢的点积",
+      "tex": [
+        "\\emunit{x}_i\\cdot\\emunit{x}_j=\\begin{cases}1,&i=j\\\\0,&i\\ne j\\end{cases}"
+      ],
+      "condition": "同一组正交归一基中，同一根正向轴点乘得 1，不同轴得 0；不能把反向平行的向量也判为 1。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p04-b012",
+      "chapter": 1,
+      "page": 4,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两矢量叉乘",
+      "tex": [
+        "\\emvec{A}\\times\\emvec{B}=\\emunit{n}AB\\sin\\alpha_{AB}"
+      ],
+      "condition": "按从 A 转向 B 的右手法则确定法向；交换顺序，符号相反。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p04",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p04-b013",
+      "chapter": 1,
+      "page": 4,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "正交单位基矢的叉积",
+      "tex": [
+        "\\emunit{x}_i\\times\\emunit{x}_j=\\begin{cases}0,&i=j\\\\\\emunit{n},&i\\ne j\\end{cases}"
+      ],
+      "condition": "不同轴的结果沿右手法向；换序后法向反转。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p04",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p04-b014",
+      "chapter": 1,
+      "page": 4,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "叉积的展开与行列式",
+      "tex": [
+        "\\begin{aligned}\\emvec{A}\\times\\emvec{B}&=(\\emunit{x}A_x+\\emunit{y}A_y+\\emunit{z}A_z)\\times(\\emunit{x}B_x+\\emunit{y}B_y+\\emunit{z}B_z)\\\\&=\\emunit{x}(A_yB_z-A_zB_y)+\\emunit{y}(A_zB_x-A_xB_z)+\\emunit{z}(A_xB_y-A_yB_x)\\\\&=\\begin{vmatrix}\\emunit{x}&\\emunit{y}&\\emunit{z}\\\\ A_x&A_y&A_z\\\\B_x&B_y&B_z\\end{vmatrix}\\end{aligned}"
+      ],
+      "condition": "右手直角坐标系；展开时留意 y 分量的符号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p04",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p05-b016",
+      "chapter": 1,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标量三重积的循环置换",
+      "tex": [
+        "\\emvec{A}\\cdot(\\emvec{B}\\times\\emvec{C})=\\emvec{B}\\cdot(\\emvec{C}\\times\\emvec{A})=\\emvec{C}\\cdot(\\emvec{A}\\times\\emvec{B})"
+      ],
+      "condition": "循环调换 A、B、C 不改数值；只交换其中两个会变号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p05-b017",
+      "chapter": 1,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "矢量三重积",
+      "tex": [
+        "\\emvec{A}\\times(\\emvec{B}\\times\\emvec{C})=\\emvec{B}(\\emvec{A}\\cdot\\emvec{C})-\\emvec{C}(\\emvec{A}\\cdot\\emvec{B})"
+      ],
+      "condition": "括号不能任意移动；结果是 B、C 两个矢量的线性组合。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p06-b021",
+      "chapter": 1,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "穿过曲面的通量",
+      "tex": [
+        "\\Psi=\\int_S\\emvec{A}\\cdot\\emdiff{s}=\\int_S\\emvec{A}\\cdot\\emunit{n}\\,\\mathrm ds"
+      ],
+      "condition": "开曲面先指定正法向；闭曲面通常取外法向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p06",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p07-b025",
+      "chapter": 1,
+      "page": 7,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "散度的通量定义",
+      "tex": [
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\int_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}"
+      ],
+      "condition": "S 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p07",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p08-b027",
+      "chapter": 1,
+      "page": 8,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "一对相对侧面的净通量",
+      "tex": [
+        "\\Delta\\Psi_{rl}=\\Delta\\Psi_r+\\Delta\\Psi_l=\\frac{\\partial A_y}{\\partial y}\\,\\Delta x\\,\\Delta y\\,\\Delta z+\\cdots"
+      ],
+      "condition": "长方体的这两面垂直 y 轴且法向相反；省略项为高阶小量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p08",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p09-b028",
+      "chapter": 1,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "散度的算符记号",
+      "tex": [
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\nabla\\cdot\\emvec{A}"
+      ],
+      "condition": "结果是标量，不是矢量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p09-b029",
+      "chapter": 1,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "从闭面通量到散度分量式",
+      "tex": [
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+      ],
+      "condition": "场可微；分量式在直角坐标系下使用。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p09-b030",
+      "chapter": 1,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "直角坐标中的哈密顿算符",
+      "tex": [
+        "\\nabla=\\emunit{x}\\frac{\\partial}{\\partial x}+\\emunit{y}\\frac{\\partial}{\\partial y}+\\emunit{z}\\frac{\\partial}{\\partial z}"
+      ],
+      "condition": "它是作用在后方函数或场上的微分算符。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p10-b031",
+      "chapter": 1,
+      "page": 10,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "散度定理",
+      "tex": [
+        "\\int_V\\nabla\\cdot\\emvec{A}\\,\\mathrm dv=\\oint_S\\emvec{A}\\cdot\\emdiff{s}"
+      ],
+      "condition": "S 是 V 的闭合边界，取外法向；普通形式要求场在域内足够光滑。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p10-b032",
+      "chapter": 1,
+      "page": 10,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标量乘矢量的散度",
+      "tex": [
+        "\\nabla\\cdot(\\phi\\emvec{A})=\\phi\\,\\nabla\\cdot\\emvec{A}+\\emvec{A}\\cdot\\nabla\\phi"
+      ],
+      "condition": "φ 是可微标量，A 是可微矢量场；结果是标量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p10-b033",
+      "chapter": 1,
+      "page": 10,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "梯度的直角坐标展开",
+      "tex": [
+        "\\nabla\\phi=\\left(\\emunit{x}\\frac{\\partial}{\\partial x}+\\emunit{y}\\frac{\\partial}{\\partial y}+\\emunit{z}\\frac{\\partial}{\\partial z}\\right)\\phi=\\emunit{x}\\frac{\\partial\\phi}{\\partial x}+\\emunit{y}\\frac{\\partial\\phi}{\\partial y}+\\emunit{z}\\frac{\\partial\\phi}{\\partial z}"
+      ],
+      "condition": "φ 是可微标量场；梯度是矢量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p14-b037",
+      "chapter": 1,
+      "page": 14,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿闭合曲线的环量",
+      "tex": [
+        "\\Gamma=\\oint_l\\emvec{A}\\cdot\\emdiff{l}"
+      ],
+      "condition": "先选绕行正向；反向积分，环量反号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p14",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p15-b038",
+      "chapter": 1,
+      "page": 15,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "旋度的环量密度定义",
+      "tex": [
+        "\\operatorname{curl}\\emvec{A}=\\emunit{n}\\lim_{\\Delta s\\to0}\\frac{\\left[\\oint_l\\emvec{A}\\cdot\\emdiff{l}\\right]_{\\max}}{\\Delta s}"
+      ],
+      "condition": "对经过该点的面元取向寻找最大环量密度，其正法向即旋度方向；绕行与法向按右手关系相配。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p16-b039",
+      "chapter": 1,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "旋度的直角坐标分量式",
+      "tex": [
+        "\\begin{aligned}\\operatorname{curl}\\emvec{A}={}&\\emunit{x}\\left(\\frac{\\partial A_z}{\\partial y}-\\frac{\\partial A_y}{\\partial z}\\right)+\\emunit{y}\\left(\\frac{\\partial A_x}{\\partial z}-\\frac{\\partial A_z}{\\partial x}\\right)\\\\&+\\emunit{z}\\left(\\frac{\\partial A_y}{\\partial x}-\\frac{\\partial A_x}{\\partial y}\\right)\\end{aligned}"
+      ],
+      "condition": "三个分量都是横向偏导之差；按 x、y、z 顺序循环。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p16-b040",
+      "chapter": 1,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "旋度的直角坐标行列式",
+      "tex": [
+        "\\nabla\\times\\emvec{A}=\\begin{vmatrix}\\emunit{x}&\\emunit{y}&\\emunit{z}\\\\\\partial/\\partial x&\\partial/\\partial y&\\partial/\\partial z\\\\A_x&A_y&A_z\\end{vmatrix}"
+      ],
+      "condition": "仅适用于直角坐标；第二行偏导作用在第三行分量上。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p16-b041",
+      "chapter": 1,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "旋度的算符记号",
+      "tex": [
+        "\\operatorname{curl}\\emvec{A}=\\nabla\\times\\emvec{A}"
+      ],
+      "condition": "结果是矢量；叉乘符号不是点乘。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p17-b042",
+      "chapter": 1,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标量乘矢量的旋度",
+      "tex": [
+        "\\nabla\\times(\\phi\\emvec{A})=\\phi(\\nabla\\times\\emvec{A})+(\\nabla\\phi)\\times\\emvec{A}"
+      ],
+      "condition": "第二项先写梯度再叉乘 A；对调会变号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p17-b043",
+      "chapter": 1,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两矢量叉积的散度",
+      "tex": [
+        "\\nabla\\cdot(\\emvec{A}\\times\\emvec{B})=\\emvec{B}\\cdot(\\nabla\\times\\emvec{A})-\\emvec{A}\\cdot(\\nabla\\times\\emvec{B})"
+      ],
+      "condition": "A、B 为可微矢量场；结果为标量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p17-b044",
+      "chapter": 1,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "旋度的散度",
+      "tex": [
+        "\\nabla\\cdot(\\nabla\\times\\emvec{A})=0"
+      ],
+      "condition": "混合二阶偏导可交换时成立。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p17-b045",
+      "chapter": 1,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "双重旋度",
+      "tex": [
+        "\\nabla\\times(\\nabla\\times\\emvec{A})=\\nabla(\\nabla\\cdot\\emvec{A})-\\nabla^2\\emvec{A}"
+      ],
+      "condition": "要求相应二阶导数存在；后一项是矢量拉普拉斯算符。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p18-b046",
+      "chapter": 1,
+      "page": 18,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "斯托克斯定理",
+      "tex": [
+        "\\int_S(\\nabla\\times\\emvec{A})\\cdot\\emdiff{s}=\\oint_l\\emvec{A}\\cdot\\emdiff{l}"
+      ],
+      "condition": "l 为 S 的正向边界，法向和绕行方向按右手关系确定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p18",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p20-b048",
+      "chapter": 1,
+      "page": 20,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "面积矢量参与的标量三重积",
+      "tex": [
+        "(\\emvec{C}\\times\\emvec{A})\\cdot\\emdiff{s}=\\emdiff{s}\\cdot(\\emvec{C}\\times\\emvec{A})=\\emvec{C}\\cdot(\\emvec{A}\\times\\emdiff{s})"
+      ],
+      "condition": "点乘结果为标量；适用于该页由散度定理推导矢量积分恒等式的换序步骤。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p20",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p21-b050",
+      "chapter": 1,
+      "page": 21,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "比较表：散度的定义与分量",
+      "tex": [
+        "\\nabla\\cdot\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+      ],
+      "condition": "S 取闭合外法面；散度衡量单位体积的净通出量，是标量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p21-b051",
+      "chapter": 1,
+      "page": 21,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "比较表：旋度的定义与分量",
+      "tex": [
+        "\\begin{aligned}\\nabla\\times\\emvec{A}&=\\emunit{n}\\lim_{\\Delta s\\to0}\\frac{\\left[\\oint_l\\emvec{A}\\cdot\\emdiff{l}\\right]_{\\max}}{\\Delta s}\\\\&=\\emunit{x}\\!\\left(\\frac{\\partial A_z}{\\partial y}-\\frac{\\partial A_y}{\\partial z}\\right)+\\emunit{y}\\!\\left(\\frac{\\partial A_x}{\\partial z}-\\frac{\\partial A_z}{\\partial x}\\right)+\\emunit{z}\\!\\left(\\frac{\\partial A_y}{\\partial x}-\\frac{\\partial A_x}{\\partial y}\\right)\\end{aligned}"
+      ],
+      "condition": "旋度指向最大环量密度对应的正法向；分量写法取直角坐标。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p23-b065",
+      "chapter": 1,
+      "page": 23,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿指定方向的导数：链式法则",
+      "tex": [
+        "\\frac{\\partial\\phi}{\\partial l}=\\frac{\\partial\\phi}{\\partial x}\\frac{\\partial x}{\\partial l}+\\frac{\\partial\\phi}{\\partial y}\\frac{\\partial y}{\\partial l}+\\frac{\\partial\\phi}{\\partial z}\\frac{\\partial z}{\\partial l}=\\frac{\\partial\\phi}{\\partial x}\\cos\\alpha+\\frac{\\partial\\phi}{\\partial y}\\cos\\beta+\\frac{\\partial\\phi}{\\partial z}\\cos\\gamma"
+      ],
+      "condition": "l 为沿指定单位方向的长度；三个余弦分别是该方向在正 x、y、z 轴上的投影。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p23",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p23-b066",
+      "chapter": 1,
+      "page": 23,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "方向导数是梯度的投影",
+      "tex": [
+        "\\frac{\\partial\\phi}{\\partial l}=\\nabla\\phi\\cdot\\emunit{l}=|\\nabla\\phi|\\cos\\angle(\\nabla\\phi,\\emunit{l})"
+      ],
+      "condition": "方向矢量必须归一化，否则得到的不是单位长度上的变化率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p23",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p23-b067",
+      "chapter": 1,
+      "page": 23,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "方向导数中用到的梯度展开",
+      "tex": [
+        "\\nabla\\phi=\\left(\\emunit{x}\\frac{\\partial}{\\partial x}+\\emunit{y}\\frac{\\partial}{\\partial y}+\\emunit{z}\\frac{\\partial}{\\partial z}\\right)\\phi=\\emunit{x}\\frac{\\partial\\phi}{\\partial x}+\\emunit{y}\\frac{\\partial\\phi}{\\partial y}+\\emunit{z}\\frac{\\partial\\phi}{\\partial z}"
+      ],
+      "condition": "该式在本页为黄底；与绿底的方向导数结论分开标注。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p23",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p24-b069",
+      "chapter": 1,
+      "page": 24,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "梯度的定义记号与分量",
+      "tex": [
+        "\\operatorname{grad}\\phi=\\nabla\\phi=\\emunit{x}\\frac{\\partial\\phi}{\\partial x}+\\emunit{y}\\frac{\\partial\\phi}{\\partial y}+\\emunit{z}\\frac{\\partial\\phi}{\\partial z}"
+      ],
+      "condition": "在梯度非零点，梯度方向为标量场增长最快的方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p24",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b070",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "等值面方程",
+      "tex": [
+        "\\phi(x,y,z)=\\mathrm{const}"
+      ],
+      "condition": "同一等值面上场值相同；在梯度非零处，梯度垂直于等值面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b071",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两个标量乘积的梯度",
+      "tex": [
+        "\\nabla(\\phi\\psi)=\\phi\\nabla\\psi+\\psi\\nabla\\phi"
+      ],
+      "condition": "φ、ψ 均为可微标量场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b072",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两个标量商的梯度",
+      "tex": [
+        "\\nabla\\!\\left(\\frac{\\phi}{\\psi}\\right)=\\frac{\\psi\\nabla\\phi-\\phi\\nabla\\psi}{\\psi^2}"
+      ],
+      "condition": "φ、ψ 可微且 ψ≠0；分子减号顺序不能颠倒。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b073",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "复合函数的梯度",
+      "tex": [
+        "\\nabla f(\\phi)=f'(\\phi)\\nabla\\phi"
+      ],
+      "condition": "一元函数 f 与标量场 φ 可微。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b074",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "梯度的旋度",
+      "tex": [
+        "\\nabla\\times\\nabla\\phi=0"
+      ],
+      "condition": "混合二阶偏导可交换时成立。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p25-b075",
+      "chapter": 1,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "梯度的散度与标量拉普拉斯",
+      "tex": [
+        "\\nabla\\cdot\\nabla\\phi=\\nabla^2\\phi=\\frac{\\partial^2\\phi}{\\partial x^2}+\\frac{\\partial^2\\phi}{\\partial y^2}+\\frac{\\partial^2\\phi}{\\partial z^2}"
+      ],
+      "condition": "最后一项为直角坐标下三个纯二阶偏导之和。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p29-b078",
+      "chapter": 1,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "格林第一恒等式",
+      "tex": [
+        "\\begin{aligned}\\int_V(\\phi\\nabla^2\\psi+\\nabla\\psi\\cdot\\nabla\\phi)\\,\\mathrm dv&=\\oint_S(\\phi\\nabla\\psi)\\cdot\\emunit{n}\\,\\mathrm ds\\\\&=\\oint_S\\phi\\,\\frac{\\partial\\psi}{\\partial n}\\,\\mathrm ds\\end{aligned}"
+      ],
+      "condition": "S=∂V 取外法向；φ、ψ 具有所需导数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p29-b077",
+      "chapter": 1,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "格林第二恒等式",
+      "tex": [
+        "\\int_V(\\phi\\nabla^2\\psi-\\psi\\nabla^2\\phi)\\,\\mathrm dv=\\oint_S\\left(\\phi\\frac{\\partial\\psi}{\\partial n}-\\psi\\frac{\\partial\\phi}{\\partial n}\\right)\\mathrm ds"
+      ],
+      "condition": "交换 φ、ψ 后用第一恒等式相减；法向导数均取外法向。标量与拉普拉斯项相乘，不是点积。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p31-b081",
+      "chapter": 1,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小结：直角坐标的梯度",
+      "tex": [
+        "\\operatorname{grad}\\phi=\\nabla\\phi=\\emunit{x}\\frac{\\partial\\phi}{\\partial x}+\\emunit{y}\\frac{\\partial\\phi}{\\partial y}+\\emunit{z}\\frac{\\partial\\phi}{\\partial z}"
+      ],
+      "condition": "梯度作用于标量，结果是矢量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p31-b082",
+      "chapter": 1,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小结：散度与净通量",
+      "tex": [
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\nabla\\cdot\\emvec{A}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+      ],
+      "condition": "闭面取外法向；最后一式限直角坐标。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p31-b083",
+      "chapter": 1,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小结：旋度与环量密度",
+      "tex": [
+        "\\operatorname{curl}\\emvec{A}=\\emunit{n}\\lim_{\\Delta s\\to0}\\frac{\\left[\\oint_l\\emvec{A}\\cdot\\emdiff{l}\\right]_{\\max}}{\\Delta s}=\\nabla\\times\\emvec{A}=\\begin{vmatrix}\\emunit{x}&\\emunit{y}&\\emunit{z}\\\\\\partial/\\partial x&\\partial/\\partial y&\\partial/\\partial z\\\\A_x&A_y&A_z\\end{vmatrix}"
+      ],
+      "condition": "l 正向依右手法则；行列式写法限直角坐标。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p32-b085",
+      "chapter": 1,
+      "page": 32,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标的矢量分解",
+      "tex": [
+        "\\emvec{A}=\\emunit{\\rho}A_\\rho+\\emunit{\\varphi}A_\\varphi+\\emunit{z}A_z"
+      ],
+      "condition": "ρ 是到 z 轴的距离；两条水平基矢随方位角改变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p32",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p32-b086",
+      "chapter": 1,
+      "page": 32,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标的三个长度元",
+      "tex": [
+        "\\mathrm dl_\\rho=\\mathrm d\\rho,\\quad\\mathrm dl_\\varphi=\\rho\\,\\mathrm d\\varphi,\\quad\\mathrm dl_z=\\mathrm dz"
+      ],
+      "condition": "角度用弧度；方位角乘半径才是弧长。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p32",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p33-b089",
+      "chapter": 1,
+      "page": 33,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标的体积元",
+      "tex": [
+        "\\mathrm dv=\\mathrm dl_\\rho\\,\\mathrm dl_\\varphi\\,\\mathrm dl_z=\\rho\\,\\mathrm d\\rho\\,\\mathrm d\\varphi\\,\\mathrm dz"
+      ],
+      "condition": "三个相互垂直的局部长度相乘。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p33",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p34-b090",
+      "chapter": 1,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标的矢量分解",
+      "tex": [
+        "\\emvec{A}=\\emunit{r}A_r+\\emunit{\\theta}A_\\theta+\\emunit{\\varphi}A_\\varphi"
+      ],
+      "condition": "θ 自正 z 轴量起，φ 为方位角；基矢随位置变化。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p34-b091",
+      "chapter": 1,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标的三个长度元",
+      "tex": [
+        "\\mathrm dl_r=\\mathrm dr,\\quad\\mathrm dl_\\theta=r\\,\\mathrm d\\theta,\\quad\\mathrm dl_\\varphi=r\\sin\\theta\\,\\mathrm d\\varphi"
+      ],
+      "condition": "角度用弧度；方位方向的转动半径是 r sinθ，而非 r。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p35-b094",
+      "chapter": 1,
+      "page": 35,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标的体积元",
+      "tex": [
+        "\\mathrm dv=\\mathrm dl_r\\,\\mathrm dl_\\theta\\,\\mathrm dl_\\varphi=r^2\\sin\\theta\\,\\mathrm dr\\,\\mathrm d\\theta\\,\\mathrm d\\varphi"
+      ],
+      "condition": "极角自正 z 轴量起；不要漏掉 sinθ。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p35",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p36-b095",
+      "chapter": 1,
+      "page": 36,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "三种坐标转换：绿底示意图中的投影",
+      "tex": [
+        "z=r\\cos\\theta,\\quad x=\\rho\\cos\\varphi,\\quad y=\\rho\\sin\\varphi"
+      ],
+      "condition": "此处是绿底图中直接印出的三条等式；右边白底公式组不算额外彩底公式。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p36",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p37-b098",
+      "chapter": 1,
+      "page": 37,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "方向余弦表：柱坐标基相对于直角坐标基",
+      "tex": [
+        "\\begin{pmatrix}\\emunit{\\rho}\\\\\\emunit{\\varphi}\\\\\\emunit{z}\\end{pmatrix}=\\begin{pmatrix}\\cos\\varphi&\\sin\\varphi&0\\\\-\\sin\\varphi&\\cos\\varphi&0\\\\0&0&1\\end{pmatrix}\\begin{pmatrix}\\emunit{x}\\\\\\emunit{y}\\\\\\emunit{z}\\end{pmatrix}"
+      ],
+      "condition": "等价整理绿底表1.6-1：每一行是左侧单位矢量在右侧三个轴上的投影。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p37",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p37-b115",
+      "chapter": 1,
+      "page": 37,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "方向余弦表：球坐标基相对于柱坐标基",
+      "tex": [
+        "\\begin{pmatrix}\\emunit{r}\\\\\\emunit{\\theta}\\\\\\emunit{\\varphi}\\end{pmatrix}=\\begin{pmatrix}\\sin\\theta&0&\\cos\\theta\\\\\\cos\\theta&0&-\\sin\\theta\\\\0&1&0\\end{pmatrix}\\begin{pmatrix}\\emunit{\\rho}\\\\\\emunit{\\varphi}\\\\\\emunit{z}\\end{pmatrix}"
+      ],
+      "condition": "等价整理绿底表1.6-2；此处柱坐标按 ρ、φ、z 排列。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p37",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p38-b131",
+      "chapter": 1,
+      "page": 38,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "方向余弦表：球坐标基相对于直角坐标基",
+      "tex": [
+        "\\begin{pmatrix}\\emunit{r}\\\\\\emunit{\\theta}\\\\\\emunit{\\varphi}\\end{pmatrix}=\\begin{pmatrix}\\sin\\theta\\cos\\varphi&\\sin\\theta\\sin\\varphi&\\cos\\theta\\\\\\cos\\theta\\cos\\varphi&\\cos\\theta\\sin\\varphi&-\\sin\\theta\\\\-\\sin\\varphi&\\cos\\varphi&0\\end{pmatrix}\\begin{pmatrix}\\emunit{x}\\\\\\emunit{y}\\\\\\emunit{z}\\end{pmatrix}"
+      ],
+      "condition": "按表1.6-3三行读取；若把直角坐标基写成球坐标基的组合，需沿列读取。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p38",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p38-b147",
+      "chapter": 1,
+      "page": 38,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "径向单位矢量在直角坐标中的展开",
+      "tex": [
+        "\\emunit{r}=\\emunit{x}\\sin\\theta\\cos\\varphi+\\emunit{y}\\sin\\theta\\sin\\varphi+\\emunit{z}\\cos\\theta"
+      ],
+      "condition": "对应绿表中 r̂ 行；θ 自正 z 轴量起。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p38",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p38-b148",
+      "chapter": 1,
+      "page": 38,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "x 轴单位矢量在球坐标中的展开",
+      "tex": [
+        "\\emunit{x}=\\emunit{r}\\sin\\theta\\cos\\varphi+\\emunit{\\theta}\\cos\\theta\\cos\\varphi-\\emunit{\\varphi}\\sin\\varphi"
+      ],
+      "condition": "读取绿表中 x̂ 列；注意方位项为负号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p38",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p38-b146",
+      "chapter": 1,
+      "page": 38,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标分量换算为 x 分量",
+      "tex": [
+        "A_x=\\emvec{A}\\cdot\\emunit{x}=A_r\\sin\\theta\\cos\\varphi+A_\\theta\\cos\\theta\\cos\\varphi-A_\\varphi\\sin\\varphi"
+      ],
+      "condition": "投影使用本页表1.6-3的 x 列，末项是负号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p38",
+      "sourceKind": "page",
+      "erratum": {
+        "originalTex": "A_x=\\emvec{A}\\cdot\\emunit{x}=A_r\\sin\\theta\\cos\\varphi+A_\\theta\\cos\\theta\\cos\\varphi+A_\\varphi\\sin\\varphi",
+        "correctedTex": "A_x=\\emvec{A}\\cdot\\emunit{x}=A_r\\sin\\theta\\cos\\varphi+A_\\theta\\cos\\theta\\cos\\varphi-A_\\varphi\\sin\\varphi",
+        "why": "同页表 1.6-3 与上方 x 轴单位矢量展开均给出 φ̂·x̂ = −sinφ；原页最下方把最后一项印成加号。"
+      }
+    },
+    {
+      "id": "em1-p39-b149",
+      "chapter": 1,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "直角坐标中的 ∇",
+      "tex": [
+        "\\nabla=\\emunit{x}\\frac{\\partial}{\\partial x}+\\emunit{y}\\frac{\\partial}{\\partial y}+\\emunit{z}\\frac{\\partial}{\\partial z}"
+      ],
+      "condition": "直角坐标的基矢不随位置改变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p39-b150",
+      "chapter": 1,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标中的 ∇",
+      "tex": [
+        "\\nabla=\\emunit{\\rho}\\frac{\\partial}{\\partial\\rho}+\\emunit{\\varphi}\\frac1{\\rho}\\frac{\\partial}{\\partial\\varphi}+\\emunit{z}\\frac{\\partial}{\\partial z}"
+      ],
+      "condition": "在 ρ≠0 的坐标图中使用；若作用于矢量，还要对基矢求导。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p39-b151",
+      "chapter": 1,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标中的 ∇",
+      "tex": [
+        "\\nabla=\\emunit{r}\\frac{\\partial}{\\partial r}+\\emunit{\\theta}\\frac1r\\frac{\\partial}{\\partial\\theta}+\\emunit{\\varphi}\\frac1{r\\sin\\theta}\\frac{\\partial}{\\partial\\varphi}"
+      ],
+      "condition": "在 r≠0 且 sinθ≠0 的坐标图中使用；球坐标基矢不是常矢量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p39-b153",
+      "chapter": 1,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标量乘矢量对一个坐标求偏导",
+      "tex": [
+        "\\frac{\\partial(\\psi\\emvec{F})}{\\partial u_1}=\\psi\\frac{\\partial\\emvec{F}}{\\partial u_1}+\\emvec{F}\\frac{\\partial\\psi}{\\partial u_1}"
+      ],
+      "condition": "ψ 是标量，F 是矢量；其余自变量固定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p40-b154",
+      "chapter": 1,
+      "page": 40,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱基矢对方位角求导",
+      "tex": [
+        "\\begin{aligned}\\frac{\\partial\\emunit{\\rho}}{\\partial\\varphi}&=-\\emunit{x}\\sin\\varphi+\\emunit{y}\\cos\\varphi=\\emunit{\\varphi}\\\\\\frac{\\partial\\emunit{\\varphi}}{\\partial\\varphi}&=-\\emunit{x}\\cos\\varphi-\\emunit{y}\\sin\\varphi=-\\emunit{\\rho}\\end{aligned}"
+      ],
+      "condition": "旋转等距的两条单位矢量方向不同；第二式负号不可省略。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p40",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p40-b155",
+      "chapter": 1,
+      "page": 40,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标的散度",
+      "tex": [
+        "\\nabla\\cdot\\emvec{A}=\\frac1{\\rho}\\frac{\\partial(\\rho A_\\rho)}{\\partial\\rho}+\\frac1{\\rho}\\frac{\\partial A_\\varphi}{\\partial\\varphi}+\\frac{\\partial A_z}{\\partial z}"
+      ],
+      "condition": "ρ≠0；第一项偏导作用在整体 ρAρ 上。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p40",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p40-b156",
+      "chapter": 1,
+      "page": 40,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆柱坐标旋度的行列式",
+      "tex": [
+        "\\nabla\\times\\emvec{A}=\\frac1{\\rho}\\begin{vmatrix}\\emunit{\\rho}&\\rho\\emunit{\\varphi}&\\emunit{z}\\\\\\partial/\\partial\\rho&\\partial/\\partial\\varphi&\\partial/\\partial z\\\\ A_\\rho&\\rho A_\\varphi&A_z\\end{vmatrix}"
+      ],
+      "condition": "ρ≠0；方位列的首行和末行都带 ρ。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p40",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p41-b157",
+      "chapter": 1,
+      "page": 41,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标的散度",
+      "tex": [
+        "\\nabla\\cdot\\emvec{A}=\\frac1{r^2}\\frac{\\partial(r^2 A_r)}{\\partial r}+\\frac1{r\\sin\\theta}\\frac{\\partial(\\sin\\theta A_\\theta)}{\\partial\\theta}+\\frac1{r\\sin\\theta}\\frac{\\partial A_\\varphi}{\\partial\\varphi}"
+      ],
+      "condition": "r≠0 且 sinθ≠0。第一项的 r²、第二项的 sinθ 都在偏导里面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p41",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em1-p41-b159",
+      "chapter": 1,
+      "page": 41,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "球坐标旋度的行列式",
+      "tex": [
+        "\\nabla\\times\\emvec{A}=\\frac1{r^2\\sin\\theta}\\begin{vmatrix}\\emunit{r}&r\\emunit{\\theta}&r\\sin\\theta\\emunit{\\varphi}\\\\\\partial/\\partial r&\\partial/\\partial\\theta&\\partial/\\partial\\varphi\\\\A_r&rA_\\theta&r\\sin\\theta A_\\varphi\\end{vmatrix}"
+      ],
+      "condition": "r≠0 且 sinθ≠0；首末两行的三个尺度因子分别是 1、r、r sinθ。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p41",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p03-b007",
+      "chapter": 2,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "静态场的微分方程",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=0",
+        "\\nabla\\cdot \\emvec{D}=\\rho_v",
+        "\\nabla\\times \\emvec{H}=\\emvec{J}",
+        "\\nabla\\cdot \\emvec{B}=0"
+      ],
+      "condition": "静电场和恒定磁场；这里没有时变项。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p03-b011",
+      "chapter": 2,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "静态场的积分方程",
+      "tex": [
+        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=0",
+        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=I",
+        "\\oint_S\\emvec{B}\\cdot \\emdiff{s}=0",
+        "\\oint_S\\emvec{D}\\cdot \\emdiff{s}=Q"
+      ],
+      "condition": "环路积分与闭合面通量不要混淆；Q 是包围的电荷。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p05-b016",
+      "chapter": 2,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴线介质内的径向电场",
+      "tex": [
+        "\\emvec{D}=\\emunit{\\rho}\\frac{\\rho_l}{2\\pi\\rho}",
+        "\\emvec{E}=\\frac{\\emvec{D}}{\\varepsilon}=\\emunit{\\rho}\\frac{\\rho_l}{2\\pi\\varepsilon\\rho}"
+      ],
+      "condition": "长直同轴线，内外导体之间；ρ 是离轴距离，ρₗ 是线电荷密度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p06-b018",
+      "chapter": 2,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "用导体间电压表示电场",
+      "tex": [
+        "\\emvec{E}=\\emunit{\\rho}\\frac{U}{\\rho\\ln(b/a)}",
+        "E_M=\\frac{U}{a\\ln(b/a)}"
+      ],
+      "condition": "a、b 是内、外导体的相邻半径；在给定几何下场强最大处是内导体表面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p06",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p06-b020",
+      "chapter": 2,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "优化内导体半径：驻点条件",
+      "tex": [
+        "\\frac{dE_M}{da}=\\frac{U[1-\\ln(b/a)]}{[a\\ln(b/a)]^2}",
+        "\\frac{dE_M}{da}=0\\ \\Longrightarrow\\ \\ln(b/a)=1,\\quad a=b/e"
+      ],
+      "condition": "固定外半径 b 和电压幅值 U>0，0<a<b。这一驻点使内导体表面的最大场强最小。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p06",
+      "sourceKind": "page",
+      "erratum": {
+        "originalTex": "\\frac{dE_M}{da}=\\frac{U}{[a\\ln(b/a)]^2}[\\ln(b/a)-1]=0",
+        "correctedTex": [
+          "\\frac{dE_M}{da}=\\frac{U[1-\\ln(b/a)]}{[a\\ln(b/a)]^2}",
+          "\\frac{dE_M}{da}=0\\ \\Longrightarrow\\ \\ln(b/a)=1,\\quad a=b/e"
+        ],
+        "why": "由上一行 E_M=U/[a ln(b/a)] 对 a 求导，括号次序应为 1−ln(b/a)。令导数为零时，两种写法给出同一个半径，但不能据原印式判断增减性。"
+      }
+    },
+    {
+      "id": "em2-p08-b023",
+      "chapter": 2,
+      "page": 8,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴内、外导体各自的电流密度大小",
+      "tex": [
+        "J_b=\\frac{I}{\\pi(c^2-b^2)}",
+        "J_a=\\frac{I}{\\pi a^2}"
+      ],
+      "condition": "电流各自在截面上均匀分布；两导体电流方向相反，这里写大小。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p08",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p08-b024",
+      "chapter": 2,
+      "page": 8,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴内导体内的磁场",
+      "tex": [
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I\\rho}{2\\pi a^2}"
+      ],
+      "condition": "内导体半径 a，0≤ρ<a；安培环路只包围部分电流。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p08",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p09-b026",
+      "chapter": 2,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴线其余三个区域的磁场",
+      "tex": [
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I}{2\\pi\\rho}\\quad(a<\\rho<b)",
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I(c^2-\\rho^2)}{2\\pi\\rho(c^2-b^2)}\\quad(b<\\rho<c)",
+        "\\emvec{H}=0\\quad(\\rho>c)"
+      ],
+      "condition": "内导体及外导体回流大小相等、方向相反。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p10-b031",
+      "chapter": 2,
+      "page": 10,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "法拉第电磁感应定律",
+      "tex": [
+        "\\varepsilon=-\\frac{d\\Psi_m}{dt}"
+      ],
+      "condition": "电动势由磁链随时间的变化产生；负号对应楞次定律。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p11-b032",
+      "chapter": 2,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "感应电场的旋度",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=-\\frac{\\partial \\emvec{B}}{\\partial t}"
+      ],
+      "condition": "微分形式；空间同一点的磁场随时间改变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p11-b033",
+      "chapter": 2,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "感生电动势",
+      "tex": [
+        "\\varepsilon=-\\frac{d\\Psi}{dt}=-\\int_S\\frac{\\partial \\emvec{B}}{\\partial t}\\cdot \\emdiff{s}"
+      ],
+      "condition": "回路固定，穿过固定面的磁通量随时间改变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p11-b034",
+      "chapter": 2,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "动生电动势",
+      "tex": [
+        "\\varepsilon=-\\frac{d\\Psi}{dt}=\\oint_l(\\emvec{v}\\times\\emvec{B})\\cdot \\emdiff{l}"
+      ],
+      "condition": "静磁场中导体运动；这里 v 是导体速度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p12-b035",
+      "chapter": 2,
+      "page": 12,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电荷连续性方程",
+      "tex": [
+        "\\nabla\\cdot \\emvec{J}=-\\frac{\\partial\\rho_v}{\\partial t}"
+      ],
+      "condition": "某处若净流出电流，那里储存的电荷就减少。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p12",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p13-b037",
+      "chapter": 2,
+      "page": 13,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "从静态推广到时变时仍成立的三式",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=-\\frac{\\partial \\emvec{B}}{\\partial t}",
+        "\\nabla\\cdot \\emvec{D}=\\rho_v",
+        "\\nabla\\cdot \\emvec{B}=0"
+      ],
+      "condition": "注意磁场旋度方程还需要另作修正。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p13",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p13-b040",
+      "chapter": 2,
+      "page": 13,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "未经位移电流修正的安培定律",
+      "tex": [
+        "\\nabla\\times \\emvec{H}=\\emvec{J}"
+      ],
+      "condition": "原页特意拿这条旧式检查连续性；不能当作一般时变场的结论。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p13",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p13-b042",
+      "chapter": 2,
+      "page": 13,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "用连续性检验电流项",
+      "tex": [
+        "\\nabla\\cdot \\emvec{J}=-\\frac{\\partial\\rho_v}{\\partial t}"
+      ],
+      "condition": "检查为什么时变问题不能只保留传导或运流电流。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p13",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p14-b044",
+      "chapter": 2,
+      "page": 14,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "安培–麦克斯韦定律和位移电流",
+      "tex": [
+        "\\nabla\\times \\emvec{H}=\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}",
+        "\\emvec{J}_d=\\frac{\\partial\\emvec{D}}{\\partial t}"
+      ],
+      "condition": "位移电流密度来自电通量密度变化，不要求带电粒子穿过绝缘介质。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p14",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p16-b051",
+      "chapter": 2,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "全电流的环路定律",
+      "tex": [
+        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}"
+      ],
+      "condition": "l 为 S 的边界；环路与面元取向服从右手定则。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p17-b052",
+      "chapter": 2,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "三类电流密度",
+      "tex": [
+        "\\emvec{J}_c=\\sigma\\emvec{E}",
+        "\\emvec{J}_v=\\rho_v\\emvec{v}",
+        "\\emvec{J}_d=\\frac{\\partial\\emvec{D}}{\\partial t}"
+      ],
+      "condition": "依次为传导、运流和位移电流密度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p17-b055",
+      "chapter": 2,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "全电流连续性",
+      "tex": [
+        "\\emvec{J}_t=\\emvec{J}_c+\\emvec{J}_v+\\emvec{J}_d=\\emvec{J}+\\emvec{J}_d",
+        "I_c+I_v+I_d=0"
+      ],
+      "condition": "第二式说穿出任意闭合面的各电流代数和为零，不是对任意截面都为零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p18-b057",
+      "chapter": 2,
+      "page": 18,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电容器中的位移电流",
+      "tex": [
+        "I_d=\\int_S J_D\\,dS=\\frac{\\varepsilon A_0}{d}\\frac{dU}{dt}=C\\frac{dU}{dt}=I"
+      ],
+      "condition": "忽略边缘效应的平行板电容；方向采用与端口电流一致的参考方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p18",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p19-b062",
+      "chapter": 2,
+      "page": 19,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "麦克斯韦方程组：微分形式",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=-\\frac{\\partial\\emvec{B}}{\\partial t}",
+        "\\nabla\\times \\emvec{H}=\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}",
+        "\\nabla\\cdot \\emvec{D}=\\rho_v",
+        "\\nabla\\cdot \\emvec{B}=0"
+      ],
+      "condition": "旋度描述局部环流，散度描述局部通量源。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p19",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p19-b067",
+      "chapter": 2,
+      "page": 19,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "麦克斯韦方程组：积分形式",
+      "tex": [
+        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=-\\int_S\\frac{\\partial\\emvec{B}}{\\partial t}\\cdot \\emdiff{s}",
+        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}",
+        "\\oint_S\\emvec{D}\\cdot \\emdiff{s}=Q",
+        "\\oint_S\\emvec{B}\\cdot \\emdiff{s}=0"
+      ],
+      "condition": "前两式使用固定环路及其跨面，后两式是闭面通量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p19",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p20-b068",
+      "chapter": 2,
+      "page": 20,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电荷守恒的两种形式",
+      "tex": [
+        "\\nabla\\cdot \\emvec{J}=-\\frac{\\partial\\rho_v}{\\partial t}",
+        "\\oint_S\\emvec{J}\\cdot \\emdiff{s}=-\\frac{dQ}{dt}"
+      ],
+      "condition": "Q 是固定闭面 S 内的总自由电荷。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p20",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p28-b071",
+      "chapter": 2,
+      "page": 28,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "简单媒质的本构关系",
+      "tex": [
+        "\\emvec{D}=\\varepsilon\\emvec{E}",
+        "\\emvec{B}=\\mu\\emvec{H}",
+        "\\emvec{J}=\\sigma\\emvec{E}"
+      ],
+      "condition": "线性、各向同性媒质；最后一式指欧姆传导电流。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p28",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p29-b074",
+      "chapter": 2,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "无源均匀区的齐次波动方程",
+      "tex": [
+        "\\nabla^2\\emvec{E}-\\mu\\varepsilon\\frac{\\partial^2\\emvec{E}}{\\partial t^2}=0",
+        "\\nabla^2\\emvec{H}-\\mu\\varepsilon\\frac{\\partial^2\\emvec{H}}{\\partial t^2}=0"
+      ],
+      "condition": "均匀、线性、各向同性且无自由电荷/电流的区域。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p29-b076",
+      "chapter": 2,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "均匀简单媒质中的场方程",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=-\\mu\\frac{\\partial\\emvec{H}}{\\partial t}",
+        "\\nabla\\times \\emvec{H}=\\emvec{J}+\\varepsilon\\frac{\\partial\\emvec{E}}{\\partial t}",
+        "\\nabla\\cdot \\emvec{E}=\\rho_v/\\varepsilon",
+        "\\nabla\\cdot \\emvec{H}=0"
+      ],
+      "condition": "这是有源的一般起点；求齐次波动方程时再令源项为零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p30-b077",
+      "chapter": 2,
+      "page": 30,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "有源区的波动方程",
+      "tex": [
+        "\\nabla^2\\emvec{E}-\\mu\\varepsilon\\frac{\\partial^2\\emvec{E}}{\\partial t^2}=\\mu\\frac{\\partial\\emvec{J}}{\\partial t}+\\nabla(\\rho_v/\\varepsilon)",
+        "\\nabla^2\\emvec{H}-\\mu\\varepsilon\\frac{\\partial^2\\emvec{H}}{\\partial t^2}=-\\nabla\\times \\emvec{J}"
+      ],
+      "condition": "均匀简单媒质；电流和电荷的分布提供源项。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p31-b080",
+      "chapter": 2,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标势与矢势定义场量",
+      "tex": [
+        "\\emvec{B}=\\nabla\\times \\emvec{A}",
+        "\\emvec{H}=\\frac1\\mu \\nabla\\times \\emvec{A}",
+        "\\emvec{E}+\\frac{\\partial\\emvec{A}}{\\partial t}=-\\nabla\\varphi"
+      ],
+      "condition": "在时变场里电场不仅由标势的梯度决定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p32-b083",
+      "chapter": 2,
+      "page": 32,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "洛伦兹规范与势函数方程",
+      "tex": [
+        "\\nabla\\cdot \\emvec{A}=-\\mu\\varepsilon\\frac{\\partial\\varphi}{\\partial t}",
+        "\\nabla^2\\emvec{A}-\\mu\\varepsilon\\frac{\\partial^2\\emvec{A}}{\\partial t^2}=-\\mu\\emvec{J}",
+        "\\nabla^2\\varphi-\\mu\\varepsilon\\frac{\\partial^2\\varphi}{\\partial t^2}=-\\rho_v/\\varepsilon"
+      ],
+      "condition": "采用该规范后，两种势的源分别为电流密度和电荷密度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p32",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p33-b086",
+      "chapter": 2,
+      "page": 33,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "静态势函数泊松方程",
+      "tex": [
+        "\\nabla^2\\emvec{A}=-\\mu\\emvec{J}",
+        "\\nabla^2\\varphi=-\\rho_v/\\varepsilon"
+      ],
+      "condition": "由时变势方程令时间导数为零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p33",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p34-b089",
+      "chapter": 2,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "闭合回路的感应电压",
+      "tex": [
+        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=-\\frac{d\\psi}{dt}"
+      ],
+      "condition": "固定闭合路径；磁链的变化体现电磁感应。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p35-b090",
+      "chapter": 2,
+      "page": 35,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "串联 RLC 的时域与正弦稳态关系",
+      "tex": [
+        "IR+L\\frac{dI}{dt}+\\frac1C\\int I\\,dt=U_e",
+        "U_e=IR+jI\\left(\\omega L-\\frac{1}{\\omega C}\\right)"
+      ],
+      "condition": "第二式中的 U、I 是同频相量；电容的积分常数须与初值一致。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p35",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p36-b092",
+      "chapter": 2,
+      "page": 36,
+      "color": "green",
+      "colorHex": "#00FF00",
+      "title": "导电媒质中的电荷弛豫",
+      "tex": [
+        "\\rho_v=\\rho_{v0}e^{-(\\sigma/\\varepsilon)t}",
+        "\\tau_{\\rm Cu}\\simeq1.5\\times10^{-19}\\,\\mathrm{s}"
+      ],
+      "condition": "均匀导体内 τ=ε/σ。第二式只指本页按 σ=5.8×10⁷ S/m、ε≈ε₀ 计算的铜。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p36",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p38-b096",
+      "chapter": 2,
+      "page": 38,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电场与磁场的切向边界条件",
+      "tex": [
+        "E_{1t}=E_{2t}",
+        "H_{1t}-H_{2t}=J_s"
+      ],
+      "condition": "第二式按课件小环路的切向正方向取标量分量；一般方向用矢量叉积式。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p38",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p39-b100",
+      "chapter": 2,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电通量与磁通量的法向边界条件",
+      "tex": [
+        "D_{1n}-D_{2n}=\\rho_s",
+        "B_{1n}=B_{2n}"
+      ],
+      "condition": "法向从媒质 2 指向媒质 1；小柱体跨过界面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p43-b102",
+      "chapter": 2,
+      "page": 43,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "理想导体表面的场与面源",
+      "tex": [
+        "\\emunit{n}\\times\\emvec{H}_1=\\emvec{J}_s",
+        "\\emunit{n}\\cdot\\emvec{D}_1=\\rho_s"
+      ],
+      "condition": "媒质 2 是理想导体，n 指向外侧媒质 1；场取界面外侧的极限。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p43",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p44-b105",
+      "chapter": 2,
+      "page": 44,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴线实例：电流密度",
+      "tex": [
+        "J_b=\\frac{I}{\\pi(c^2-b^2)}",
+        "J_a=\\frac I{\\pi a^2}"
+      ],
+      "condition": "均匀直流；内外导体电流方向反向，此处列大小。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p44",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p44-b106",
+      "chapter": 2,
+      "page": 44,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴线实例：内导体区域",
+      "tex": [
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I\\rho}{2\\pi a^2}"
+      ],
+      "condition": "0≤ρ<a。先算安培环路包围的部分电流。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p44",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p44-b109",
+      "chapter": 2,
+      "page": 44,
+      "color": "yellow",
+      "colorHex": "#FFD966",
+      "title": "稳态时全电流环路定律的化简",
+      "tex": [
+        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}=\\int_S\\emvec{J}\\cdot \\emdiff{s}"
+      ],
+      "condition": "最后一步只在本直流例题成立。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p44",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p45-b111",
+      "chapter": 2,
+      "page": 45,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同轴线实例：介质、外导体、外部",
+      "tex": [
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I}{2\\pi\\rho}\\quad(a<\\rho<b)",
+        "\\emvec{H}=\\emunit{\\varphi}\\frac{I(c^2-\\rho^2)}{2\\pi\\rho(c^2-b^2)}\\quad(b<\\rho<c)",
+        "\\emvec{H}=0\\quad(\\rho>c)"
+      ],
+      "condition": "穿过外导体时包围的净电流逐渐减至零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p45",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p48-b117",
+      "chapter": 2,
+      "page": 48,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "耗散功率密度与电、磁场能量密度",
+      "tex": [
+        "p_\\sigma=\\sigma E^2",
+        "w_m=\\tfrac12\\mu H^2",
+        "w_e=\\tfrac12\\varepsilon E^2"
+      ],
+      "condition": "简单、线性、非色散媒质的瞬时量。p 的单位 W/m³，w 的单位 J/m³。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p48",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p48-b120",
+      "chapter": 2,
+      "page": 48,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "坡印廷能量守恒积分式",
+      "tex": [
+        "-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emdiff{s}=\\frac{\\partial}{\\partial t}\\int_V\\left(\\frac{\\varepsilon E^2}{2}+\\frac{\\mu H^2}{2}\\right)dv+\\int_V\\sigma E^2\\,dv"
+      ],
+      "condition": "左边是净流入 V 的功率；等于储能的增加率加焦耳损耗。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p48",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p49-b121",
+      "chapter": 2,
+      "page": 49,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "坡印廷矢量与功率平衡",
+      "tex": [
+        "\\emvec{S}=\\emvec{E}\\times\\emvec{H}",
+        "-\\oint_S\\emvec{S}\\cdot \\emdiff{s}=\\frac{\\partial}{\\partial t}\\int_V(w_e+w_m)dv+\\int_V p_\\sigma\\,dv"
+      ],
+      "condition": "S 方向是瞬时能流方向，单位 W/m²；负的外向通量表示输入功率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p49",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p51-b127",
+      "chapter": 2,
+      "page": 51,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "稳恒电流导线的输入功率",
+      "tex": [
+        "P=-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emdiff{s}=I^2\\frac{l}{\\pi a^2\\sigma}=I^2R"
+      ],
+      "condition": "半径 a、长 l 的均匀圆柱导体；流入导体侧面的电磁功率转化为焦耳热。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p51",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em2-p51-b133",
+      "chapter": 2,
+      "page": 51,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "焦耳损耗密度的等价写法",
+      "tex": [
+        "p_\\sigma=\\emvec{E}\\cdot\\emvec{J}=\\sigma E^2=\\frac{J^2}{\\sigma}"
+      ],
+      "condition": "均匀欧姆导体；E、J 是场矢量的大小。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p51",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p02-b010",
+      "chapter": 3,
+      "page": 2,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "第一类边界：给定电位",
+      "tex": [
+        "\\left.\\phi\\right|_S=f_1(s)"
+      ],
+      "condition": "函数 f₁ 给出边界各点的电位；不是给定导数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p02",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p02-b011",
+      "chapter": 3,
+      "page": 2,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "第二类边界：给定法向导数",
+      "tex": [
+        "\\left.\\frac{\\partial\\phi}{\\partial n}\\right|_S=f_2(s)"
+      ],
+      "condition": "纯第二类问题的电位还差一个任意常量；求导须按题目约定的法向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p02",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p02-b012",
+      "chapter": 3,
+      "page": 2,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "课件所列的分段混合边界",
+      "tex": [
+        "\\left.\\phi\\right|_{S_1}=f_3(s)",
+        "\\left.\\frac{\\partial\\phi}{\\partial n}\\right|_{S_2}=f_4(s)"
+      ],
+      "condition": "本页具体写成在 S₁ 给定电位、在 S₂ 给定法向导数；不是在同一点同时强加两条条件。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p02",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p04-b021",
+      "chapter": 3,
+      "page": 4,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电位的泊松方程与拉普拉斯方程",
+      "tex": [
+        "\\nabla^2\\phi=-\\frac{\\rho_v}{\\varepsilon}",
+        "\\rho_v=0\\ \\Longrightarrow\\ \\nabla^2\\phi=0"
+      ],
+      "condition": "静电场、均匀线性各向同性介质；无体电荷区可化为第二式。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p04",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p09-b035",
+      "chapter": 3,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "接地无限导体平面的镜像电荷",
+      "tex": [
+        "\\phi=\\frac{q}{4\\pi\\varepsilon R}+\\frac{q'}{4\\pi\\varepsilon R'}",
+        "q'=-q"
+      ],
+      "condition": "真实点位于均匀介质一侧；镜像在导体平面另一侧对称位置。R、R′分别到真实电荷和镜像电荷，场解仅用于真实空间。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p11-b040",
+      "chapter": 3,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "接地导体夹角的镜像电荷数",
+      "tex": [
+        "\\alpha=\\frac{\\pi}{n}\\quad\\Longrightarrow\\quad N=2n-1"
+      ],
+      "condition": "n 为正整数；N 只数镜像电荷，不包含真实电荷。例如直角夹角有三个镜像。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p15-b052",
+      "chapter": 3,
+      "page": 15,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "二维无源区的电位方程",
+      "tex": [
+        "\\frac{\\partial}{\\partial z}=0",
+        "\\frac{\\partial^2\\phi}{\\partial x^2}+\\frac{\\partial^2\\phi}{\\partial y^2}=0"
+      ],
+      "condition": "电位与 z 无关；在均匀、无体电荷区域使用。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p15-b054",
+      "chapter": 3,
+      "page": 15,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "分离变量得到两个常微分方程",
+      "tex": [
+        "\\frac{\\mathrm d^2X}{\\mathrm dx^2}+k_x^2X=0",
+        "\\frac{\\mathrm d^2Y}{\\mathrm dy^2}+k_y^2Y=0"
+      ],
+      "condition": "代入 φ=XY 后，两个分离常数满足 kₓ²+kᵧ²=0；这里的平方符号不表示两者都必须是非负实数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p19-b067",
+      "chapter": 3,
+      "page": 19,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "双曲正弦与双曲余弦",
+      "tex": [
+        "\\operatorname{sh}x=\\frac{e^x-e^{-x}}{2}",
+        "\\operatorname{ch}x=\\frac{e^x+e^{-x}}{2}"
+      ],
+      "condition": "对应现代记号 sinh、cosh；前者差、后者和，用来表示指数型解。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p19",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p21-b071",
+      "chapter": 3,
+      "page": 21,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "半无限平行板槽的三条边界",
+      "tex": [
+        "\\phi(0,y)=U_0\\quad(0<y<d)",
+        "\\phi(x,0)=\\phi(x,d)=0\\quad(x>0)"
+      ],
+      "condition": "绿色原图中左端面标 U₀、上下板标零电位；端面与板的两个交点不在这些开区间内。用这组边界检查下一页的级数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p22-b073",
+      "chapter": 3,
+      "page": 22,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "半无限平行板槽的电位",
+      "tex": [
+        "\\phi(x,y)=\\frac{4U_0}{\\pi}\\sum_{n=1,3,5,\\ldots}\\frac{e^{-n\\pi x/d}}{n}\\sin\\frac{n\\pi y}{d}"
+      ],
+      "condition": "x=0 端面给定 U₀，y=0 和 d 的两壁接地，向 +x 衰减。仅奇数项非零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p22",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p22-b074",
+      "chapter": 3,
+      "page": 22,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "正弦展开的周期对应",
+      "tex": [
+        "A_n\\longleftrightarrow b_n",
+        "\\frac{\\pi}{d}\\longleftrightarrow\\Omega=\\frac{2\\pi}{T}\\quad\\Longrightarrow\\quad T=2d"
+      ],
+      "condition": "把 0<y<d 的边值作奇延拓后，T 指空间周期，而非秒。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p22",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p23-b075",
+      "chapter": 3,
+      "page": 23,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "上侧接地壁内表面的面电荷",
+      "tex": [
+        "\\left.\\rho_s\\right|_{y=d}=-\\emunit{y}\\cdot\\left.\\varepsilon_0\\emvec{E}\\right|_{y=d}=\\frac{4U_0\\varepsilon_0}{d}\\sum_{n=1,3,5,\\ldots}(-1)^n e^{-n\\pi x/d}"
+      ],
+      "condition": "上侧导体对槽内的外法向为 −ŷ；cos(nπ)=(−1)ⁿ，奇数项均为负。U₀>0 时上壁电荷为负。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p23",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p23-b076",
+      "chapter": 3,
+      "page": 23,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "取电位负梯度求槽内电场",
+      "tex": [
+        "\\emvec{E}(x,y)=-\\nabla\\phi=\\frac{4U_0}{d}\\sum_{n=1,3,5,\\ldots}e^{-n\\pi x/d}\\left(\\emunit{x}\\sin\\frac{n\\pi y}{d}-\\emunit{y}\\cos\\frac{n\\pi y}{d}\\right)"
+      ],
+      "condition": "分别对 x、y 求偏导；衰减指数导数的负号与梯度外面的负号抵消，y 分量仍带负号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p23",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em3-p24-b078",
+      "chapter": 3,
+      "page": 24,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "从静电位求电场",
+      "tex": [
+        "\\emvec{E}=-\\nabla\\phi"
+      ],
+      "condition": "静电场；电场指向电位下降最快的方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt3.html#p24",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p03-b006",
+      "chapter": 5,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "余弦、正弦与复指数的对应",
+      "tex": [
+        "\\cos(\\omega t\\pm\\phi)=\\operatorname{Re}[e^{\\pm j\\phi}e^{j\\omega t}]",
+        "\\sin(\\omega t\\pm\\phi)=\\operatorname{Re}[-je^{\\pm j\\phi}e^{j\\omega t}]",
+        "-\\sin(\\omega t\\pm\\phi)=\\operatorname{Re}[je^{\\pm j\\phi}e^{j\\omega t}]"
+      ],
+      "condition": "本课以余弦及 eʲʷᵗ 为参考。正弦写成余弦要退 90°。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p05-b007",
+      "chapter": 5,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "瞬时分量、相量和时间微分",
+      "tex": [
+        "E_x(x,y,z,t)\\longleftrightarrow\\dot E_x(x,y,z)",
+        "E_x(t)=\\operatorname{Re}[\\dot E_x e^{j\\omega t}]",
+        "\\frac{\\partial E_x(t)}{\\partial t}\\longleftrightarrow j\\omega\\dot E_x"
+      ],
+      "condition": "点号标相量而非求导。相量保留幅度、初相与位置，不再含时间因子。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p06-b011",
+      "chapter": 5,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "由电场矢量相量还原瞬时电场",
+      "tex": [
+        "\\emvec{E}(t)=\\operatorname{Re}[\\dot{\\emvec{E}} e^{j\\omega t}]"
+      ],
+      "condition": "各方向分量分别还原；点记相量、横线记矢量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p06",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p08-b012",
+      "chapter": 5,
+      "page": 8,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "负初相的余弦和正弦",
+      "tex": [
+        "\\cos(\\omega t-\\phi)=\\operatorname{Re}[e^{-j\\phi}e^{j\\omega t}]",
+        "\\sin(\\omega t-\\phi)=\\operatorname{Re}[-je^{-j\\phi}e^{j\\omega t}]",
+        "-\\sin(\\omega t-\\phi)=\\operatorname{Re}[je^{-j\\phi}e^{j\\omega t}]"
+      ],
+      "condition": "这是第 3 页一般公式在负初相时的写法。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p08",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p11-b017",
+      "chapter": 5,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "简单媒质的相量本构关系",
+      "tex": [
+        "\\dot{\\emvec{D}}=\\varepsilon\\dot{\\emvec{E}}",
+        "\\dot{\\emvec{B}}=\\mu\\dot{\\emvec{H}}",
+        "\\dot{\\emvec{J}}=\\sigma\\dot{\\emvec{E}}"
+      ],
+      "condition": "同一频率下比较各相量；最后一式指欧姆传导。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p11-b018",
+      "chapter": 5,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "复数形式的麦克斯韦方程组",
+      "tex": [
+        "\\nabla\\times \\dot{\\emvec{E}}=-j\\omega\\mu\\dot{\\emvec{H}}",
+        "\\nabla\\times \\dot{\\emvec{H}}=\\dot{\\emvec{J}}+j\\omega\\varepsilon\\dot{\\emvec{E}}",
+        "\\nabla\\cdot \\dot{\\emvec{E}}=\\dot\\rho_v/\\varepsilon",
+        "\\nabla\\cdot \\dot{\\emvec{H}}=0"
+      ],
+      "condition": "eʲʷᵗ 约定、均匀简单媒质；正负号取决于时间因子的约定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p12-b019",
+      "chapter": 5,
+      "page": 12,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "相量形式的界面条件",
+      "tex": [
+        "\\emunit{n}\\times(\\dot{\\emvec{E}}_1-\\dot{\\emvec{E}}_2)=0",
+        "\\emunit{n}\\times(\\dot{\\emvec{H}}_1-\\dot{\\emvec{H}}_2)=\\dot{\\emvec{J}}_s",
+        "\\emunit{n}\\cdot(\\dot{\\emvec{D}}_1-\\dot{\\emvec{D}}_2)=\\dot\\rho_s",
+        "\\emunit{n}\\cdot(\\dot{\\emvec{B}}_1-\\dot{\\emvec{B}}_2)=0"
+      ],
+      "condition": "法向由媒质 2 指向媒质 1；面电流和面电荷分别决定 H 切向、D 法向的跃变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p12",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p12-b020",
+      "chapter": 5,
+      "page": 12,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电磁场的亥姆霍兹方程",
+      "tex": [
+        "\\nabla^2\\dot{\\emvec{E}}+k^2\\dot{\\emvec{E}}=0",
+        "\\nabla^2\\dot{\\emvec{H}}+k^2\\dot{\\emvec{H}}=0"
+      ],
+      "condition": "无源、均匀、理想媒质的正弦稳态。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p12",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p16-b024",
+      "chapter": 5,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "复坡印廷矢量不是瞬时量的相量",
+      "tex": [
+        "\\dot{\\emvec{S}}\\ne\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}",
+        "\\emvec{S}(t)\\ne\\operatorname{Re}[\\dot{\\emvec{S}} e^{j\\omega t}]"
+      ],
+      "condition": "两个时谐量的乘积不再是同频时谐量；不要照搬电场的相量还原公式。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p17-b025",
+      "chapter": 5,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "瞬时坡印廷矢量",
+      "tex": [
+        "\\emvec{S}(t)=\\emvec{E}(t)\\times\\emvec{H}(t)"
+      ],
+      "condition": "两个因子均为真实瞬时场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p18-b026",
+      "chapter": 5,
+      "page": 18,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平均能流与复能流",
+      "tex": [
+        "\\emvec{S}^{av}=\\frac1T\\int_0^T\\emvec{S}(t)\\,dt",
+        "\\dot{\\emvec{S}}=\\tfrac12\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*}",
+        "\\emvec{S}^{av}=\\operatorname{Re}[\\tfrac12\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*}]=\\operatorname{Re}[\\dot{\\emvec{S}}]"
+      ],
+      "condition": "这里采用峰值相量。H 要取共轭；有效值相量时不另乘 1/2。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p18",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p20-b029",
+      "chapter": 5,
+      "page": 20,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "瞬时、平均、复坡印廷矢量对照",
+      "tex": [
+        "\\emvec{S}(t)=\\emvec{E}(t)\\times\\emvec{H}(t)",
+        "\\emvec{S}^{av}=\\operatorname{Re}[\\dot{\\emvec{S}}]",
+        "\\dot{\\emvec{S}}=\\tfrac12\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*}"
+      ],
+      "condition": "同一页对照三种 S；先判断题目要的是哪一种再代数值。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p20",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p21-b032",
+      "chapter": 5,
+      "page": 21,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "复坡印廷定理",
+      "tex": [
+        "-\\oint_S\\tfrac12(\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*})\\cdot \\emdiff{s}=j2\\omega\\int_V\\left(\\tfrac14\\mu H^2-\\tfrac14\\varepsilon E^2\\right)dv+\\int_V\\tfrac12\\dot{\\emvec{E}}\\cdot\\dot{\\emvec{J}}^{*}\\,dv"
+      ],
+      "condition": "峰值相量。能量项中的 E²、H² 指幅值平方；左边为净输入复功率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p21-b033",
+      "chapter": 5,
+      "page": 21,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "瞬时磁能与电能密度",
+      "tex": [
+        "W_m(t)=\\tfrac12\\mu H^2(t)",
+        "W_e(t)=\\tfrac12\\varepsilon E^2(t)"
+      ],
+      "condition": "简单、线性、非色散媒质；与复定理中取时间平均后的 1/4 区别开。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p26-b039",
+      "chapter": 5,
+      "page": 26,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "无损媒质中沿正、负 z 的两列波",
+      "tex": [
+        "E_x=C_1e^{-jkz}+C_2e^{jkz}",
+        "E_x(t)=\\operatorname{Re}[E_xe^{j\\omega t}]=C_1\\cos(\\omega t-kz)+C_2\\cos(\\omega t+kz)"
+      ],
+      "condition": "第二式按课件取 C₁、C₂ 为实振幅；负空间相位对应 +z 传播。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p26",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p27-b041",
+      "chapter": 5,
+      "page": 27,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "正、反向波的瞬时叠加",
+      "tex": [
+        "E_x(t)=\\operatorname{Re}[E_xe^{j\\omega t}]=C_1\\cos(\\omega t-kz)+C_2\\cos(\\omega t+kz)"
+      ],
+      "condition": "固定同一相位并随时间观察，能判断传播方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p27",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p29-b042",
+      "chapter": 5,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "波数与波长",
+      "tex": [
+        "k=2\\pi/\\lambda"
+      ],
+      "condition": "距离走过一个波长，空间相位变化 2π；k 的单位为 rad/m。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p30-b044",
+      "chapter": 5,
+      "page": 30,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "理想媒质中的相速",
+      "tex": [
+        "v_p=\\frac{dz}{dt}=\\frac{\\omega}{k}=\\frac1{\\sqrt{\\mu\\varepsilon}}"
+      ],
+      "condition": "沿等相位点求导，非物质质点的运动速度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p31-b045",
+      "chapter": 5,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "理想媒质的本征阻抗",
+      "tex": [
+        "\\eta=\\frac{E_0}{H_0}=\\frac{\\omega\\mu}{k}=\\sqrt{\\frac{\\mu}{\\varepsilon}}\\quad(\\Omega)"
+      ],
+      "condition": "均匀无损媒质的均匀行波；不能套用在入射和反射叠加后的总场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p31-b046",
+      "chapter": 5,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "自由空间本征阻抗",
+      "tex": [
+        "\\eta_0=\\sqrt{\\mu_0/\\varepsilon_0}\\simeq377\\,\\Omega\\simeq120\\pi\\,\\Omega"
+      ],
+      "condition": "工程常用近似，记住它是阻抗而不是电阻率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p32-b047",
+      "chapter": 5,
+      "page": 32,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平面波电磁场的空间相量",
+      "tex": [
+        "\\emvec{E}=\\emunit{x} E_0e^{-jkz}",
+        "\\emvec{H}=\\emunit{y} H_0e^{-jkz}"
+      ],
+      "condition": "沿 +z 传播，电场沿 x，磁场沿 y。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p32",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p32-b048",
+      "chapter": 5,
+      "page": 32,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "均匀平面波的横向场关系",
+      "tex": [
+        "\\emvec{H}=\\frac1\\eta\\emunit{z}\\times\\emvec{E}",
+        "\\emvec{E}=-\\eta\\emunit{z}\\times\\emvec{H}",
+        "\\emunit{z}\\cdot\\emvec{E}=\\emunit{z}\\cdot\\emvec{H}=0",
+        "\\frac{\\omega\\mu}{k}=\\frac{k}{\\omega\\varepsilon}=\\eta"
+      ],
+      "condition": "无损、沿 +z 单向传播；E、H、传播方向互相正交。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p32",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p33-b062",
+      "chapter": 5,
+      "page": 33,
+      "color": "orange",
+      "colorHex": "#FF9900",
+      "title": "横电磁波关系（图旁回顾）",
+      "tex": [
+        "\\emvec{H}=\\frac1\\eta\\emunit{z}\\times\\emvec{E}",
+        "\\emvec{E}=-\\eta\\emunit{z}\\times\\emvec{H}",
+        "\\emunit{z}\\cdot\\emvec{E}=\\emunit{z}\\cdot\\emvec{H}=0"
+      ],
+      "condition": "橙底公式，而非同页图例里的彩色 E、S 字母。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p33",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p34-b063",
+      "chapter": 5,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#66FF33",
+      "title": "无损均匀行波的平均能流",
+      "tex": [
+        "\\emvec{S}^{av}=\\emunit{z}\\frac{E_0^2}{2\\eta}"
+      ],
+      "condition": "E₀ 为峰值，沿 +z 传播。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p34-b066",
+      "chapter": 5,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电磁能流方向",
+      "tex": [
+        "\\emvec{S}=\\emvec{E}\\times\\emvec{H}"
+      ],
+      "condition": "原图上的公式；Poynting 方向用右手规则。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p41-b069",
+      "chapter": 5,
+      "page": 41,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "把导电损耗写入复介电常数",
+      "tex": [
+        "\\varepsilon\\longrightarrow\\varepsilon_c=\\varepsilon-j\\frac{\\sigma}{\\omega}=\\varepsilon\\left(1-j\\frac{\\sigma}{\\omega\\varepsilon}\\right)"
+      ],
+      "condition": "eʲʷᵗ 约定，σ 为电导率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p41",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p41-b071",
+      "chapter": 5,
+      "page": 41,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "传导电流与位移电流的幅值比",
+      "tex": [
+        "\\frac{\\lvert J_c\\rvert}{\\lvert J_d\\rvert}=\\frac{\\lvert\\sigma E\\rvert}{\\lvert j\\omega\\varepsilon E\\rvert}=\\frac{\\sigma}{\\omega\\varepsilon}"
+      ],
+      "condition": "无量纲；判断某一频率下的良导体或低损耗介质近似。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p41",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p43-b072",
+      "chapter": 5,
+      "page": 43,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导电媒质中均匀行波的电磁场",
+      "tex": [
+        "\\emvec{E}=\\emunit{x} E_0e^{-jk_cz}",
+        "\\emvec{H}=\\frac1{\\eta_c}\\emunit{z}\\times\\emvec{E}=\\emunit{y}\\frac{E_0}{\\eta_c}e^{-jk_cz}"
+      ],
+      "condition": "沿 +z 传播；ηc 是复数，电磁场一般不同相。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p43",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p43-b074",
+      "chapter": 5,
+      "page": 43,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "相位推进与振幅衰减",
+      "tex": [
+        "k_c=\\beta-j\\alpha",
+        "\\emvec{E}=\\emunit{x} E_0 e^{-\\alpha z}e^{-j\\beta z}",
+        "\\emvec{E}(t)=\\emunit{x} E_0e^{-\\alpha z}\\cos(\\omega t-\\beta z)"
+      ],
+      "condition": "α 是衰减常数（Np/m），β 是相位常数（rad/m）。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p43",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p44-b077",
+      "chapter": 5,
+      "page": 44,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "经过长度 l 后的场振幅",
+      "tex": [
+        "E_1=E_0e^{-\\alpha l}"
+      ],
+      "condition": "这是场振幅而非功率，功率的衰减指数要加倍。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p44",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p46-b078",
+      "chapter": 5,
+      "page": 46,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导电媒质的复本征阻抗",
+      "tex": [
+        "\\eta_c=\\sqrt{\\frac{\\mu}{\\varepsilon-j\\sigma/\\omega}}=\\sqrt{\\frac{\\mu}{\\varepsilon}}\\left(1-j\\frac{\\sigma}{\\omega\\varepsilon}\\right)^{-1/2}=\\lvert\\eta_c\\rvert e^{j\\zeta}"
+      ],
+      "condition": "阻抗相角 ζ 同时给出 E 与 H 的相位差。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p46",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p49-b079",
+      "chapter": 5,
+      "page": 49,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导电媒质中的平均功率流密度",
+      "tex": [
+        "\\emvec{S}^{av}=\\operatorname{Re}(\\emvec{S})=\\emunit{z}\\frac{E_0^2}{2\\lvert\\eta_c\\rvert}e^{-2\\alpha z}\\cos\\zeta"
+      ],
+      "condition": "幅值衰减因子在功率中被平方；取复能流的实部。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p49",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p52-b080",
+      "chapter": 5,
+      "page": 52,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "从理想媒质到导电媒质的三个替换",
+      "tex": [
+        "\\varepsilon\\to\\varepsilon_c=\\varepsilon\\left(1-j\\frac{\\sigma}{\\omega\\varepsilon}\\right)",
+        "k\\to k_c=\\beta-j\\alpha",
+        "\\eta\\to\\eta_c=\\lvert\\eta_c\\rvert e^{j\\zeta}"
+      ],
+      "condition": "按本课时间约定；注意复波数的虚部为 −α。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p52",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p52-b083",
+      "chapter": 5,
+      "page": 52,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导电媒质行波的场和复能流",
+      "tex": [
+        "\\emvec{E}=\\emvec{E}_0e^{-jk_cl}=\\emunit{x} E_0e^{-\\alpha l}e^{-j\\beta l}",
+        "\\emvec{H}=\\frac1{\\eta_c}\\emunit{z}\\times\\emvec{E}=\\emvec{H}_0e^{-jk_cl}=\\emunit{y}\\frac{E_0}{\\lvert\\eta_c\\rvert}e^{-\\alpha l}e^{-j\\beta l}e^{-j\\zeta}",
+        "\\emvec{S}=\\tfrac12\\emvec{E}\\times\\emvec{H}^{*}=\\emunit{z}\\frac{E_0^2}{2\\lvert\\eta_c\\rvert}e^{-2\\alpha l}e^{j\\zeta}"
+      ],
+      "condition": "l 是传播距离。E、H 的公共传播相位在共轭乘积中抵消。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p52",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p57-b086",
+      "chapter": 5,
+      "page": 57,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "良导体表面吸收的平均功率密度",
+      "tex": [
+        "S^{av}_{z=0}=\\operatorname{Re}[S(z=0)]=\\frac12 E_0^2\\sqrt{\\frac{\\sigma}{4\\pi f\\mu}}"
+      ],
+      "condition": "良导体、平面波正向进入导体，E₀ 是导体表面电场幅值。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p57",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p59-b087",
+      "chapter": 5,
+      "page": 59,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "良导体的趋肤深度",
+      "tex": [
+        "\\delta=\\frac1\\alpha=\\sqrt{\\frac1{\\pi f\\mu\\sigma}}"
+      ],
+      "condition": "场振幅减至表面值的 1/e 所需距离。良导体近似。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p59",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p60-b088",
+      "chapter": 5,
+      "page": 60,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导体表面的损耗功率密度",
+      "tex": [
+        "p_\\sigma=\\frac12\\lvert J_s\\rvert^2R_s=\\frac12H_0^2 R_s"
+      ],
+      "condition": "良导体表面，按单位面积计；峰值面电流密度或切向磁场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p60",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p64-b094",
+      "chapter": 5,
+      "page": 64,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿 +z 传播的两正交电场分量",
+      "tex": [
+        "E_x(t)=E_1\\cos(\\omega t-kz)",
+        "E_y(t)=E_2\\cos(\\omega t-kz+\\phi)"
+      ],
+      "condition": "φ 为 y 分量相对 x 分量的相位；在固定位置看端点轨迹。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p64",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p65-b095",
+      "chapter": 5,
+      "page": 65,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "线极化的相位条件",
+      "tex": [
+        "\\phi=0\\quad\\text{或}\\quad\\phi=\\pi"
+      ],
+      "condition": "两正交非零分量同相或反相时，端点沿直线往返。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p65",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p65-b096",
+      "chapter": 5,
+      "page": 65,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "线极化的分量关系",
+      "tex": [
+        "E_y(t)=\\frac{E_2}{E_1}E_x(t)\\quad(\\phi=0)",
+        "E_y(t)=-\\frac{E_2}{E_1}E_x(t)\\quad(\\phi=\\pi)"
+      ],
+      "condition": "正、负斜率分别对应同相、反相。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p65",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p66-b099",
+      "chapter": 5,
+      "page": 66,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "圆极化的幅度和相位条件",
+      "tex": [
+        "\\phi=\\pm\\frac{\\pi}{2},\\qquad E_1=E_2=E_0"
+      ],
+      "condition": "缺一不可：仅相差 90° 不保证为圆。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p66",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p66-b100",
+      "chapter": 5,
+      "page": 66,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "圆极化的轨迹方程",
+      "tex": [
+        "E_x^2(t)+E_y^2(t)=E_0^2"
+      ],
+      "condition": "固定 z，时刻变化但矢量长度保持 E₀。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p66",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p67-b101",
+      "chapter": 5,
+      "page": 67,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "左右旋圆极化的相量与基矢",
+      "tex": [
+        "\\mathrm{LHCP}:\\ E_y=jE_x,\\quad \\emvec{E}=(\\emunit{x}+j\\emunit{y})E_0e^{-jkz}=\\emunit{L}\\sqrt2E_0e^{-jkz}",
+        "\\mathrm{RHCP}:\\ E_y=-jE_x,\\quad \\emvec{E}=(\\emunit{x}-j\\emunit{y})E_0e^{-jkz}=\\emunit{R}\\sqrt2E_0e^{-jkz}",
+        "\\emunit{L}=(\\emunit{x}+j\\emunit{y})/\\sqrt2,\\quad\\emunit{R}=(\\emunit{x}-j\\emunit{y})/\\sqrt2"
+      ],
+      "condition": "按本课的 eʲʷᵗ 约定及 +z 传播。换时间约定或观察方向，不要沿用同一旋向口诀。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p67",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p67-b103",
+      "chapter": 5,
+      "page": 67,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "两种圆极化的相位差",
+      "tex": [
+        "\\phi=+\\frac{\\pi}{2}\\ (\\mathrm{LHCP}),\\qquad \\phi=-\\frac{\\pi}{2}\\ (\\mathrm{RHCP})"
+      ],
+      "condition": "正交分量等幅，符号与同页 Eᵧ=±jEₓ 配对。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p67",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p68-b107",
+      "chapter": 5,
+      "page": 68,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "圆极化分量判据回顾",
+      "tex": [
+        "\\mathrm{LHCP}:\\ E_y=jE_x",
+        "\\mathrm{RHCP}:\\ E_y=-jE_x"
+      ],
+      "condition": "相同传播方向、相同时间因子下比较。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p68",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p72-b110",
+      "chapter": 5,
+      "page": 72,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "椭圆极化的轨迹方程",
+      "tex": [
+        "\\frac{E_x^2(t)}{E_1^2}-\\frac{2E_x(t)E_y(t)}{E_1E_2}\\cos\\phi+\\frac{E_y^2(t)}{E_2^2}=\\sin^2\\phi"
+      ],
+      "condition": "消去时间得到；E₁、E₂ 是正交分量的幅值，不一定等于椭圆两半轴。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p72",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p72-b111",
+      "chapter": 5,
+      "page": 72,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "极化椭圆轴比",
+      "tex": [
+        "r_A=\\frac AB,\\qquad 1\\le r_A\\le\\infty"
+      ],
+      "condition": "A、B 分别为长、短半轴；圆为 1，直线是极限。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p72",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em5-p73-b112",
+      "chapter": 5,
+      "page": 73,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "用复分量比描述极化",
+      "tex": [
+        "\\frac{E_y}{E_x}=ae^{j\\phi},\\qquad a=\\frac{E_2}{E_1}"
+      ],
+      "condition": "模表示幅比，辐角表示相位差。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p73",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p03-b005",
+      "chapter": 6,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "理想导体表面的切向场",
+      "tex": [
+        "\\emunit{n}\\times\\emvec{H}_1=\\emvec{J}_s",
+        "\\emunit{n}\\times\\emvec{E}_1=0"
+      ],
+      "condition": "原图的媒质 1 是无损介质（σ₁=0），媒质 2 是理想导体（σ₂→∞）。n 从理想导体指向外侧媒质 1；表面电场切向分量为零，外侧磁场决定面电流。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p04-b010",
+      "chapter": 6,
+      "page": 4,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "垂直入射时反射波的电磁场",
+      "tex": [
+        "\\emvec{E}_r=\\emunit{x} E_{r0}e^{jk_1z}",
+        "\\emvec{H}_r=\\frac1{\\eta_1}(-\\emunit{z})\\times\\emvec{E}_r=-\\emunit{y}\\frac{E_{r0}}{\\eta_1}e^{jk_1z}"
+      ],
+      "condition": "同页示意图仍取 σ₁=0、σ₂→∞。反射波沿 −z 行进，计算磁场要使用反射波的传播方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p04",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p05-b014",
+      "chapter": 6,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "理想导体反射形成驻波",
+      "tex": [
+        "E_{r0}=-E_{i0}",
+        "\\emvec{E}_1(t)=\\emunit{x}\\,2E_{i0}\\sin(k_1z)\\sin(\\omega t)",
+        "\\emvec{H}_1(t)=\\emunit{y}\\,\\frac{2E_{i0}}{\\eta_1}\\cos(k_1z)\\cos(\\omega t)"
+      ],
+      "condition": "界面取 z=0；电场相消，磁场相加。瞬时电、磁场的空间节点错开 λ₁/4。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p06-b017",
+      "chapter": 6,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "驻波电场的波节与波腹",
+      "tex": [
+        "z_{\\text{节}}=0,-\\lambda_1/2,-\\lambda_1,\\ldots",
+        "z_{\\text{腹}}=-\\lambda_1/4,-3\\lambda_1/4,-5\\lambda_1/4,\\ldots"
+      ],
+      "condition": "关注入射媒质 z≤0。相邻同类点间距 λ₁/2。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p06",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p11-b020",
+      "chapter": 6,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "导体表面的感应面电流",
+      "tex": [
+        "\\emvec{J}_s=\\emunit{n}\\times\\emvec{H}_1\\big\\vert_{z=0}=(-\\emunit{z})\\times(\\emunit{y}\\,2H_{i0})=\\emunit{x}\\,2H_{i0}"
+      ],
+      "condition": "入射和反射磁场在理想导体表面相加。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p14-b021",
+      "chapter": 6,
+      "page": 14,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "垂直入射时透射场",
+      "tex": [
+        "\\emvec{E}_t=\\emunit{x} E_{t0}e^{-jk_2z}",
+        "\\emvec{H}_t=\\frac1{\\eta_2}\\emunit{z}\\times\\emvec{E}_t=\\emunit{y}\\frac{E_{t0}}{\\eta_2}e^{-jk_2z}"
+      ],
+      "condition": "透射波位于媒质 2，所以用 k₂ 和 η₂。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p14",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p15-b025",
+      "chapter": 6,
+      "page": 15,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "垂直入射的电场反射、透射系数",
+      "tex": [
+        "R=\\frac{E_{r0}}{E_{i0}}=\\frac{\\eta_2-\\eta_1}{\\eta_2+\\eta_1},\\quad E_{r0}=R E_{i0}",
+        "T=\\frac{E_{t0}}{E_{i0}}=\\frac{2\\eta_2}{\\eta_2+\\eta_1},\\quad E_{t0}=T E_{i0}",
+        "1+R=T"
+      ],
+      "condition": "这是电场振幅系数，不是反射和透射功率百分比。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p16-b032",
+      "chapter": 6,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "入射媒质的合成场",
+      "tex": [
+        "\\emvec{E}_1=\\emvec{E}_i+\\emvec{E}_r=\\emunit{x} E_{i0}(e^{-jk_1z}+Re^{jk_1z})",
+        "\\emvec{H}_1=\\emvec{H}_i+\\emvec{H}_r=\\emunit{y}\\frac{E_{i0}}{\\eta_1}(e^{-jk_1z}-Re^{jk_1z})"
+      ],
+      "condition": "R 是电场反射系数；反射磁场因传播方向逆转而多一个负号。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p16-b034",
+      "chapter": 6,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "透射媒质的总电场",
+      "tex": [
+        "\\emvec{E}_2=\\emvec{E}_t=\\emunit{x} TE_{i0}e^{-jk_2z}"
+      ],
+      "condition": "半无限媒质 2 内只有朝 +z 的透射行波。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p16-b035",
+      "chapter": 6,
+      "page": 16,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "透射媒质的总磁场",
+      "tex": [
+        "\\emvec{H}_2=\\emvec{H}_t=\\emunit{y}\\frac{TE_{i0}}{\\eta_2}e^{-jk_2z}"
+      ],
+      "condition": "透射波只在媒质 2 中传播，k₂ 与 η₂ 必须配对。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p16",
+      "sourceKind": "page",
+      "erratum": {
+        "originalTex": "\\emvec{H}_2=\\emvec{H}_t=\\emunit{y}\\frac{TE_{i0}}{\\eta_1}e^{-jk_2z}",
+        "correctedTex": "\\emvec{H}_2=\\emvec{H}_t=\\emunit{y}\\frac{TE_{i0}}{\\eta_2}e^{-jk_2z}",
+        "why": "透射场满足 H_t=(ẑ×E_t)/η₂。可对照同章第14页的透射场表达式和第21页的功率流密度；第16页这一行误印成 η₁。"
+      }
+    },
+    {
+      "id": "em6-p17-b036",
+      "chapter": 6,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "负反射系数时的行驻波",
+      "tex": [
+        "\\emvec{E}_1=\\emunit{x} E_{i0}(1-\\lvert R\\rvert e^{j2k_1z})e^{-jk_1z}",
+        "\\emvec{H}_1=\\emunit{y}\\frac{E_{i0}}{\\eta_1}(1+\\lvert R\\rvert e^{j2k_1z})e^{-jk_1z}"
+      ],
+      "condition": "本例是 R 为负实数 的两个无损介质界面。反射相位改变，波节位置也会改变。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p17-b038",
+      "chapter": 6,
+      "page": 17,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "行驻波的电场振幅极值",
+      "tex": [
+        "\\lvert E_1\\rvert_{\\min}=E_{i0}(1-\\lvert R\\rvert)\\quad(e^{j2k_1z}=1)",
+        "\\lvert E_1\\rvert_{\\max}=E_{i0}(1+\\lvert R\\rvert)\\quad(e^{j2k_1z}=-1)"
+      ],
+      "condition": "相位条件专指本页 R<0 的情况；R=0 时不再有起伏。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p20-b043",
+      "chapter": 6,
+      "page": 20,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电压驻波比",
+      "tex": [
+        "S=\\frac{\\lvert E\\rvert_{\\max}}{\\lvert E\\rvert_{\\min}}=\\frac{1+\\lvert R\\rvert}{1-\\lvert R\\rvert},\\qquad 1\\le S\\le\\infty"
+      ],
+      "condition": "匹配时 S=1；全反射时波节为零，S 趋向无穷。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p20",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p21-b045",
+      "chapter": 6,
+      "page": 21,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "两侧的平均功率流密度",
+      "tex": [
+        "\\emvec{S}_1^{av}=\\operatorname{Re}[\\tfrac12\\emvec{E}_1\\times\\emvec{H}_1^*]=\\emunit{z}\\frac{E_{i0}^2}{2\\eta_1}(1-\\lvert R\\rvert^2)=\\emvec{S}_i^{av}(1-\\lvert R\\rvert^2)",
+        "\\emvec{S}_2^{av}=\\emvec{S}_t^{av}=\\operatorname{Re}[\\tfrac12\\emvec{E}_t\\times\\emvec{H}_t^*]=\\emunit{z}\\frac{\\lvert T\\rvert^2E_{i0}^2}{2\\eta_2}=\\frac{\\eta_1}{\\eta_2}\\lvert T\\rvert^2\\emvec{S}_i^{av}"
+      ],
+      "condition": "垂直入射、两理想介质、峰值电场。透射功率系数需要阻抗比。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p22-b047",
+      "chapter": 6,
+      "page": 22,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "无损界面的平均能流连续",
+      "tex": [
+        "\\emvec{S}_1^{av}=\\emvec{S}_2^{av}"
+      ],
+      "condition": "本页垂直入射，通量全部沿法线；不能把相量 E 的相等误当作功率守恒。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p22",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p26-b050",
+      "chapter": 6,
+      "page": 26,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿 z 的行波写成空间点积",
+      "tex": [
+        "\\emvec{E}=\\emvec{E}_0e^{-jk\\emunit{z}\\cdot\\emvec{r}}"
+      ],
+      "condition": "将 z 写成位置矢量在传播方向的投影。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p26",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p27-b053",
+      "chapter": 6,
+      "page": 27,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "任意方向均匀平面波",
+      "tex": [
+        "\\emvec{E}=\\emvec{E}_0e^{-jk\\emunit{s}\\cdot\\emvec{r}}=\\emvec{E}_0e^{-j\\emvec{k}\\cdot\\emvec{r}}",
+        "\\emvec{E}=\\emvec{E}_0e^{-j(k_xx+k_yy+k_zz)}"
+      ],
+      "condition": "波矢 k 的方向是传播方向，大小是波数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p27",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p28-b055",
+      "chapter": 6,
+      "page": 28,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平面波上的空间微分运算",
+      "tex": [
+        "\\nabla\\ \\longleftrightarrow\\ -jk\\emunit{z}",
+        "\\nabla\\ \\longleftrightarrow\\ -jk\\emunit{s}=-j\\emvec{k}"
+      ],
+      "condition": "仅表示作用在相应单一平面指数因子上的效果，不是一般算符恒等式。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p28",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p29-b057",
+      "chapter": 6,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平面波平均能流方向",
+      "tex": [
+        "\\emvec{S}^{av}=\\frac{\\lvert\\emvec{E}\\rvert^2}{2\\eta}\\emunit{s}=\\emunit{s}\\frac{E_0^2}{2\\eta}"
+      ],
+      "condition": "无损均匀媒质、峰值电场的单向波。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p30-b059",
+      "chapter": 6,
+      "page": 30,
+      "color": "yellow",
+      "colorHex": "#FFCF01",
+      "title": "从空间相位读传播方向",
+      "tex": [
+        "\\emvec{E}=\\emvec{E}_0e^{-j(k_xx+k_yy+k_zz)}"
+      ],
+      "condition": "先找出 x、y、z 的相位系数，再组成波矢。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p34-b068",
+      "chapter": 6,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "垂直极化波在理想导体上的反射",
+      "tex": [
+        "\\theta_i=\\theta_r=\\theta_1",
+        "E_{r0}=-E_{i0},\\qquad R_\\perp=\\frac{E_{r0}}{E_{i0}}=-1"
+      ],
+      "condition": "垂直极化指电场垂直于入射面，而不是垂直于界面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p34",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p39-b073",
+      "chapter": 6,
+      "page": 39,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "沿界面的能速与相速",
+      "tex": [
+        "v_e=v_1\\sin\\theta_1,\\qquad v_xv_e=v_1^2"
+      ],
+      "condition": "理想导体斜入射形成的合成场；v₁ 是该介质中的行波相速，vₓ 不是传信息的速度。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p39",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p44-b090",
+      "chapter": 6,
+      "page": 44,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平行极化波在理想导体上的反射",
+      "tex": [
+        "\\theta_i=\\theta_r=\\theta_1,\\qquad E_{r0}=E_{i0}"
+      ],
+      "condition": "这里振幅依附于课件中彼此不同的入、反射极化基矢，不能误读为界面切向电场同向相加。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p44",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p46-b093",
+      "chapter": 6,
+      "page": 46,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "垂直极化：入射波的方向、场与相位",
+      "tex": [
+        "\\emunit{s}_i=\\emunit{x}\\sin\\theta_1+\\emunit{z}\\cos\\theta_1",
+        "\\Phi_i=k_1(x\\sin\\theta_1+z\\cos\\theta_1)",
+        "\\emvec{E}_i=\\emunit{y} E_{i0}e^{-j\\Phi_i}",
+        "\\emvec{H}_i=(-\\emunit{x}\\cos\\theta_1+\\emunit{z}\\sin\\theta_1)(E_{i0}/\\eta_1)e^{-j\\Phi_i}"
+      ],
+      "condition": "绿底只标出方向或相位中的关键项。Φᵢ 是此处为简写定义的相位。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p46",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p46-b092",
+      "chapter": 6,
+      "page": 46,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "垂直极化：反射波的方向、场与相位",
+      "tex": [
+        "\\emunit{s}_r=\\emunit{x}\\sin\\theta_1-\\emunit{z}\\cos\\theta_1",
+        "\\Phi_r=k_1(x\\sin\\theta_1-z\\cos\\theta_1)",
+        "\\emvec{E}_r=-\\emunit{y} E_{i0}e^{-j\\Phi_r}",
+        "\\emvec{H}_r=(\\emunit{x}\\cos\\theta_1+\\emunit{z}\\sin\\theta_1)(-E_{i0}/\\eta_1)e^{-j\\Phi_r}"
+      ],
+      "condition": "黄底只标反射后被翻转的项；界面平行方向的传播相位保持。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p46",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p46-b100",
+      "chapter": 6,
+      "page": 46,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "垂直极化的反射振幅",
+      "tex": [
+        "E_{r0\\perp}=-E_{i0\\perp}"
+      ],
+      "condition": "整个等式为橙底；切向电场在理想导体表面相消。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p46",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p47-b104",
+      "chapter": 6,
+      "page": 47,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平行极化：入射波的方向、场与相位",
+      "tex": [
+        "\\emunit{s}_i=\\emunit{x}\\sin\\theta_1+\\emunit{z}\\cos\\theta_1",
+        "\\Phi_i=k_1(x\\sin\\theta_1+z\\cos\\theta_1)",
+        "\\emvec{E}_i=(\\emunit{x}\\cos\\theta_1-\\emunit{z}\\sin\\theta_1)E_{i0}e^{-j\\Phi_i}",
+        "\\emvec{H}_i=\\emunit{y}(E_{i0}/\\eta_1)e^{-j\\Phi_i}"
+      ],
+      "condition": "绿底只标出本页入射场的方向或相位项；磁场垂直于入射面。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p47",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p47-b103",
+      "chapter": 6,
+      "page": 47,
+      "color": "green",
+      "colorHex": "#FFFF00",
+      "title": "平行极化：反射波的方向、场与相位",
+      "tex": [
+        "\\emunit{s}_r=\\emunit{x}\\sin\\theta_1-\\emunit{z}\\cos\\theta_1",
+        "\\Phi_r=k_1(x\\sin\\theta_1-z\\cos\\theta_1)",
+        "\\emvec{E}_r=(-\\emunit{x}\\cos\\theta_1-\\emunit{z}\\sin\\theta_1)E_{i0}e^{-j\\Phi_r}",
+        "\\emvec{H}_r=\\emunit{y}(E_{i0}/\\eta_1)e^{-j\\Phi_r}"
+      ],
+      "condition": "黄底提示法向传播分量翻号，切向相位保持；Φᵣ 是简写。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p47",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p47-b113",
+      "chapter": 6,
+      "page": 47,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "平行极化的反射振幅",
+      "tex": [
+        "E_{r0\\parallel}=E_{i0\\parallel}"
+      ],
+      "condition": "按此页的极化基矢定义，符号与垂直极化情形不同。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p47",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p49-b116",
+      "chapter": 6,
+      "page": 49,
+      "color": "yellow",
+      "colorHex": "#FFCF01",
+      "title": "斜入射实例的入射电场",
+      "tex": [
+        "\\emvec{E}_i=\\left(\\emunit{x}\\frac{\\sqrt3}{2}+\\emunit{y}j-\\emunit{z}\\frac12\\right)e^{-j\\pi(x+\\sqrt3 z)/2}"
+      ],
+      "condition": "本例的矢量系数是电场极化，指数给波矢，两者不要混读。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p49",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p51-b120",
+      "chapter": 6,
+      "page": 51,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "界面相位匹配",
+      "tex": [
+        "k_{ix}=k_{rx}=k_{tx}=k_x",
+        "k_{iy}=k_{ry}=k_{ty}=k_y"
+      ],
+      "condition": "平面界面为 xy 面；切向波矢相同，不要求法向波矢相同。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p51",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p52-b121",
+      "chapter": 6,
+      "page": 52,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "反射定律与折射定律",
+      "tex": [
+        "\\theta_i=\\theta_r=\\theta_1",
+        "\\frac{\\sin\\theta_2}{\\sin\\theta_1}=\\frac{k_1}{k_2}=\\sqrt{\\frac{\\mu_1\\varepsilon_1}{\\mu_2\\varepsilon_2}}=\\frac{n_1}{n_2}"
+      ],
+      "condition": "角从界面法线量起；来自切向波矢匹配。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p52",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p53-b126",
+      "chapter": 6,
+      "page": 53,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "垂直极化反射场的振幅",
+      "tex": [
+        "E_{r0\\perp}=R_\\perp E_{i0\\perp}"
+      ],
+      "condition": "理想介质界面；R⊥ 不必为 −1，符号及相位由菲涅耳系数决定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p53",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p54-b128",
+      "chapter": 6,
+      "page": 54,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "由入射场写垂直极化透射场",
+      "tex": [
+        "\\theta_1\\to\\theta_2,\\qquad E_{i0}\\to T_\\perp E_{i0},\\qquad (k_1,\\eta_1)\\to(k_2,\\eta_2)"
+      ],
+      "condition": "切向相位不变，透射波，同时换角、振幅和媒质参数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p54",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p57-b131",
+      "chapter": 6,
+      "page": 57,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "平行极化斜入射要投影到切向",
+      "tex": [
+        "T_\\parallel\\ne1+R_\\parallel\\quad\\text{（一般情形）}"
+      ],
+      "condition": "这是本课极化基矢的约定。边界条件是切向 E 连续，不是任意方向的电场振幅直接相加。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p57",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p63-b142",
+      "chapter": 6,
+      "page": 63,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "布儒斯特角",
+      "tex": [
+        "\\theta_B=\\arcsin\\sqrt{\\frac{\\varepsilon_2}{\\varepsilon_2+\\varepsilon_1}}=\\arctan\\sqrt{\\frac{\\varepsilon_2}{\\varepsilon_1}}"
+      ],
+      "condition": "平行极化、理想非磁性介质（μ₁=μ₂），此角的平行极化反射系数为零。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p63",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p65-b145",
+      "chapter": 6,
+      "page": 65,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "全反射临界角",
+      "tex": [
+        "\\theta_c=\\arcsin\\sqrt{\\frac{\\varepsilon_2}{\\varepsilon_1}}"
+      ],
+      "condition": "此写法假定 μ₁=μ₂、ε₁>ε₂；角大于 θc 时为全反射。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p65",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p65-b146",
+      "chapter": 6,
+      "page": 65,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "平行极化的反射系数",
+      "tex": [
+        "R_\\parallel=\\frac{\\sqrt{\\varepsilon_2/\\varepsilon_1}\\cos\\theta_1-\\sqrt{1-(\\varepsilon_1/\\varepsilon_2)\\sin^2\\theta_1}}{\\sqrt{\\varepsilon_2/\\varepsilon_1}\\cos\\theta_1+\\sqrt{1-(\\varepsilon_1/\\varepsilon_2)\\sin^2\\theta_1}}"
+      ],
+      "condition": "无损介质，μ₁=μ₂；根式变为虚数时须选择满足透射场沿法向衰减的分支。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p65",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p70-b157",
+      "chapter": 6,
+      "page": 70,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "全反射时媒质 2 一侧的倏逝场",
+      "tex": [
+        "E_2=E_t=E_{i0}\\lvert T_\\perp\\rvert e^{-\\alpha z}e^{-j(k_1x\\sin\\theta_1-\\phi_\\perp)}"
+      ],
+      "condition": "沿 x 推进相位，沿 z 指数衰减；这种衰减不表示存在欧姆耗散。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p70",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em6-p72-b158",
+      "chapter": 6,
+      "page": 72,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "淡水到空气实例的反射功率占比",
+      "tex": [
+        "\\frac{S^{av}_{r\\perp}}{S_i^{av}}=\\frac{S^{av}_{r\\perp}}{S^{av}_{i\\perp}}\\frac{S^{av}_{i\\perp}}{S^{av}_{i}}=R_\\perp^2\\sin^2 60^\\circ=0.714=71.4\\%"
+      ],
+      "condition": "本例入射电场与入射面夹角 60°，平行极化在布儒斯特角不反射。计算针对该例，不是通用固定效率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt6.html#p72",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p03-b004",
+      "chapter": 7,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "由磁矢位求磁场",
+      "tex": [
+        "\\emvec{B}=\\nabla\\times \\emvec{A},\\qquad \\emvec{H}=\\frac1\\mu \\nabla\\times \\emvec{A}"
+      ],
+      "condition": "在线性各向同性媒质中 B=μH；先取旋度，再除以磁导率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p03-b005",
+      "chapter": 7,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "由磁矢位求电场",
+      "tex": [
+        "\\emvec{E}=-j\\omega\\emvec{A}+\\frac1{j\\omega\\mu\\varepsilon}\\nabla(\\nabla\\cdot \\emvec{A})"
+      ],
+      "condition": "均匀媒质、正弦稳态；使用洛伦兹规范与本课 eʲʷᵗ 约定。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p03-b006",
+      "chapter": 7,
+      "page": 3,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "标量位和矢量位的波动方程",
+      "tex": [
+        "\\nabla^2\\phi+k^2\\phi=-\\frac{\\rho_v}{\\varepsilon}",
+        "\\nabla^2\\emvec{A}+k^2\\emvec{A}=-\\mu\\emvec{J}"
+      ],
+      "condition": "频域、均匀媒质；体电荷激励电位，体电流激励磁矢位。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p03",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p05-b008",
+      "chapter": 7,
+      "page": 5,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "均匀无源区球对称电位的通解",
+      "tex": [
+        "\\phi=\\frac{C_1e^{-jkr}+C_2e^{jkr}}r"
+      ],
+      "condition": "在 eʲʷᵗ 约定下，两项分别向外、向内传播；无穷远辐射条件只保留向外波。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p05",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p06-b009",
+      "chapter": 7,
+      "page": 6,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "点源格林函数与球波通解",
+      "tex": [
+        "\\phi=G(r)=\\frac{e^{-jkr}}{4\\pi\\varepsilon r}",
+        "\\phi=\\frac{C_1e^{-jkr}+C_2e^{jkr}}r"
+      ],
+      "condition": "无界均匀媒质的单位点源放在原点。1/r 表示球面扩展，指数给传播相位。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p06",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p07-b013",
+      "chapter": 7,
+      "page": 7,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "将点源格林函数叠加为连续源电位",
+      "tex": [
+        "\\phi(\\emvec{r})=\\int_V G(\\emvec{r}-\\emvec{r}')\\rho_v(\\emvec{r}')\\,dv'",
+        "\\phi(\\emvec{r})=\\frac1{4\\pi\\varepsilon}\\int_V\\rho_v(\\emvec{r}')\\frac{e^{-jkR}}R\\,dv'"
+      ],
+      "condition": "R 是从源点 r′ 到观察点 r 的距离；积分变量是源点位置。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p07",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p07-b015",
+      "chapter": 7,
+      "page": 7,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "电位积分采用的点源格林函数",
+      "tex": [
+        "G(r)=\\frac{e^{-jkr}}{4\\pi\\varepsilon r}"
+      ],
+      "condition": "同页的黄色系方框回顾单位点源；代入积分时，r 要换成各源点到观察点的距离 R。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p07",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p08-b016",
+      "chapter": 7,
+      "page": 8,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流源的磁矢位积分",
+      "tex": [
+        "\\emvec{A}(\\emvec{r})=\\frac{\\mu}{4\\pi}\\int_V \\emvec{J}(\\emvec{r}')\\frac{e^{-jkR}}R\\,dv'"
+      ],
+      "condition": "电流密度是矢量，在各源点乘传播因子再叠加。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p08",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p09-b023",
+      "chapter": 7,
+      "page": 9,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流元的尺度、分布与电流元矩",
+      "tex": [
+        "l\\ll\\lambda,\\qquad I(z)\\simeq I,\\qquad Il"
+      ],
+      "condition": "短直电流元沿长度方向取近似均匀的电流；Il 是电流元矩，不是静电偶极矩 ql。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p09",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p10-b025",
+      "chapter": 7,
+      "page": 10,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流元的完整磁场",
+      "tex": [
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}"
+      ],
+      "condition": "沿 z 轴的短电流元只产生 φ 分量磁场。未作远场近似。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p10-b026",
+      "chapter": 7,
+      "page": 10,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "先算磁矢位，再求电流元磁场",
+      "tex": [
+        "\\emvec{A}(\\emvec{r})=\\frac{\\mu}{4\\pi}\\int_V \\emvec{J}(\\emvec{r}')\\frac{e^{-jkR}}R\\,dv'"
+      ],
+      "condition": "利用 A 积分和 H=旋度 A/μ；图中的 r 与 R 分别是观察点位置大小与源点至观察点距离。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p10",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p11-b027",
+      "chapter": 7,
+      "page": 11,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流元的完整电场",
+      "tex": [
+        "E_r=\\eta\\frac{Il}{2\\pi r^2}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}"
+      ],
+      "condition": "电场有径向和 θ 两个分量；括号内不同阶的 1/(kr) 决定近场与远场的差别。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p11-b028",
+      "chapter": 7,
+      "page": 11,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "由磁场反求电场时用到的磁场",
+      "tex": [
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}"
+      ],
+      "condition": "取源区外的场点，用频域麦克斯韦方程联系电、磁场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p11",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p13-b029",
+      "chapter": 7,
+      "page": 13,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "分析近远场前的完整场",
+      "tex": [
+        "E_r=\\eta\\frac{Il}{2\\pi r^2}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}",
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}"
+      ],
+      "condition": "这是未略去任一幂次的电流元场；选择近似的依据是 kr，而不是只看 r 的数值。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p13",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p14-b031",
+      "chapter": 7,
+      "page": 14,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "近区的相位近似",
+      "tex": [
+        "e^{-jkr}\\simeq1"
+      ],
+      "condition": "kr≪1；传播相移很小，但场强中不能删去 1/r²、1/r³ 主导项。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p14",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p14-b032",
+      "chapter": 7,
+      "page": 14,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "电流元近区的主导场",
+      "tex": [
+        "E_r=-j\\eta\\frac{Il}{2\\pi k r^3}\\cos\\theta",
+        "E_\\theta=-j\\eta\\frac{Il}{4\\pi k r^3}\\sin\\theta",
+        "H_\\varphi=\\frac{Il}{4\\pi r^2}\\sin\\theta"
+      ],
+      "condition": "仅保留 kr≪1 的主导项；电场随 1/r³、磁场随 1/r² 衰减，不能简单取 E/H=η。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p14",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p15-b033",
+      "chapter": 7,
+      "page": 15,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流元远场只剩横向辐射场",
+      "tex": [
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{\\eta Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}",
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}=\\frac{E_\\theta}{\\eta}"
+      ],
+      "condition": "kr≫1，忽略相对更小的近场项；Eθ、Hφ 和径向传播方向组成右手系。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p15-b034",
+      "chapter": 7,
+      "page": 15,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "取远区近似前的完整场",
+      "tex": [
+        "E_r=\\eta\\frac{Il}{2\\pi r^2}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}",
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}"
+      ],
+      "condition": "从各分量中保留随 1/r 衰减的项，便得到同页绿色方框。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p15",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p16-b037",
+      "chapter": 7,
+      "page": 16,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "远场电场、磁场的波阻抗关系",
+      "tex": [
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{\\eta Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}",
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}=\\frac{E_\\theta}{\\eta}"
+      ],
+      "condition": "远场；Eθ 与 Hφ 同相，Eθ/Hφ=η，能量沿径向流出。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p16",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p17-b039",
+      "chapter": 7,
+      "page": 17,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "电流元远场的方向因子",
+      "tex": [
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{\\eta Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}",
+        "H_\\varphi=j\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}=\\frac{E_\\theta}{\\eta}"
+      ],
+      "condition": "两式均含 sinθ；沿电流元轴向辐射为零，垂直轴向最大。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p17",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p18-b041",
+      "chapter": 7,
+      "page": 18,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "归一化方向函数与电流元方向图",
+      "tex": [
+        "F(\\theta,\\varphi)=\\frac{\\lvert E(\\theta,\\varphi)\\rvert}{E_M}",
+        "F(\\theta,\\varphi)=\\sin\\theta"
+      ],
+      "condition": "固定远场观察距离，E_M 为同一距离的最大场强。方向函数是场幅而非功率。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p18",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p19-b045",
+      "chapter": 7,
+      "page": 19,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流元方向函数",
+      "tex": [
+        "F(\\theta,\\varphi)=\\sin\\theta"
+      ],
+      "condition": "与方位角 φ 无关；θ 从电流元轴线起算。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p19",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p21-b049",
+      "chapter": 7,
+      "page": 21,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "计算辐射功率采用的电场",
+      "tex": [
+        "E_\\theta=j\\eta\\frac{kIl}{4\\pi r}\\sin\\theta\\,e^{-jkr}=j\\frac{\\eta Il}{2\\lambda r}\\sin\\theta\\,e^{-jkr}"
+      ],
+      "condition": "先求平均功率流密度，再在包围天线的远区球面上积分。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p21",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p22-b050",
+      "chapter": 7,
+      "page": 22,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "辐射电阻与电流元长度",
+      "tex": [
+        "P_r=\\tfrac12 I^2R_r",
+        "R_r=80\\pi^2\\left(\\frac l\\lambda\\right)^2"
+      ],
+      "condition": "自由空间、均匀电流的短电流元。I 指峰值幅度；若代入有效值，前面的 1/2 不保留。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p22",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p22-b052",
+      "chapter": 7,
+      "page": 22,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "短电流元的总辐射功率",
+      "tex": [
+        "P_r=40\\pi^2\\left(\\frac{Il}{\\lambda}\\right)^2"
+      ],
+      "condition": "自由空间，I 为峰值幅度；系数来自对整个球面积分，而非对单一方向取值。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p22",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p25-b055",
+      "chapter": 7,
+      "page": 25,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "同时有电流源与等效磁流源的旋度方程",
+      "tex": [
+        "\\nabla\\times \\emvec{E}=-\\emvec{J}^m-j\\omega\\mu\\emvec{H}",
+        "\\nabla\\times \\emvec{H}=\\emvec{J}+j\\omega\\varepsilon\\emvec{E}"
+      ],
+      "condition": "eʲʷᵗ 约定；磁流是用于等效和对偶的源，磁流项和电流项的符号并不相同。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p25",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p26-b057",
+      "chapter": 7,
+      "page": 26,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "电流源与磁流源的对偶替换表",
+      "tex": [
+        "\\emvec{E}^e\\leftrightarrow\\emvec{H}^m,\\quad \\emvec{H}^e\\leftrightarrow-\\emvec{E}^m",
+        "\\emvec{J}\\leftrightarrow\\emvec{J}^m,\\quad \\emvec{A}\\leftrightarrow\\emvec{F}",
+        "\\varepsilon\\leftrightarrow\\mu,\\quad\\mu\\leftrightarrow\\varepsilon,\\quad k\\leftrightarrow k,\\quad\\eta\\leftrightarrow1/\\eta"
+      ],
+      "condition": "只讨论单一类型源；电场变磁场，而电源的磁场要变成负的磁源电场。每次变换都要同时替换媒质常数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p26",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p26-b058",
+      "chapter": 7,
+      "page": 26,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "仅有电流源时的场方程",
+      "tex": [
+        "\\nabla\\times \\emvec{E}^e=-j\\omega\\mu\\emvec{H}^e",
+        "\\nabla\\times \\emvec{H}^e=\\emvec{J}+j\\omega\\varepsilon\\emvec{E}^e"
+      ],
+      "condition": "磁流密度为零，上标 e 表示电流源产生的场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p26",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p26-b060",
+      "chapter": 7,
+      "page": 26,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "仅有磁流源时的场方程",
+      "tex": [
+        "\\nabla\\times \\emvec{H}^m=j\\omega\\varepsilon\\emvec{E}^m",
+        "\\nabla\\times \\emvec{E}^m=-\\emvec{J}^m-j\\omega\\mu\\emvec{H}^m"
+      ],
+      "condition": "电流密度为零，上标 m 表示等效磁流源产生的场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p26",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p27-b065",
+      "chapter": 7,
+      "page": 27,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "磁流元的尺度与磁流元矩",
+      "tex": [
+        "l\\ll\\lambda,\\qquad I^m(z)\\simeq I^m,\\qquad I^m l"
+      ],
+      "condition": "短段上磁流近似均匀；磁流元矩是电流元矩的对偶量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p27",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p28-b066",
+      "chapter": 7,
+      "page": 28,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "磁流元的完整场",
+      "tex": [
+        "E_\\varphi=-j\\frac{kI^m l}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_r=\\frac{I^m l}{2\\pi r^2\\eta}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_\\theta=j\\frac{kI^m l}{4\\pi r\\eta}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}"
+      ],
+      "condition": "由电流元作对偶变换；电场在 φ 方向，磁场有 r 和 θ 分量。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p28",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p28-b067",
+      "chapter": 7,
+      "page": 28,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "磁流元远区辐射场",
+      "tex": [
+        "E_\\varphi=-j\\frac{kI^m l}{4\\pi r}\\sin\\theta\\,e^{-jkr}=-j\\frac{I^m l}{2\\lambda r}\\sin\\theta\\,e^{-jkr}",
+        "H_\\theta=j\\frac{kI^m l}{4\\pi r\\eta_0}\\sin\\theta\\,e^{-jkr}=j\\frac{I^m l}{2\\lambda r\\eta_0}\\sin\\theta\\,e^{-jkr}=-\\frac{E_\\varphi}{120\\pi}"
+      ],
+      "condition": "自由空间、kr≫1；Eφ 与 Hθ 的相对负号保证能流向外，η₀≈120π Ω。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p28",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p28-b068",
+      "chapter": 7,
+      "page": 28,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "由电流元转换场分量时的三步替换",
+      "tex": [
+        "E_r^e\\longleftrightarrow H_r^m,\\quad E_\\theta^e\\longleftrightarrow H_\\theta^m",
+        "H_\\varphi^e\\longleftrightarrow-E_\\varphi^m,\\quad\\eta\\longleftrightarrow1/\\eta"
+      ],
+      "condition": "原页分别标亮相应分量及阻抗，合并成一条便于核对的转换关系。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p28",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p29-b074",
+      "chapter": 7,
+      "page": 29,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "读小圆环源点图：环元弧长与极角",
+      "tex": [
+        "\\mathrm d l'=a\\,\\mathrm d\\varphi',\\qquad \\theta'=\\pi/2"
+      ],
+      "condition": "积分源点位于 xy 平面上，a 是环半径，φ′ 以弧度计；θ′ 是源点极角，不是场点极角 θ。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p29-b075",
+      "chapter": 7,
+      "page": 29,
+      "color": "yellow",
+      "colorHex": "#FFCC00",
+      "title": "小圆电流环的矢位起点",
+      "tex": [
+        "\\emvec{A}(\\emvec{r})=\\frac{\\mu}{4\\pi}\\int_V \\emvec{J}(\\emvec{r}')\\frac{e^{-jkR}}R\\,dv'"
+      ],
+      "condition": "观察点到不同环元的距离不同；对各源点的矢量贡献积分。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p29",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p30-b076",
+      "chapter": 7,
+      "page": 30,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小电流环的等效磁流元矩",
+      "tex": [
+        "I^m l=jk a^2 I\\pi\\eta=j\\omega\\mu I A_0"
+      ],
+      "condition": "半径为 a 的单匝圆环，面积 A₀=πa²，电流取峰值；该等效只在电小环近似下成立。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p30-b077",
+      "chapter": 7,
+      "page": 30,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "与小圆环对照的磁流元场",
+      "tex": [
+        "E_\\varphi=-j\\frac{kI^m l}{4\\pi r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_r=\\frac{I^m l}{2\\pi r^2\\eta}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_\\theta=j\\frac{kI^m l}{4\\pi r\\eta}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}"
+      ],
+      "condition": "用等效磁流元矩替换 Iᵐl，才得到同页的小电流环场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p30-b078",
+      "chapter": 7,
+      "page": 30,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小电流环的完整场分量",
+      "tex": [
+        "E_\\varphi=\\frac{\\eta(ka)^2 I}{4r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_r=\\frac{jka^2I}{2r^2}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_\\theta=-\\frac{(ka)^2 I}{4r}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}"
+      ],
+      "condition": "半径 a 远小于波长，环上电流近似均匀。式子尚包含感应区、近区项。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p30",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p31-b079",
+      "chapter": 7,
+      "page": 31,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小电流环的自由空间远场",
+      "tex": [
+        "E_\\varphi=\\frac{\\eta_0(ka)^2 I}{4r}\\sin\\theta\\,e^{-jkr}=\\frac{120\\pi^2 A_0 I}{r\\lambda^2}\\sin\\theta\\,e^{-jkr}",
+        "H_\\theta=-\\frac{(ka)^2 I}{4r}\\sin\\theta\\,e^{-jkr}=-\\frac{\\pi A_0 I}{r\\lambda^2}\\sin\\theta\\,e^{-jkr}"
+      ],
+      "condition": "kr≫1；A₀ 是小环面积，Eφ 与 Hθ 的符号确保功率沿 +r 方向。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p31-b080",
+      "chapter": 7,
+      "page": 31,
+      "color": "orange",
+      "colorHex": "#FFC000",
+      "title": "取小电流环远场近似前的完整场",
+      "tex": [
+        "E_\\varphi=\\frac{\\eta(ka)^2 I}{4r}\\sin\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_r=\\frac{jka^2I}{2r^2}\\cos\\theta\\left(1+\\frac1{jkr}\\right)e^{-jkr}",
+        "H_\\theta=-\\frac{(ka)^2 I}{4r}\\sin\\theta\\left(1+\\frac1{jkr}-\\frac1{k^2r^2}\\right)e^{-jkr}"
+      ],
+      "condition": "同页黄色系方框保留各阶项；将完整场中的 1/r 项单独取出即为远场。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p31",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p33-b086",
+      "chapter": 7,
+      "page": 33,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小电流环方向图的半功率波束宽度",
+      "tex": [
+        "F(\\theta)=\\sin\\theta,\\qquad HP=90^\\circ"
+      ],
+      "condition": "绿底方向图标出 sinθ 与 90°。功率正比于 sin²θ，两侧半功率角分别为 45°、135°，两者相差 90°。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p33",
+      "sourceKind": "page"
+    },
+    {
+      "id": "em7-p34-b087",
+      "chapter": 7,
+      "page": 34,
+      "color": "green",
+      "colorHex": "#00B050",
+      "title": "小电流环的辐射电阻",
+      "tex": [
+        "P_r=\\tfrac12 I^2 R_r",
+        "R_r=320\\pi^4\\left(\\frac{A_0}{\\lambda^2}\\right)^2\\simeq31200\\left(\\frac{A_0}{\\lambda^2}\\right)^2\\simeq197\\left(\\frac C\\lambda\\right)^4"
+      ],
+      "condition": "单匝电小圆环，自由空间、峰值电流；C=2πa 为周长。197 和 31200 均为约数。",
+      "sourceUrl": "https://gandizm.github.io/study-site/ppt7.html#p34",
+      "sourceKind": "page"
+    }
+  ]
+}
