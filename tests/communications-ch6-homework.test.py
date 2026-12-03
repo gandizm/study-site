@@ -5,6 +5,7 @@ from fractions import Fraction as F
 from math import cos, pi, erfc, sqrt, sin
 from xml.etree import ElementTree as ET
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 import json, re
 root=Path(__file__).resolve().parents[1]
 site=root/'site'
@@ -26,10 +27,11 @@ def checkpage(name,short):
     assert not any(h.lower().startswith(('https:','http:','//')) for h in refs if h)
     images=[a for t,a in r.tags if t=='img']; assert len(images)==(2 if short else 7)
     for a in images:
-        assert a['alt'] and (site/a['src']).exists()
-        svg=ET.parse(site/a['src']).getroot()
+        asset=site/urlsplit(a['src']).path
+        assert a['alt'] and asset.exists()
+        svg=ET.parse(asset).getroot()
         assert svg.tag.split('}')[-1]=='svg' and 'viewBox'in svg.attrib
-        assert '<script' not in (site/a['src']).read_text().lower()
+        assert '<script' not in asset.read_text().lower()
     assert '码元' in s and '6.7.1' in s
     assert ('平移叠加' if short else '切开、平移、叠加') in s
     if short:
@@ -44,6 +46,46 @@ bits='110010001110';state=0;coded=[]
 for bit in bits: state^=int(bit);coded.append(state)
 assert ''.join(map(str,coded))=='100011110100'
 assert [(1 if bits[i]=='1' else -1)*(2*int(bits[i+1:i+3],2)+1) for i in range(0,12,3)]==[5,-5,-3,5]
+# Decode the delivered drawing, not just a second iteration of the same encoder.
+svgroot=ET.parse(site/'communications-ch6-assets'/'line-codes.svg').getroot()
+def geometry(name):
+    path=svgroot.find(".//*[@id='%s']"%name).attrib['d']
+    pts=[];moves=re.findall(r'([MHV])([^MHV]+)',path)
+    assert ''.join(cmd+args for cmd,args in moves)==path and moves[0][0]=='M'
+    for cmd,param in moves:
+        if cmd=='M':x,y=map(float,param.split(','))
+        elif cmd=='H':x=float(param)
+        else:y=float(param)
+        pts.append((x,y))
+    return pts
+def read_mid(pts,x):
+    return next(y for (l,y),(r,yy) in zip(pts,pts[1:]) if y==yy and l<x<r)
+pts=geometry('differential')
+x0,step=94,25
+assert pts[0][0]==x0-step and pts[-1][0]==x0+12*step
+mid=[read_mid(pts,x0+(i+.5)*step) for i in range(12)]
+prev=[pts[0][1],*mid[:-1]]
+arr=''.join('1' if u!=v else '0' for u,v in zip(prev,mid))
+assert arr==bits and min(mid)<max(mid)==pts[0][1]
+assert [i+1 for i,(u,v) in enumerate(zip(prev,mid)) if u!=v]==[1,2,5,9,10,11]
+assert ''.join('高' if y==min(mid) else '低' for y in mid)=='高低低低高高高高低高低低'
+# The physical waveform must have an edge at t=0 from the preceding low reference.
+assert pts[:3]==[(69,486),(94,486),(94,455)]
+spec=items[0]['waveform']; tab=spec['amplitudesE']
+assert spec['bits']==bits and tab==[-1,-3,-5,-7,1,3,5,7]
+assert all(tab.index(v)==n for n,v in enumerate(tab))
+groups=[bits[i:i+3] for i in range(0,12,3)]
+pts=geometry('eight-level')
+assert [(l,r) for (l,y),(r,k) in zip(pts,pts[1:]) if y==k]==[(94,169),(169,244),(244,319),(319,394)]
+assert [(648-read_mid(pts,x0+(i+.5)*3*step))/8 for i in range(4)]==[5,-5,-3,5]
+assert [format(tab.index(int((648-read_mid(pts,x0+(i+.5)*3*step))/8)),'03b') for i in range(4)]==groups
+assert [2*int(g,2)-7 for g in groups]==[5,-3,-5,5] # explicitly separate alternative codebook
+for page in ['communications-ch6-homework.html','communications-ch6-answers.html']:
+    source=(site/page).read_text()
+    assert 'line-codes.svg?v='+items[0]['figureRevision'] in source and '高低低低' in source
+target_controls=''.join(str(int(bit)^int(('0'+bits)[i])) for i,bit in enumerate(bits))
+assert target_controls=='101011001001'
+assert '1010 1100 1001' in (site/'communications-ch6-homework.html').read_text()
 # Q7,10: Nyquist samples and tails; single-sided cutoffs measured in Hz.
 sinc=lambda x: sin(pi*x)/(pi*x) if x else 1.
 assert abs(sinc(.5)**2-4/pi**2)<1e-14 and abs(sinc(1))<1e-14
