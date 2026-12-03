@@ -76,7 +76,7 @@ for tex,el in zip(maths,els):
  if not el.strip().startswith('<math'):raise SystemExit('Unsupported formula: '+tex+'\n'+el+'\n'+p.stderr[:2000])
  ET.fromstring(el)
  M[tex]=el
-def mt(s):return '<div class="eq" tabindex="0" role="region" aria-label="公式，较长时可左右滑动"><div class="eq-track">'+M[s]+'</div></div><small class="eq-hint" hidden>左右滑动看完整式子 ↔</small>'
+def mt(s):return '<div class="eq" tabindex="0" role="region" aria-label="公式，较长时可左右滑动">'+M[s]+'</div>'
 def rev(c):
  v=c.get('reviewed',c.get('reviewedPages',0))
  if isinstance(v,list):return len(set(v))
@@ -96,7 +96,7 @@ def coverage_html():
  return ''.join(blocks)
 def counts():
  return sum(rev(c) for c in chs.values()),sum(int(c.get('pages') or 0) for c in chs.values())
-head='''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="电磁场课件彩底公式按章节、底色整理，支持逐条默写、核对条件与回到老师的投影片。"><title>彩底公式背诵册 · 电磁场与电磁波</title><link rel="stylesheet" href="em-color-formulas/style.css?v=mobile2"><script defer src="em-color-formulas/app.js?v=mobile2"></script></head><body><a class="skip" href="#deck">跳到公式</a><header class="top"><nav class="inner nav" aria-label="返回课程目录"><a class="brand" href="ppt.html">电磁场与电磁波</a><a class="back" href="courses.html">学习首页</a></nav></header>'''
+head='''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="电磁场课件彩底公式按章节、底色整理，支持逐条默写、核对条件与回到老师的投影片。"><title>彩底公式背诵册 · 电磁场与电磁波</title><link rel="stylesheet" href="em-color-formulas/style.css"><script defer src="em-color-formulas/app.js"></script></head><body><a class="skip" href="#deck">跳到公式</a><header class="top"><nav class="inner nav" aria-label="返回课程目录"><a class="brand" href="ppt.html">电磁场与电磁波</a><a class="back" href="courses.html">学习首页</a></nav></header>'''
 green=sum(col(f.get('color'))=='green' for f in forms); rr,tt=counts()
 out=[head,'<main class="inner" id="deck"><section class="hero"><p class="kicker">课件标注 · 公式背诵</p><h1>彩底公式背诵册</h1><p class="lede">按老师的原页顺序复习。先看题名写出公式，再核对正负号、方向和成立条件。每条都能回原页对照。</p><p class="stats"><span><b>'+str(len(forms))+'</b> 条公式卡</span><span><b>'+str(green)+'</b> 条绿底</span><span><b>'+str(rr)+' / '+str(tt)+'</b> 页已核</span></p><div class="sourcebox"><a href="em-color-formulas/em-highlights.tex" download>下载 LaTeX 打印源稿（.tex）</a><small>仅供审稿，尚未生成 PDF。</small></div></section>']
 out+=['<details class="coverage"><summary>章节覆盖与收录范围</summary><ul>'+coverage_html()+'</ul><p>同页成组的标记按一张卡整理；不同页重复出现的公式保留原页入口。颜色指公式所在区域的底色，不以字体颜色替代。纯标题、作业题号和没有公式的插图不计入。</p></details>']
