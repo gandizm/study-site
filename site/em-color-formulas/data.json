@@ -560,11 +560,12 @@
       "colorHex": "#00B050",
       "title": "穿过曲面的通量",
       "tex": [
-        "\\Psi=\\int_S\\emvec{A}\\cdot\\emdiff{s}=\\int_S\\emvec{A}\\cdot\\emunit{n}\\,\\mathrm ds"
+        "\\Psi=\\int_S\\emvec{A}\\cdot\\emdiff{s}=\\int_S\\emvec{A}\\cdot\\emunit{n}\\,\\mathrm{ds}"
       ],
       "condition": "开曲面先指定正法向；闭曲面通常取外法向。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p06",
-      "sourceKind": "page"
+      "sourceKind": "page",
+      "symbols": "带矢量标记的是有向面积元，右侧无横的 ds 是面积大小；n 戴帽，表示所取方向的单位法向。"
     },
     {
       "id": "em1-p07-b025",
@@ -574,9 +575,9 @@
       "colorHex": "#00B050",
       "title": "散度的通量定义",
       "tex": [
-        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\int_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}"
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\int_s\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}"
       ],
-      "condition": "S 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。",
+      "condition": "s 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p07",
       "sourceKind": "page"
     },
@@ -616,7 +617,7 @@
       "colorHex": "#00B050",
       "title": "从闭面通量到散度分量式",
       "tex": [
-        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_s\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
       ],
       "condition": "场可微；分量式在直角坐标系下使用。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p09",
@@ -826,7 +827,7 @@
       "colorHex": "#FFC000",
       "title": "面积矢量参与的标量三重积",
       "tex": [
-        "(\\emvec{C}\\times\\emvec{A})\\cdot\\emdiff{s}=\\emdiff{s}\\cdot(\\emvec{C}\\times\\emvec{A})=\\emvec{C}\\cdot(\\emvec{A}\\times\\emdiff{s})"
+        "(\\emvec{C}\\times\\emvec{A})\\cdot\\emidiff{s}=\\emidiff{s}\\cdot(\\emvec{C}\\times\\emvec{A})=\\emvec{C}\\cdot(\\emvec{A}\\times\\emidiff{s})"
       ],
       "condition": "点乘结果为标量；适用于该页由散度定理推导矢量积分恒等式的换序步骤。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p20",
@@ -840,9 +841,9 @@
       "colorHex": "#00B050",
       "title": "比较表：散度的定义与分量",
       "tex": [
-        "\\nabla\\cdot\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+        "\\nabla\\cdot\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_s\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
       ],
-      "condition": "S 取闭合外法面；散度衡量单位体积的净通出量，是标量。",
+      "condition": "s 取闭合外法面；散度衡量单位体积的净通出量，是标量。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p21",
       "sourceKind": "page"
     },
@@ -1050,7 +1051,7 @@
       "colorHex": "#00B050",
       "title": "小结：散度与净通量",
       "tex": [
-        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_S\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\nabla\\cdot\\emvec{A}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
+        "\\operatorname{\\nabla\\cdot }\\emvec{A}=\\lim_{\\Delta V\\to0}\\frac{\\oint_s\\emvec{A}\\cdot\\emdiff{s}}{\\Delta V}=\\nabla\\cdot\\emvec{A}=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z}"
       ],
       "condition": "闭面取外法向；最后一式限直角坐标。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt1.html#p31",
@@ -1408,10 +1409,10 @@
       "colorHex": "#00B050",
       "title": "静态场的积分方程",
       "tex": [
-        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=0",
-        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=I",
-        "\\oint_S\\emvec{B}\\cdot \\emdiff{s}=0",
-        "\\oint_S\\emvec{D}\\cdot \\emdiff{s}=Q"
+        "\\oint_l\\emvec{E}\\cdot \\emidiff{l}=0",
+        "\\oint_l\\emvec{H}\\cdot \\emidiff{l}=I",
+        "\\oint_S\\emvec{B}\\cdot \\emidiff{s}=0",
+        "\\oint_S\\emvec{D}\\cdot \\emidiff{s}=Q"
       ],
       "condition": "环路积分与闭合面通量不要混淆；Q 是包围的电荷。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p03",
@@ -1551,7 +1552,7 @@
       "colorHex": "#00B050",
       "title": "感生电动势",
       "tex": [
-        "\\varepsilon=-\\frac{d\\Psi}{dt}=-\\int_S\\frac{\\partial \\emvec{B}}{\\partial t}\\cdot \\emdiff{s}"
+        "\\varepsilon=-\\frac{d\\Psi}{dt}=-\\int_s\\frac{\\partial \\emvec{B}}{\\partial t}\\cdot \\emidiff{s}"
       ],
       "condition": "回路固定，穿过固定面的磁通量随时间改变。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p11",
@@ -1565,7 +1566,7 @@
       "colorHex": "#00B050",
       "title": "动生电动势",
       "tex": [
-        "\\varepsilon=-\\frac{d\\Psi}{dt}=\\oint_l(\\emvec{v}\\times\\emvec{B})\\cdot \\emdiff{l}"
+        "\\varepsilon=-\\frac{d\\Psi}{dt}=\\oint_l(\\emvec{v}\\times\\emvec{B})\\cdot \\emidiff{l}"
       ],
       "condition": "静磁场中导体运动；这里 v 是导体速度。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p11",
@@ -1652,9 +1653,9 @@
       "colorHex": "#00B050",
       "title": "全电流的环路定律",
       "tex": [
-        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}"
+        "\\oint_l\\emvec{H}\\cdot \\emgdiff{l}=\\int_s\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emgdiff{s}"
       ],
-      "condition": "l 为 S 的边界；环路与面元取向服从右手定则。",
+      "condition": "l 为 s 的边界；环路与面元取向服从右手定则。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p16",
       "sourceKind": "page"
     },
@@ -1728,10 +1729,10 @@
       "colorHex": "#00B050",
       "title": "麦克斯韦方程组：积分形式",
       "tex": [
-        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=-\\int_S\\frac{\\partial\\emvec{B}}{\\partial t}\\cdot \\emdiff{s}",
-        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}",
-        "\\oint_S\\emvec{D}\\cdot \\emdiff{s}=Q",
-        "\\oint_S\\emvec{B}\\cdot \\emdiff{s}=0"
+        "\\oint_l\\emvec{E}\\cdot \\emgdiff{l}=-\\int_s\\frac{\\partial\\emvec{B}}{\\partial t}\\cdot \\emgdiff{s}",
+        "\\oint_l\\emvec{H}\\cdot \\emgdiff{l}=\\int_s\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emgdiff{s}",
+        "\\oint_s\\emvec{D}\\cdot \\emgdiff{s}=Q",
+        "\\oint_s\\emvec{B}\\cdot \\emgdiff{s}=0"
       ],
       "condition": "前两式使用固定环路及其跨面，后两式是闭面通量。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p19",
@@ -1746,9 +1747,9 @@
       "title": "电荷守恒的两种形式",
       "tex": [
         "\\nabla\\cdot \\emvec{J}=-\\frac{\\partial\\rho_v}{\\partial t}",
-        "\\oint_S\\emvec{J}\\cdot \\emdiff{s}=-\\frac{dQ}{dt}"
+        "\\oint_s\\emvec{J}\\cdot \\emgdiff{s}=-\\frac{dQ}{dt}"
       ],
-      "condition": "Q 是固定闭面 S 内的总自由电荷。",
+      "condition": "Q 是固定闭面 s 内的总自由电荷。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p20",
       "sourceKind": "page"
     },
@@ -1870,7 +1871,7 @@
       "colorHex": "#00B050",
       "title": "闭合回路的感应电压",
       "tex": [
-        "\\oint_l\\emvec{E}\\cdot \\emdiff{l}=-\\frac{d\\psi}{dt}"
+        "\\oint_l\\emvec{E}\\cdot \\emidiff{l}=-\\frac{d\\psi}{dt}"
       ],
       "condition": "固定闭合路径；磁链的变化体现电磁感应。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p34",
@@ -1988,11 +1989,12 @@
       "colorHex": "#FFD966",
       "title": "稳态时全电流环路定律的化简",
       "tex": [
-        "\\oint_l\\emvec{H}\\cdot \\emdiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emdiff{s}=\\int_S\\emvec{J}\\cdot \\emdiff{s}"
+        "\\oint_l\\emvec{H}\\cdot \\emidiff{l}=\\int_S\\left(\\emvec{J}+\\frac{\\partial\\emvec{D}}{\\partial t}\\right)\\cdot \\emidiff{s}=\\int_S\\emvec{J}\\cdot \\emidiff{s}"
       ],
       "condition": "最后一步只在本直流例题成立。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p44",
-      "sourceKind": "page"
+      "sourceKind": "page",
+      "symbols": "按本页写法，两处面积微元只在 s 上加横，线微元只在 l 上加横，d 不在横线下面。面积积分下标 S 是大写；第 16 页写成整条横盖住 ds 和 dl，本站各按原页保留。"
     },
     {
       "id": "em2-p45-b111",
@@ -2034,7 +2036,7 @@
       "colorHex": "#00B050",
       "title": "坡印廷能量守恒积分式",
       "tex": [
-        "-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emdiff{s}=\\frac{\\partial}{\\partial t}\\int_V\\left(\\frac{\\varepsilon E^2}{2}+\\frac{\\mu H^2}{2}\\right)dv+\\int_V\\sigma E^2\\,dv"
+        "-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emgdiff{s}=\\frac{\\partial}{\\partial t}\\int_V\\left(\\frac{\\varepsilon E^2}{2}+\\frac{\\mu H^2}{2}\\right)dv+\\int_V\\sigma E^2\\,dv"
       ],
       "condition": "左边是净流入 V 的功率；等于储能的增加率加焦耳损耗。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p48",
@@ -2049,7 +2051,7 @@
       "title": "坡印廷矢量与功率平衡",
       "tex": [
         "\\emvec{S}=\\emvec{E}\\times\\emvec{H}",
-        "-\\oint_S\\emvec{S}\\cdot \\emdiff{s}=\\frac{\\partial}{\\partial t}\\int_V(w_e+w_m)dv+\\int_V p_\\sigma\\,dv"
+        "-\\oint_s\\emvec{S}\\cdot \\emgdiff{s}=\\frac{\\partial}{\\partial t}\\int_V(w_e+w_m)dv+\\int_V p_\\sigma\\,dv"
       ],
       "condition": "S 方向是瞬时能流方向，单位 W/m²；负的外向通量表示输入功率。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p49",
@@ -2063,7 +2065,7 @@
       "colorHex": "#00B050",
       "title": "稳恒电流导线的输入功率",
       "tex": [
-        "P=-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emdiff{s}=I^2\\frac{l}{\\pi a^2\\sigma}=I^2R"
+        "P=-\\oint_S(\\emvec{E}\\times\\emvec{H})\\cdot \\emidiff{s}=I^2\\frac{l}{\\pi a^2\\sigma}=I^2R"
       ],
       "condition": "半径 a、长 l 的均匀圆柱导体；流入导体侧面的电磁功率转化为焦耳热。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt2.html#p51",
@@ -2497,7 +2499,7 @@
       "colorHex": "#00B050",
       "title": "复坡印廷定理",
       "tex": [
-        "-\\oint_S\\tfrac12(\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*})\\cdot \\emdiff{s}=j2\\omega\\int_V\\left(\\tfrac14\\mu H^2-\\tfrac14\\varepsilon E^2\\right)dv+\\int_V\\tfrac12\\dot{\\emvec{E}}\\cdot\\dot{\\emvec{J}}^{*}\\,dv"
+        "-\\oint_S\\tfrac12(\\dot{\\emvec{E}}\\times\\dot{\\emvec{H}}^{*})\\cdot \\emgdiff{s}=j2\\omega\\int_V\\left(\\tfrac14\\mu H^2-\\tfrac14\\varepsilon E^2\\right)dv+\\int_V\\tfrac12\\dot{\\emvec{E}}\\cdot\\dot{\\emvec{J}}^{*}\\,dv"
       ],
       "condition": "峰值相量。能量项中的 E²、H² 指幅值平方；左边为净输入复功率。",
       "sourceUrl": "https://gandizm.github.io/study-site/ppt5.html#p21",

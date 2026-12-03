@@ -62,11 +62,28 @@ for f in forms:
  ids.add(id_);src(f)
  for s in eqs(f)+originals(f):
   if s not in maths:maths.append(s)
-# Keep the single-letter rule optical and the directed differential combined in both targets.
-# Pandoc's native MathML single-letter bar is narrower than a stretched overline.
+# Preserve the source slides' distinction: d with a single-letter accent, or a rule above both letters.
+# An independently drawn rule (not a fixed-width macron) is required for the latter.
+_diff_tex={'emdiff':lambda x:r'\mathrm{d}\bar{'+x+'}', 
+           'emidiff':lambda x:r'd\bar{'+x+'}',
+           'emgdiff':lambda x:r'\overline{d'+x+'}'}
 def mconv(s):
  s=s.replace(r'{\rm Cu}',r'{\mathrm{Cu}}')
- return re.sub(r'\\emdiff\s*\{([^{}]+)\}',lambda m:r'\overline{\mathrm{d}'+m[1]+'}',s.replace(r'\emvec',r'\bar').replace(r'\emunit',r'\hat'))
+ return re.sub(r'\\(emdiff|emidiff|emgdiff)\s*\{([sl])\}',
+               lambda m:' '+_diff_tex[m[1]](m[2])+' ',
+               s.replace(r'\emvec',r'\bar').replace(r'\emunit',r'\hat'))
+_group_acc = re.compile(r'<mover><mrow>(<mi>d</mi><mi>[sl]</mi>)</mrow><mo accent="true">¯</mo></mover>')
+_hat_acc = re.compile(r'<mover>(<mi>[^<]+</mi>)<mo accent="true">̂</mo></mover>')
+def reliable_accents(tex, el):
+ # A combining circumflex as a separate <mo> can have zero painted width (even on current Chromium).
+ # U+02C6 is a spacing circumflex, and an accent-specific <mover> keeps it over the base.
+ el, hats=_hat_acc.subn(r'<mover accent="true" data-em-mark="hat">\1<mo stretchy="false" style="font-size:.81em">ˆ</mo></mover>',el)
+ # Likewise a detached combining dot can appear offset or disappear with different math fonts.
+ el, dots=re.subn('<mo accent="true">̇</mo>', '<mo stretchy="false">˙</mo>', el)
+ el, groups=_group_acc.subn(r'<mrow data-em-mark="group-bar" style="border-top:.065em solid currentColor;padding-top:.08em">\1</mrow>',el)
+ if hats!=tex.count(r'\emunit{') or groups!=tex.count(r'\emgdiff{') or dots!=len(re.findall(r'\\dot(?![A-Za-z])',tex)):
+  raise ValueError('MathML accent geometry disagrees with the source: '+tex)
+ return el
 inp='\n\n'.join('$$'+mconv(s)+'$$' for s in maths)
 p=subprocess.run(['pandoc','-f','markdown','-t','html5','--mathml','--wrap=none'],input=inp,capture_output=True,text=True,check=True)
 els=re.findall(r'<p>(.*?)</p>',p.stdout,re.S)
@@ -74,6 +91,7 @@ if len(els)!=len(maths):raise SystemExit(f'Expected {len(maths)} math blocks; re
 M={}
 for tex,el in zip(maths,els):
  if not el.strip().startswith('<math'):raise SystemExit('Unsupported formula: '+tex+'\n'+el+'\n'+p.stderr[:2000])
+ el=reliable_accents(tex,el)
  ET.fromstring(el)
  M[tex]=el
 def mt(s):return '<div class="eq" tabindex="0" role="region" aria-label="公式，较长时可左右滑动">'+M[s]+'</div>'
@@ -131,7 +149,9 @@ T=['''% !TeX program = xelatex
 \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
 \newcommand{\emvec}[1]{\mathord{\mkern1.15mu\overline{\mkern-1.15mu#1\mkern-.2mu}\mkern.2mu}}
 \newcommand{\emunit}[1]{\hat{#1}}
-\newcommand{\emdiff}[1]{\overline{\mathrm d #1}}
+\newcommand{\emdiff}[1]{\mathrm{d}\emvec{#1}} % 直体 d，横只覆盖符号
+\newcommand{\emidiff}[1]{d\emvec{#1}} % 斜体 d，横只覆盖符号
+\newcommand{\emgdiff}[1]{\overline{d#1}} % 原页横线覆盖整个斜体微元
 \newsavebox{\EqBox}
 \newcommand{\EqFit}[1]{\par\begingroup\sbox{\EqBox}{$\displaystyle #1$}\noindent\ifdim\wd\EqBox>\dimexpr\linewidth-2pt\relax\resizebox{\dimexpr\linewidth-2pt\relax}{!}{\usebox{\EqBox}}\else\usebox{\EqBox}\fi\par\endgroup}
 \begin{document}

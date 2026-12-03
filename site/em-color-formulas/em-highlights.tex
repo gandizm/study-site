@@ -9,7 +9,9 @@
 \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
 \newcommand{\emvec}[1]{\mathord{\mkern1.15mu\overline{\mkern-1.15mu#1\mkern-.2mu}\mkern.2mu}}
 \newcommand{\emunit}[1]{\hat{#1}}
-\newcommand{\emdiff}[1]{\overline{\mathrm d #1}}
+\newcommand{\emdiff}[1]{\mathrm{d}\emvec{#1}} % 直体 d，横只覆盖符号
+\newcommand{\emidiff}[1]{d\emvec{#1}} % 斜体 d，横只覆盖符号
+\newcommand{\emgdiff}[1]{\overline{d#1}} % 原页横线覆盖整个斜体微元
 \newsavebox{\EqBox}
 \newcommand{\EqFit}[1]{\par\begingroup\sbox{\EqBox}{$\displaystyle #1$}\noindent\ifdim\wd\EqBox>\dimexpr\linewidth-2pt\relax\resizebox{\dimexpr\linewidth-2pt\relax}{!}{\usebox{\EqBox}}\else\usebox{\EqBox}\fi\par\endgroup}
 \begin{document}
@@ -50,11 +52,12 @@
 \EqFit{\emvec{A}\times(\emvec{B}\times\emvec{C})=\emvec{B}(\emvec{A}\cdot\emvec{C})-\emvec{C}(\emvec{A}\cdot\emvec{B})}
 {\small 适用／易错：括号不能任意移动；结果是 B、C 两个矢量的线性组合。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{穿过曲面的通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p06}{原 PPT 第 6 页}}\par
-\EqFit{\Psi=\int_S\emvec{A}\cdot\emdiff{s}=\int_S\emvec{A}\cdot\emunit{n}\,\mathrm ds}
+\EqFit{\Psi=\int_S\emvec{A}\cdot\emdiff{s}=\int_S\emvec{A}\cdot\emunit{n}\,\mathrm{ds}}
 {\small 适用／易错：开曲面先指定正法向；闭曲面通常取外法向。}\par
+{\small 符号：带矢量标记的是有向面积元，右侧无横的 ds 是面积大小；n 戴帽，表示所取方向的单位法向。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{散度的通量定义}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p07}{原 PPT 第 7 页}}\par
-\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\int_S\emvec{A}\cdot\emdiff{s}}{\Delta V}}
-{\small 适用／易错：S 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。}\par
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\int_s\emvec{A}\cdot\emdiff{s}}{\Delta V}}
+{\small 适用／易错：s 是包住该点微小体积的闭合边界，法向向外。该页积分号未画圆圈，不能理解为开曲面。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{一对相对侧面的净通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p08}{原 PPT 第 8 页}}\par
 \EqFit{\Delta\Psi_{rl}=\Delta\Psi_r+\Delta\Psi_l=\frac{\partial A_y}{\partial y}\,\Delta x\,\Delta y\,\Delta z+\cdots}
 {\small 适用／易错：长方体的这两面垂直 y 轴且法向相反；省略项为高阶小量。}\par
@@ -62,7 +65,7 @@
 \EqFit{\operatorname{\nabla\cdot }\emvec{A}=\nabla\cdot\emvec{A}}
 {\small 适用／易错：结果是标量，不是矢量。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{从闭面通量到散度分量式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p09}{原 PPT 第 9 页}}\par
-\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_s\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
 {\small 适用／易错：场可微；分量式在直角坐标系下使用。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{直角坐标中的哈密顿算符}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p09}{原 PPT 第 9 页}}\par
 \EqFit{\nabla=\emunit{x}\frac{\partial}{\partial x}+\emunit{y}\frac{\partial}{\partial y}+\emunit{z}\frac{\partial}{\partial z}}
@@ -107,11 +110,11 @@
 \EqFit{\int_S(\nabla\times\emvec{A})\cdot\emdiff{s}=\oint_l\emvec{A}\cdot\emdiff{l}}
 {\small 适用／易错：l 为 S 的正向边界，法向和绕行方向按右手关系确定。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{面积矢量参与的标量三重积}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p20}{原 PPT 第 20 页}}\par
-\EqFit{(\emvec{C}\times\emvec{A})\cdot\emdiff{s}=\emdiff{s}\cdot(\emvec{C}\times\emvec{A})=\emvec{C}\cdot(\emvec{A}\times\emdiff{s})}
+\EqFit{(\emvec{C}\times\emvec{A})\cdot\emidiff{s}=\emidiff{s}\cdot(\emvec{C}\times\emvec{A})=\emvec{C}\cdot(\emvec{A}\times\emidiff{s})}
 {\small 适用／易错：点乘结果为标量；适用于该页由散度定理推导矢量积分恒等式的换序步骤。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{比较表：散度的定义与分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p21}{原 PPT 第 21 页}}\par
-\EqFit{\nabla\cdot\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
-{\small 适用／易错：S 取闭合外法面；散度衡量单位体积的净通出量，是标量。}\par
+\EqFit{\nabla\cdot\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_s\emvec{A}\cdot\emdiff{s}}{\Delta V}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+{\small 适用／易错：s 取闭合外法面；散度衡量单位体积的净通出量，是标量。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{比较表：旋度的定义与分量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p21}{原 PPT 第 21 页}}\par
 \EqFit{\begin{aligned}\nabla\times\emvec{A}&=\emunit{n}\lim_{\Delta s\to0}\frac{\left[\oint_l\emvec{A}\cdot\emdiff{l}\right]_{\max}}{\Delta s}\\&=\emunit{x}\!\left(\frac{\partial A_z}{\partial y}-\frac{\partial A_y}{\partial z}\right)+\emunit{y}\!\left(\frac{\partial A_x}{\partial z}-\frac{\partial A_z}{\partial x}\right)+\emunit{z}\!\left(\frac{\partial A_y}{\partial x}-\frac{\partial A_x}{\partial y}\right)\end{aligned}}
 {\small 适用／易错：旋度指向最大环量密度对应的正法向；分量写法取直角坐标。}\par
@@ -155,7 +158,7 @@
 \EqFit{\operatorname{grad}\phi=\nabla\phi=\emunit{x}\frac{\partial\phi}{\partial x}+\emunit{y}\frac{\partial\phi}{\partial y}+\emunit{z}\frac{\partial\phi}{\partial z}}
 {\small 适用／易错：梯度作用于标量，结果是矢量。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{小结：散度与净通量}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p31}{原 PPT 第 31 页}}\par
-\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_S\emvec{A}\cdot\emdiff{s}}{\Delta V}=\nabla\cdot\emvec{A}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
+\EqFit{\operatorname{\nabla\cdot }\emvec{A}=\lim_{\Delta V\to0}\frac{\oint_s\emvec{A}\cdot\emdiff{s}}{\Delta V}=\nabla\cdot\emvec{A}=\frac{\partial A_x}{\partial x}+\frac{\partial A_y}{\partial y}+\frac{\partial A_z}{\partial z}}
 {\small 适用／易错：闭面取外法向；最后一式限直角坐标。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{小结：旋度与环量密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt1.html\#p31}{原 PPT 第 31 页}}\par
 \EqFit{\operatorname{curl}\emvec{A}=\emunit{n}\lim_{\Delta s\to0}\frac{\left[\oint_l\emvec{A}\cdot\emdiff{l}\right]_{\max}}{\Delta s}=\nabla\times\emvec{A}=\begin{vmatrix}\emunit{x}&\emunit{y}&\emunit{z}\\\partial/\partial x&\partial/\partial y&\partial/\partial z\\A_x&A_y&A_z\end{vmatrix}}
@@ -238,10 +241,10 @@
 \EqFit{\nabla\cdot \emvec{B}=0}
 {\small 适用／易错：静电场和恒定磁场；这里没有时变项。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{静态场的积分方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p03}{原 PPT 第 3 页}}\par
-\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=0}
-\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=I}
-\EqFit{\oint_S\emvec{B}\cdot \emdiff{s}=0}
-\EqFit{\oint_S\emvec{D}\cdot \emdiff{s}=Q}
+\EqFit{\oint_l\emvec{E}\cdot \emidiff{l}=0}
+\EqFit{\oint_l\emvec{H}\cdot \emidiff{l}=I}
+\EqFit{\oint_S\emvec{B}\cdot \emidiff{s}=0}
+\EqFit{\oint_S\emvec{D}\cdot \emidiff{s}=Q}
 {\small 适用／易错：环路积分与闭合面通量不要混淆；Q 是包围的电荷。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线介质内的径向电场}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p05}{原 PPT 第 5 页}}\par
 \EqFit{\emvec{D}=\emunit{\rho}\frac{\rho_l}{2\pi\rho}}
@@ -278,10 +281,10 @@
 \EqFit{\nabla\times \emvec{E}=-\frac{\partial \emvec{B}}{\partial t}}
 {\small 适用／易错：微分形式；空间同一点的磁场随时间改变。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{感生电动势}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p11}{原 PPT 第 11 页}}\par
-\EqFit{\varepsilon=-\frac{d\Psi}{dt}=-\int_S\frac{\partial \emvec{B}}{\partial t}\cdot \emdiff{s}}
+\EqFit{\varepsilon=-\frac{d\Psi}{dt}=-\int_s\frac{\partial \emvec{B}}{\partial t}\cdot \emidiff{s}}
 {\small 适用／易错：回路固定，穿过固定面的磁通量随时间改变。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{动生电动势}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p11}{原 PPT 第 11 页}}\par
-\EqFit{\varepsilon=-\frac{d\Psi}{dt}=\oint_l(\emvec{v}\times\emvec{B})\cdot \emdiff{l}}
+\EqFit{\varepsilon=-\frac{d\Psi}{dt}=\oint_l(\emvec{v}\times\emvec{B})\cdot \emidiff{l}}
 {\small 适用／易错：静磁场中导体运动；这里 v 是导体速度。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{电荷连续性方程}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p12}{原 PPT 第 12 页}}\par
 \EqFit{\nabla\cdot \emvec{J}=-\frac{\partial\rho_v}{\partial t}}
@@ -302,8 +305,8 @@
 \EqFit{\emvec{J}_d=\frac{\partial\emvec{D}}{\partial t}}
 {\small 适用／易错：位移电流密度来自电通量密度变化，不要求带电粒子穿过绝缘介质。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{全电流的环路定律}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p16}{原 PPT 第 16 页}}\par
-\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}}
-{\small 适用／易错：l 为 S 的边界；环路与面元取向服从右手定则。}\par
+\EqFit{\oint_l\emvec{H}\cdot \emgdiff{l}=\int_s\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emgdiff{s}}
+{\small 适用／易错：l 为 s 的边界；环路与面元取向服从右手定则。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{三类电流密度}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p17}{原 PPT 第 17 页}}\par
 \EqFit{\emvec{J}_c=\sigma\emvec{E}}
 \EqFit{\emvec{J}_v=\rho_v\emvec{v}}
@@ -323,15 +326,15 @@
 \EqFit{\nabla\cdot \emvec{B}=0}
 {\small 适用／易错：旋度描述局部环流，散度描述局部通量源。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{麦克斯韦方程组：积分形式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p19}{原 PPT 第 19 页}}\par
-\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=-\int_S\frac{\partial\emvec{B}}{\partial t}\cdot \emdiff{s}}
-\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}}
-\EqFit{\oint_S\emvec{D}\cdot \emdiff{s}=Q}
-\EqFit{\oint_S\emvec{B}\cdot \emdiff{s}=0}
+\EqFit{\oint_l\emvec{E}\cdot \emgdiff{l}=-\int_s\frac{\partial\emvec{B}}{\partial t}\cdot \emgdiff{s}}
+\EqFit{\oint_l\emvec{H}\cdot \emgdiff{l}=\int_s\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emgdiff{s}}
+\EqFit{\oint_s\emvec{D}\cdot \emgdiff{s}=Q}
+\EqFit{\oint_s\emvec{B}\cdot \emgdiff{s}=0}
 {\small 适用／易错：前两式使用固定环路及其跨面，后两式是闭面通量。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{电荷守恒的两种形式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p20}{原 PPT 第 20 页}}\par
 \EqFit{\nabla\cdot \emvec{J}=-\frac{\partial\rho_v}{\partial t}}
-\EqFit{\oint_S\emvec{J}\cdot \emdiff{s}=-\frac{dQ}{dt}}
-{\small 适用／易错：Q 是固定闭面 S 内的总自由电荷。}\par
+\EqFit{\oint_s\emvec{J}\cdot \emgdiff{s}=-\frac{dQ}{dt}}
+{\small 适用／易错：Q 是固定闭面 s 内的总自由电荷。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{简单媒质的本构关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p28}{原 PPT 第 28 页}}\par
 \EqFit{\emvec{D}=\varepsilon\emvec{E}}
 \EqFit{\emvec{B}=\mu\emvec{H}}
@@ -366,7 +369,7 @@
 \EqFit{\nabla^2\varphi=-\rho_v/\varepsilon}
 {\small 适用／易错：由时变势方程令时间导数为零。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{闭合回路的感应电压}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p34}{原 PPT 第 34 页}}\par
-\EqFit{\oint_l\emvec{E}\cdot \emdiff{l}=-\frac{d\psi}{dt}}
+\EqFit{\oint_l\emvec{E}\cdot \emidiff{l}=-\frac{d\psi}{dt}}
 {\small 适用／易错：固定闭合路径；磁链的变化体现电磁感应。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{串联 RLC 的时域与正弦稳态关系}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p35}{原 PPT 第 35 页}}\par
 \EqFit{IR+L\frac{dI}{dt}+\frac1C\int I\,dt=U_e}
@@ -396,8 +399,9 @@
 \EqFit{\emvec{H}=\emunit{\varphi}\frac{I\rho}{2\pi a^2}}
 {\small 适用／易错：0\ensuremath{\le}\ensuremath{\rho}<a。先算安培环路包围的部分电流。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{稳态时全电流环路定律的化简}\quad{\small 黄底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p44}{原 PPT 第 44 页}}\par
-\EqFit{\oint_l\emvec{H}\cdot \emdiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emdiff{s}=\int_S\emvec{J}\cdot \emdiff{s}}
+\EqFit{\oint_l\emvec{H}\cdot \emidiff{l}=\int_S\left(\emvec{J}+\frac{\partial\emvec{D}}{\partial t}\right)\cdot \emidiff{s}=\int_S\emvec{J}\cdot \emidiff{s}}
 {\small 适用／易错：最后一步只在本直流例题成立。}\par
+{\small 符号：按本页写法，两处面积微元只在 s 上加横，线微元只在 l 上加横，d 不在横线下面。面积积分下标 S 是大写；第 16 页写成整条横盖住 ds 和 dl，本站各按原页保留。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{同轴线实例：介质、外导体、外部}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p45}{原 PPT 第 45 页}}\par
 \EqFit{\emvec{H}=\emunit{\varphi}\frac{I}{2\pi\rho}\quad(a<\rho<b)}
 \EqFit{\emvec{H}=\emunit{\varphi}\frac{I(c^2-\rho^2)}{2\pi\rho(c^2-b^2)}\quad(b<\rho<c)}
@@ -409,14 +413,14 @@
 \EqFit{w_e=\tfrac12\varepsilon E^2}
 {\small 适用／易错：简单、线性、非色散媒质的瞬时量。p 的单位 W/m\ensuremath{{}^{3}}，w 的单位 J/m\ensuremath{{}^{3}}。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{坡印廷能量守恒积分式}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p48}{原 PPT 第 48 页}}\par
-\EqFit{-\oint_S(\emvec{E}\times\emvec{H})\cdot \emdiff{s}=\frac{\partial}{\partial t}\int_V\left(\frac{\varepsilon E^2}{2}+\frac{\mu H^2}{2}\right)dv+\int_V\sigma E^2\,dv}
+\EqFit{-\oint_S(\emvec{E}\times\emvec{H})\cdot \emgdiff{s}=\frac{\partial}{\partial t}\int_V\left(\frac{\varepsilon E^2}{2}+\frac{\mu H^2}{2}\right)dv+\int_V\sigma E^2\,dv}
 {\small 适用／易错：左边是净流入 V 的功率；等于储能的增加率加焦耳损耗。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{坡印廷矢量与功率平衡}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p49}{原 PPT 第 49 页}}\par
 \EqFit{\emvec{S}=\emvec{E}\times\emvec{H}}
-\EqFit{-\oint_S\emvec{S}\cdot \emdiff{s}=\frac{\partial}{\partial t}\int_V(w_e+w_m)dv+\int_V p_\sigma\,dv}
+\EqFit{-\oint_s\emvec{S}\cdot \emgdiff{s}=\frac{\partial}{\partial t}\int_V(w_e+w_m)dv+\int_V p_\sigma\,dv}
 {\small 适用／易错：S 方向是瞬时能流方向，单位 W/m\ensuremath{{}^{2}}；负的外向通量表示输入功率。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{稳恒电流导线的输入功率}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p51}{原 PPT 第 51 页}}\par
-\EqFit{P=-\oint_S(\emvec{E}\times\emvec{H})\cdot \emdiff{s}=I^2\frac{l}{\pi a^2\sigma}=I^2R}
+\EqFit{P=-\oint_S(\emvec{E}\times\emvec{H})\cdot \emidiff{s}=I^2\frac{l}{\pi a^2\sigma}=I^2R}
 {\small 适用／易错：半径 a、长 l 的均匀圆柱导体；流入导体侧面的电磁功率转化为焦耳热。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{焦耳损耗密度的等价写法}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt2.html\#p51}{原 PPT 第 51 页}}\par
 \EqFit{p_\sigma=\emvec{E}\cdot\emvec{J}=\sigma E^2=\frac{J^2}{\sigma}}
@@ -533,7 +537,7 @@
 \EqFit{\dot{\emvec{S}}=\tfrac12\dot{\emvec{E}}\times\dot{\emvec{H}}^{*}}
 {\small 适用／易错：同一页对照三种 S；先判断题目要的是哪一种再代数值。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{复坡印廷定理}\quad{\small 绿底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p21}{原 PPT 第 21 页}}\par
-\EqFit{-\oint_S\tfrac12(\dot{\emvec{E}}\times\dot{\emvec{H}}^{*})\cdot \emdiff{s}=j2\omega\int_V\left(\tfrac14\mu H^2-\tfrac14\varepsilon E^2\right)dv+\int_V\tfrac12\dot{\emvec{E}}\cdot\dot{\emvec{J}}^{*}\,dv}
+\EqFit{-\oint_S\tfrac12(\dot{\emvec{E}}\times\dot{\emvec{H}}^{*})\cdot \emgdiff{s}=j2\omega\int_V\left(\tfrac14\mu H^2-\tfrac14\varepsilon E^2\right)dv+\int_V\tfrac12\dot{\emvec{E}}\cdot\dot{\emvec{J}}^{*}\,dv}
 {\small 适用／易错：峰值相量。能量项中的 E\ensuremath{{}^{2}}、H\ensuremath{{}^{2}} 指幅值平方；左边为净输入复功率。}\par
 \Needspace{4\baselineskip}\medskip\noindent\textbf{瞬时磁能与电能密度}\quad{\small 橙底 · \href{https://gandizm.github.io/study-site/ppt5.html\#p21}{原 PPT 第 21 页}}\par
 \EqFit{W_m(t)=\tfrac12\mu H^2(t)}
