@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 659 265" role="img" aria-labelledby="title desc">
+<title id="title">第1题 AOE 网，带时长的有向图</title><desc id="desc">起点是1，终点是10；原图在4下方未印编号的顶点按5处理。边旁数字是活动时长。</desc>
+<rect width="100%" height="100%" fill="#f8fbff" rx="12"/>
+<defs><marker id="arrow" markerWidth="4.5" markerHeight="5.5" refX="4.35" refY="2.75" orient="auto"><path d="M0,0 L4.5,2.75 L0,5.5 z" fill="#3d556d"/></marker></defs>
+<g fill="none" stroke-linecap="round">
+<path data-u="1" data-v="2" data-w="5" d="M 66.9,127.6 L 126.7,73.7" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="1" data-v="3" data-w="6" d="M 66.8,154.5 L 126.7,209.2" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="2" data-v="4" data-w="3" d="M 163.0,58.7 L 239.0,57.4" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="3" data-v="4" data-w="6" d="M 154.5,207.7 L 248.3,75.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="3" data-v="5" data-w="3" d="M 163.0,224.0 L 239.0,224.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="4" data-v="5" data-w="7" d="M 261.0,77.0 L 261.0,202.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="4" data-v="6" data-w="4" d="M 281.0,56.7 L 354.0,55.4" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="4" data-v="7" data-w="4" d="M 276.9,69.1 L 355.5,128.7" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="5" data-v="7" data-w="1" d="M 277.1,212.2 L 355.2,155.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="5" data-v="8" data-w="4" d="M 281.0,224.0 L 354.0,224.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="6" data-v="10" data-w="4" d="M 394.7,62.0 L 586.4,134.2" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="7" data-v="9" data-w="5" d="M 393.0,142.0 L 475.0,142.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="8" data-v="9" data-w="2" d="M 392.6,212.8 L 478.8,154.3" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="9" data-v="10" data-w="2" d="M 517.0,142.0 L 585.0,142.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" dominant-baseline="central">
+<text x="87.5" y="87" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">5</text>
+<text x="88.5" y="195.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">6</text>
+<text x="202" y="42" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">3</text>
+<text x="188" y="128.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">6</text>
+<text x="202" y="208" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">3</text>
+<text x="247" y="143.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">7</text>
+<text x="318.5" y="39" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">4</text>
+<text x="326" y="85.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">4</text>
+<text x="317" y="168" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">1</text>
+<text x="318.5" y="208" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">4</text>
+<text x="491.5" y="82.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">4</text>
+<text x="435" y="126" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">5</text>
+<text x="448.5" y="193" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="552" y="159" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<g data-node="1"><circle cx="52" cy="141" r="19" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="52" y="141" fill="#18324d" font-size="20" font-weight="700">1</text></g>
+<g data-node="2"><circle cx="143" cy="59" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="143" y="59" fill="#18324d" font-size="20" font-weight="700">2</text></g>
+<g data-node="3"><circle cx="143" cy="224" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="143" y="224" fill="#18324d" font-size="20" font-weight="700">3</text></g>
+<g data-node="4"><circle cx="261" cy="57" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="261" y="57" fill="#18324d" font-size="20" font-weight="700">4</text></g>
+<g data-node="5"><circle cx="261" cy="224" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="261" y="224" fill="#18324d" font-size="20" font-weight="700">5</text></g>
+<g data-node="6"><circle cx="376" cy="55" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="376" y="55" fill="#18324d" font-size="20" font-weight="700">6</text></g>
+<g data-node="7"><circle cx="373" cy="142" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="373" y="142" fill="#18324d" font-size="20" font-weight="700">7</text></g>
+<g data-node="8"><circle cx="376" cy="224" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="376" y="224" fill="#18324d" font-size="20" font-weight="700">8</text></g>
+<g data-node="9"><circle cx="497" cy="142" r="19" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="497" y="142" fill="#18324d" font-size="20" font-weight="700">9</text></g>
+<g data-node="10"><circle cx="607" cy="142" r="19" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="607" y="142" fill="#18324d" font-size="20" font-weight="700">10</text></g>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 282" role="img" aria-labelledby="title desc">
+<title id="title">第5题原 AOV 网</title><desc id="desc">图中2指向1、3、4，5指向4，1指向8，3指向6、8，4指向6、8，7指向8。交叉处不是顶点。</desc>
+<rect width="100%" height="100%" fill="#f8fbff" rx="12"/>
+<defs><marker id="arrow" markerWidth="4.5" markerHeight="5.5" refX="4.35" refY="2.75" orient="auto"><path d="M0,0 L4.5,2.75 L0,5.5 z" fill="#3d556d"/></marker></defs>
+<g fill="none" stroke-linecap="round">
+<path data-u="2" data-v="1" d="M 97.4,72.7 L 147.9,42.3" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="2" data-v="3" d="M 96.0,93.3 L 128.4,119.4" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="2" data-v="4" d="M 85.0,99.7 L 106.6,226.3" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="5" data-v="4" d="M 48.3,216.7 L 91.9,237.4" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="1" data-v="8" d="M 178.9,43.5 L 270.6,119.3" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="3" data-v="6" d="M 156.1,145.3 L 207.6,202.2" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="3" data-v="8" d="M 162.0,132.0 L 266.0,132.0" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="4" data-v="6" d="M 127.4,241.5 L 201.6,222.1" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="4" data-v="8" d="M 125.1,236.2 L 269.2,142.9" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path data-u="7" data-v="8" d="M 340.1,50.0 L 297.0,115.3" stroke="#3d556d" stroke-width="2.6" marker-end="url(#arrow)"/>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" dominant-baseline="central">
+<g data-node="1"><circle cx="165" cy="32" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="165" y="32" fill="#18324d" font-size="20" font-weight="700">1</text></g>
+<g data-node="2"><circle cx="82" cy="82" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="82" y="82" fill="#18324d" font-size="20" font-weight="700">2</text></g>
+<g data-node="3"><circle cx="144" cy="132" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="144" y="132" fill="#18324d" font-size="20" font-weight="700">3</text></g>
+<g data-node="4"><circle cx="110" cy="246" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="110" y="246" fill="#18324d" font-size="20" font-weight="700">4</text></g>
+<g data-node="5"><circle cx="32" cy="209" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="32" y="209" fill="#18324d" font-size="20" font-weight="700">5</text></g>
+<g data-node="6"><circle cx="221" cy="217" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="221" y="217" fill="#18324d" font-size="20" font-weight="700">6</text></g>
+<g data-node="7"><circle cx="350" cy="35" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="350" y="35" fill="#18324d" font-size="20" font-weight="700">7</text></g>
+<g data-node="8"><circle cx="286" cy="132" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="286" y="132" fill="#18324d" font-size="20" font-weight="700">8</text></g>
+</g></svg>

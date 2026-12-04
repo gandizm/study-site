@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 381 337" role="img" aria-labelledby="title desc">
+<title id="title">第2题计算出的最小生成树</title><desc id="desc">边1到4权5，1到2权6，3到5权6，4到6权9，2到5权10，4到7权15。总权为51。</desc>
+<rect width="100%" height="100%" fill="#f8fbff" rx="12"/>
+<g fill="none" stroke-linecap="round">
+<path data-u="1" data-v="2" data-w="6" d="M 139.0,50.1 L 73.0,99.9" stroke="#146c72" stroke-width="3.7"/>
+<path data-u="1" data-v="4" data-w="5" d="M 171.0,50.1 L 237.0,99.9" stroke="#146c72" stroke-width="3.7"/>
+<path data-u="2" data-v="5" data-w="10" d="M 57.0,132.0 L 57.0,279.0" stroke="#146c72" stroke-width="3.7"/>
+<path data-u="3" data-v="5" data-w="6" d="M 139.2,224.4 L 71.8,285.6" stroke="#146c72" stroke-width="3.7"/>
+<path data-u="4" data-v="6" data-w="9" d="M 253.0,132.0 L 253.0,279.0" stroke="#146c72" stroke-width="3.7"/>
+<path data-u="4" data-v="7" data-w="15" d="M 267.2,126.1 L 325.8,183.9" stroke="#146c72" stroke-width="3.7"/>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" dominant-baseline="central">
+<text x="100" y="64" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">6</text>
+<text x="210" y="64" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">5</text>
+<text x="39" y="208.5" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">10</text>
+<text x="96.5" y="243" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">6</text>
+<text x="269" y="208.5" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">9</text>
+<text x="303.5" y="143" fill="#146c72" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">15</text>
+<g data-node="1"><circle cx="155" cy="38" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="155" y="38" fill="#18324d" font-size="20" font-weight="700">1</text></g>
+<g data-node="2"><circle cx="57" cy="112" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="57" y="112" fill="#18324d" font-size="20" font-weight="700">2</text></g>
+<g data-node="3"><circle cx="154" cy="211" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="154" y="211" fill="#18324d" font-size="20" font-weight="700">3</text></g>
+<g data-node="4"><circle cx="253" cy="112" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="253" y="112" fill="#18324d" font-size="20" font-weight="700">4</text></g>
+<g data-node="5"><circle cx="57" cy="299" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="57" y="299" fill="#18324d" font-size="20" font-weight="700">5</text></g>
+<g data-node="6"><circle cx="253" cy="299" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="253" y="299" fill="#18324d" font-size="20" font-weight="700">6</text></g>
+<g data-node="7"><circle cx="340" cy="198" r="20" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="340" y="198" fill="#18324d" font-size="20" font-weight="700">7</text></g>
+</g></svg>

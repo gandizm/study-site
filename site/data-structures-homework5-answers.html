@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="数据结构作业 5：AOE、最小生成树、邻接与遍历、Dijkstra、AOV 拓扑排序的简洁答案。">
+<title>作业 5 简洁答案 | 数据结构伴学</title>
+<link rel="stylesheet" href="/study-site/data-structures-homework5.css">
+<script defer src="/study-site/data-structures-homework5.js"></script>
+<link rel="stylesheet" href="/study-site/study-navigation.css?v=20261112">
+</head>
+<body class="ds5-page ds5-answers">
+<!-- study-nav:start -->
+<nav class="study-global-nav" aria-label="全站科目导航"><a class="study-home" href="/study-site/courses.html">学习首页</a><details class="study-subject-menu" open><summary>科目 · 数据结构</summary><div class="study-subject-links"><a href="/study-site/network.html">计算机网络</a><a href="/study-site/communications.html">通信原理</a><a href="/study-site/dsp.html">数字信号处理</a><a href="/study-site/ppt.html">电磁场与电磁波</a><a href="/study-site/data-structures.html" aria-current="true">数据结构</a><a href="/study-site/party-school.html">党校学习</a></div></details></nav>
+<!-- study-nav:end -->
+<a class="ds5-skip" href="#main">跳到正文</a>
+<main class="ds5-wrap" id="main">
+<header class="ds5-header">
+<p class="ds5-breadcrumb"><a href="/study-site/data-structures.html#homework">数据结构</a> / 作业 5</p>
+<p class="ds5-kicker">第六章 图</p>
+<h1>作业 5：图的存储、遍历与应用</h1>
+<p class="ds5-lede">五题的简写步骤、结果和必要图表。每题可复制；要看每步为什么这么做，请切换到逐题辅导。</p>
+<div class="ds5-actions ds5-screen"><a href="/study-site/data-structures-homework5.html" class="ds5-primary">逐题辅导</a> <a href="/study-site/data-structures-ch6.html#p01" class="ds5-secondary">第六章原课件</a> <button type="button" class="ds5-secondary" data-ds5-print hidden>打印 / 另存为 PDF</button></div>
+</header>
+<nav class="ds5-toc ds5-screen" aria-label="作业题目目录"><a href="#q1"><span aria-hidden="true">01</span> AOE 网</a><a href="#q2"><span aria-hidden="true">02</span> 最小生成树</a><a href="#q3"><span aria-hidden="true">03</span> 邻接与遍历</a><a href="#q4"><span aria-hidden="true">04</span> 最短路径</a><a href="#q5"><span aria-hidden="true">05</span> 拓扑排序</a></nav>
+<article class="ds5-card" id="q1" aria-labelledby="q1-title">
+<header class="ds5-question"><span class="ds5-num">第 1 题</span><h2 id="q1-title">AOE 网的事件时间与工期</h2><p>根据 AOE 网，计算各事件最早、最迟发生时间，并给出计划的最早完成时间。</p><div class="ds5-refs ds5-screen"><span>课件回看</span><a href="/study-site/data-structures-ch6.html#p09" class="ds5-ref">事件时间与关键路径</a><a href="/study-site/data-structures-ch6.html#p10" class="ds5-ref">同类课件例题</a></div></header>
+<figure class="ds5-figure ds5-figure-wide"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q1-aoe.svg" width="659" height="265" alt="AOE 网；从事件 1 出发，末事件为 10，边上的数字是活动时长。" loading="lazy"></div><figcaption>按题图重绘。原图在 4 下方漏标的顶点记为 5。 <span class="ds5-pan-hint">可左右滑动。</span> <a href="/study-site/assets/data-structures-homework5/q1-aoe.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure><div class="ds5-solution"><p>（1）令起点 ve(1) = 0，顺推取最大值；令终点 vl(10) = ve(10)，逆推取最小值。</p><div class="ds5-scroll" tabindex="0" role="region" aria-label="各事件的最早与最迟发生时间，窄屏可横向滑动"><table class="ds5-tnum ds5-q1-times"><caption>各事件的最早与最迟发生时间</caption><thead><tr><th scope="col">事件</th><th scope="col">最早时间 ve</th><th scope="col">最迟时间 vl</th></tr></thead><tbody><tr><th scope="row">1</th><td>0</td><td>0</td></tr><tr><th scope="row">2</th><td>5</td><td>9</td></tr><tr><th scope="row">3</th><td>6</td><td>6</td></tr><tr><th scope="row">4</th><td>12</td><td>12</td></tr><tr><th scope="row">5</th><td>19</td><td>19</td></tr><tr><th scope="row">6</th><td>16</td><td>23</td></tr><tr><th scope="row">7</th><td>20</td><td>20</td></tr><tr><th scope="row">8</th><td>23</td><td>23</td></tr><tr><th scope="row">9</th><td>25</td><td>25</td></tr><tr><th scope="row">10</th><td>27</td><td>27</td></tr></tbody></table></div><p>例如：ve(4) = max(5 + 3, 6 + 6) = 12；vl(4) = min(19 − 7, 23 − 4, 20 − 4) = 12。</p><p>（2）计划最早完成时间为 <strong>27 个时间单位</strong>，即 ve(10) = 27。</p><p>两条关键路径：<span class="ds5-seq">1 → 3 → 4 → 5 → 7 → 9 → 10</span> 与 <span class="ds5-seq">1 → 3 → 4 → 5 → 8 → 9 → 10</span>，总时长均为 27。</p></div><div class="ds5-actionrow ds5-screen"><button class="ds5-secondary" type="button" data-ds5-copy="copy-q1" hidden>复制本题</button><a href="/study-site/data-structures-homework5.html#q1" class="ds5-ref">看本题详解</a><span class="ds5-copy-status" data-ds5-status="copy-q1" role="status"></span></div><textarea class="ds5-copy-source" id="copy-q1" readonly hidden aria-label="第 1 题纯文本答案">（1）按事件1～10排列，ve：0，5，6，12，19，16，20，23，25，27。
+vl：0，9，6，12，19，23，20，23，25，27。
+令ve(1)=0，从起点顺推取最大值，如ve(4)=max(5+3,6+6)=12；从终点逆推取最小值，如vl(4)=min(19−7,23−4,20−4)=12。图中4下方的顶点记为5。
+（2）计划最早完成时间为ve(10)=27。两条关键路径：1 → 3 → 4 → 5 → 7 → 9 → 10；1 → 3 → 4 → 5 → 8 → 9 → 10。</textarea>
+</article>
+<article class="ds5-card" id="q2" aria-labelledby="q2-title">
+<header class="ds5-question"><span class="ds5-num">第 2 题</span><h2 id="q2-title">Prim 与 Kruskal 最小生成树</h2><p>分别用 Prim 和 Kruskal 算法，求图的最小生成树。</p><div class="ds5-refs ds5-screen"><span>课件回看</span><a href="/study-site/data-structures-ch6.html#p06" class="ds5-ref">Prim / Kruskal</a></div></header>
+<figure class="ds5-figure ds5-figure-narrow"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q2-weighted.svg" width="381" height="337" alt="七个顶点、十条带权无向边；边上的数字为权值。" loading="lazy"></div><figcaption>题图重绘：7 个顶点的带权无向图。 <a href="/study-site/assets/data-structures-homework5/q2-weighted.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure><div class="ds5-solution"><div class="ds5-scroll" tabindex="0" role="region" aria-label="两种算法的选边顺序（括号内为边权），窄屏可横向滑动"><table class="ds5-tnum"><caption>两种算法的选边顺序（括号内为边权）</caption><thead><tr><th scope="col">步骤</th><th scope="col">Prim（从 1 开始）</th><th scope="col">Kruskal</th></tr></thead><tbody><tr><th scope="row">1</th><td>1–4 (5)</td><td>1–4 (5)</td></tr><tr><th scope="row">2</th><td>1–2 (6)</td><td>1–2 (6)</td></tr><tr><th scope="row">3</th><td>4–6 (9)</td><td>3–5 (6)</td></tr><tr><th scope="row">4</th><td>2–5 (10)</td><td>4–6 (9)</td></tr><tr><th scope="row">5</th><td>5–3 (6)</td><td>2–5 (10)</td></tr><tr><th scope="row">6</th><td>4–7 (15)</td><td>4–7 (15)</td></tr></tbody></table></div><p>两种算法得到同一棵最小生成树，总权值 <strong>5 + 6 + 6 + 9 + 10 + 15 = 51</strong>。</p><figure class="ds5-figure ds5-figure-narrow"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q2-tree.svg" width="381" height="337" alt="最小生成树：六条边是1–4、1–2、3–5、4–6、2–5、4–7，总权值51。" loading="lazy"></div><figcaption>结果：两种算法得到同一棵树，总权值 51。 <a href="/study-site/assets/data-structures-homework5/q2-tree.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure></div><div class="ds5-actionrow ds5-screen"><button class="ds5-secondary" type="button" data-ds5-copy="copy-q2" hidden>复制本题</button><a href="/study-site/data-structures-homework5.html#q2" class="ds5-ref">看本题详解</a><span class="ds5-copy-status" data-ds5-status="copy-q2" role="status"></span></div><textarea class="ds5-copy-source" id="copy-q2" readonly hidden aria-label="第 2 题纯文本答案">Prim从1开始：1–4 (5)，1–2 (6)，4–6 (9)，2–5 (10)，5–3 (6)，4–7 (15)。
+Kruskal：1–4 (5)，1–2 (6)，3–5 (6)，4–6 (9)，2–5 (10)，4–7 (15)。括号内为边权；Kruskal两条权6的边可交换。
+两种方法得到同一棵树，总权值5+6+6+9+10+15=51。</textarea>
+</article>
+<article class="ds5-card" id="q3" aria-labelledby="q3-title">
+<header class="ds5-question"><span class="ds5-num">第 3 题</span><h2 id="q3-title">邻接结构与 DFS、BFS</h2><p>写出此无向图的邻接表、邻接矩阵；从 v₁ 出发做 DFS 与 BFS。</p><div class="ds5-refs ds5-screen"><span>课件回看</span><a href="/study-site/data-structures-ch6.html#p03" class="ds5-ref">邻接表与矩阵</a><a href="/study-site/data-structures-ch6.html#p04" class="ds5-ref">深度优先</a><a href="/study-site/data-structures-ch6.html#p05" class="ds5-ref">广度优先</a></div></header>
+<figure class="ds5-figure ds5-figure-narrow"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q3-graph.svg" width="313" height="232" alt="六个顶点组成无向图，v₁ 连向 v₂、v₃、v₅。" loading="lazy"></div><figcaption>题图重绘：边没有方向。 <a href="/study-site/assets/data-structures-homework5/q3-graph.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure><div class="ds5-solution"><p>（1）邻接点按编号由小到大排列。</p><div class="ds5-two"><div class="ds5-scroll" tabindex="0" role="region" aria-label="邻接表（按顶点编号升序），窄屏可横向滑动"><table class="ds5-adjlist"><caption>邻接表（按顶点编号升序）</caption><thead><tr><th scope="col">顶点</th><th scope="col">邻接点</th></tr></thead><tbody><tr><th scope="row">v₁</th><td>v₂，v₃，v₅</td></tr><tr><th scope="row">v₂</th><td>v₁，v₅</td></tr><tr><th scope="row">v₃</th><td>v₁，v₆</td></tr><tr><th scope="row">v₄</th><td>v₅，v₆</td></tr><tr><th scope="row">v₅</th><td>v₁，v₂，v₄</td></tr><tr><th scope="row">v₆</th><td>v₃，v₄</td></tr></tbody></table></div><div class="ds5-scroll" tabindex="0" role="region" aria-label="邻接矩阵（行列均按 v₁ 至 v₆ 排列），窄屏可横向滑动"><table class="ds5-matrix ds5-tnum"><caption>邻接矩阵（行列均按 v₁ 至 v₆ 排列）</caption><thead><tr><th scope="col">顶点</th><th scope="col">v₁</th><th scope="col">v₂</th><th scope="col">v₃</th><th scope="col">v₄</th><th scope="col">v₅</th><th scope="col">v₆</th></tr></thead><tbody><tr><th scope="row">v₁</th><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><th scope="row">v₂</th><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><th scope="row">v₃</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><th scope="row">v₄</th><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><th scope="row">v₅</th><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><th scope="row">v₆</th><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table></div></div><p>（2）从 v₁ 出发，扫描各点的邻接点时按编号升序。</p><p>DFS：<span class="ds5-seq">v₁ → v₂ → v₅ → v₄ → v₆ → v₃</span>。</p><p>BFS：<span class="ds5-seq">v₁ → v₂ → v₃ → v₅ → v₆ → v₄</span>。</p></div><div class="ds5-actionrow ds5-screen"><button class="ds5-secondary" type="button" data-ds5-copy="copy-q3" hidden>复制本题</button><a href="/study-site/data-structures-homework5.html#q3" class="ds5-ref">看本题详解</a><span class="ds5-copy-status" data-ds5-status="copy-q3" role="status"></span></div><textarea class="ds5-copy-source" id="copy-q3" readonly hidden aria-label="第 3 题纯文本答案">（1）邻接表（邻接点按编号升序）：
+v₁：v₂，v₃，v₅
+v₂：v₁，v₅
+v₃：v₁，v₆
+v₄：v₅，v₆
+v₅：v₁，v₂，v₄
+v₆：v₃，v₄
+邻接矩阵（行、列均按v₁到v₆排列）：
+0 1 1 0 1 0
+1 0 0 0 1 0
+1 0 0 0 0 1
+0 0 0 0 1 1
+1 1 0 1 0 0
+0 0 1 1 0 0
+（2）从v₁出发，按邻接点升序访问：
+DFS：v₁ → v₂ → v₅ → v₄ → v₆ → v₃。
+BFS：v₁ → v₂ → v₃ → v₅ → v₆ → v₄。</textarea>
+</article>
+<article class="ds5-card" id="q4" aria-labelledby="q4-title">
+<header class="ds5-question"><span class="ds5-num">第 4 题</span><h2 id="q4-title">Dijkstra 单源最短路径</h2><p>求图中 a 到各顶点的最短路径。</p><div class="ds5-refs ds5-screen"><span>课件回看</span><a href="/study-site/data-structures-ch6.html#p07" class="ds5-ref">Dijkstra</a></div></header>
+<figure class="ds5-figure ds5-figure-medium"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q4-weighted.svg" width="484" height="208" alt="从浅色顶点 a 出发的带权无向图；a 左，h 右下。" loading="lazy"></div><figcaption>题图重绘：浅色顶点 a 是起点。 <a href="/study-site/assets/data-structures-homework5/q4-weighted.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure><div class="ds5-solution"><p>以下 P 表示 <strong>a → b → d</strong> 或 <strong>a → c → d</strong>，两条都长 4；表中有 P 的每一行都对应两条等长最短路。</p><div class="ds5-scroll" tabindex="0" role="region" aria-label="从 a 出发的距离和最短路，窄屏可横向滑动"><table class="ds5-tnum"><caption>从 a 出发的距离和最短路</caption><thead><tr><th scope="col">终点</th><th scope="col">距离</th><th scope="col">最短路径</th></tr></thead><tbody><tr><th scope="row">a</th><td>0</td><td>a</td></tr><tr><th scope="row">b</th><td>2</td><td>a → b</td></tr><tr><th scope="row">c</th><td>3</td><td>a → c</td></tr><tr><th scope="row">d</th><td>4</td><td>P</td></tr><tr><th scope="row">e</th><td>6</td><td>P → e</td></tr><tr><th scope="row">f</th><td>7</td><td>P → e → f</td></tr><tr><th scope="row">g</th><td>8</td><td>P → e → g</td></tr><tr><th scope="row">h</th><td>8</td><td>P → e → f → h</td></tr></tbody></table></div><p>例如到 f：经 d 直走为 4 + 4 = 8，经 e 为 6 + 1 = 7，故取 7。</p></div><div class="ds5-actionrow ds5-screen"><button class="ds5-secondary" type="button" data-ds5-copy="copy-q4" hidden>复制本题</button><a href="/study-site/data-structures-homework5.html#q4" class="ds5-ref">看本题详解</a><span class="ds5-copy-status" data-ds5-status="copy-q4" role="status"></span></div><textarea class="ds5-copy-source" id="copy-q4" readonly hidden aria-label="第 4 题纯文本答案">Dijkstra计算结果（顶点：最短距离，路径）：
+a：0，a。
+b：2，a→b。
+c：3，a→c。
+d：4，a→b→d或a→c→d。
+e：6，a→b→d→e或a→c→d→e。
+f：7，a→b→d→e→f或a→c→d→e→f。
+g：8，a→b→d→e→g或a→c→d→e→g。
+h：8，a→b→d→e→f→h或a→c→d→e→f→h。
+d的两个前驱b、c均给出距离4；到f经e为6+1=7，优于从d直走的4+4=8。</textarea>
+</article>
+<article class="ds5-card" id="q5" aria-labelledby="q5-title">
+<header class="ds5-question"><span class="ds5-num">第 5 题</span><h2 id="q5-title">AOV 网的三种拓扑排序</h2><p>给出编号最小优先、栈辅助、队列辅助三种拓扑排序。</p><div class="ds5-refs ds5-screen"><span>课件回看</span><a href="/study-site/data-structures-ch6.html#p08" class="ds5-ref">拓扑排序的栈 / 队列例题</a></div></header>
+<figure class="ds5-figure ds5-figure-narrow"><div class="ds5-diagram-frame" tabindex="0" role="region" aria-label="图，可横向滑动"><img src="/study-site/assets/data-structures-homework5/q5-aov.svg" width="386" height="282" alt="八个顶点的有向无环图；起始零入度点为 2、5、7。" loading="lazy"></div><figcaption>题图重绘：斜线交叉处不是顶点。 <a href="/study-site/assets/data-structures-homework5/q5-aov.svg" target="_blank" rel="noopener">查看大图</a></figcaption></figure><div class="ds5-solution"><p>初始零入度点为 2、5、7，按升序入栈或入队；每次输出一个点，后继按编号升序扫描，入度刚减到 0 的点立即入栈或入队。</p><div class="ds5-scroll" tabindex="0" role="region" aria-label="各顶点初始入度，窄屏可横向滑动"><table class="ds5-matrix ds5-tnum"><caption>各顶点初始入度</caption><thead><tr><th scope="col">顶点</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th></tr></thead><tbody><tr><th scope="row">入度</th><td>1</td><td>0</td><td>1</td><td>2</td><td>0</td><td>2</td><td>0</td><td>4</td></tr></tbody></table></div><div class="ds5-scroll" tabindex="0" role="region" aria-label="三种拓扑排序序列，窄屏可横向滑动"><table class="ds5-top-results"><caption>三种拓扑排序序列</caption><thead><tr><th scope="col">方法</th><th scope="col">输出次序</th></tr></thead><tbody><tr><th scope="row">（1）编号最小优先</th><td><span class="ds5-seq">2 → 1 → 3 → 5 → 4 → 6 → 7 → 8</span></td></tr><tr><th scope="row">（2）栈辅助</th><td><span class="ds5-seq">7 → 5 → 2 → 4 → 3 → 6 → 1 → 8</span></td></tr><tr><th scope="row">（3）队列辅助</th><td><span class="ds5-seq">2 → 5 → 7 → 1 → 3 → 4 → 6 → 8</span></td></tr></tbody></table></div></div><div class="ds5-actionrow ds5-screen"><button class="ds5-secondary" type="button" data-ds5-copy="copy-q5" hidden>复制本题</button><a href="/study-site/data-structures-homework5.html#q5" class="ds5-ref">看本题详解</a><span class="ds5-copy-status" data-ds5-status="copy-q5" role="status"></span></div><textarea class="ds5-copy-source" id="copy-q5" readonly hidden aria-label="第 5 题纯文本答案">按1～8顺序，初始入度为（1，0，1，2，0，2，0，4）。初始零入度点为 2、5、7，按升序入栈或入队；每次输出一个点，后继按编号升序扫描，入度刚减到 0 的点立即入栈或入队。
+（1）编号最小优先：2 → 1 → 3 → 5 → 4 → 6 → 7 → 8。
+（2）栈辅助：7 → 5 → 2 → 4 → 3 → 6 → 1 → 8。
+（3）队列辅助：2 → 5 → 7 → 1 → 3 → 4 → 6 → 8。</textarea>
+</article>
+<footer class="ds5-footer ds5-screen"><a href="/study-site/data-structures.html#homework">返回数据结构作业目录</a><p>本站只提供题目讲解和答案，不提交课程平台。</p></footer>
+</main>
+<script src="/study-site/study-navigation.js?v=20261112"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 208" role="img" aria-labelledby="title desc">
+<title id="title">第4题原带权无向图</title><desc id="desc">浅色顶点 a 是起点。各边旁的数字为权值。f到g权2，e到g也为2，g到h权3。</desc>
+<rect width="100%" height="100%" fill="#f8fbff" rx="12"/>
+<g fill="none" stroke-linecap="round">
+<path data-u="a" data-v="b" data-w="2" d="M 54.4,92.5 L 110.6,48.5" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="a" data-v="c" data-w="3" d="M 54.4,113.5 L 110.6,157.5" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="b" data-v="d" data-w="2" d="M 137.4,48.4 L 194.6,92.6" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="c" data-v="d" data-w="1" d="M 137.4,157.6 L 194.6,113.4" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="d" data-v="e" data-w="2" d="M 221.7,93.0 L 286.3,46.0" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="d" data-v="f" data-w="4" d="M 221.7,113.0 L 286.3,160.0" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="e" data-v="f" data-w="1" d="M 300.0,53.0 L 300.0,153.0" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="e" data-v="g" data-w="2" d="M 317.0,36.0 L 425.0,36.0" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="f" data-v="g" data-w="2" d="M 312.4,158.3 L 429.6,47.7" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="f" data-v="h" data-w="1" d="M 317.0,170.0 L 425.0,170.0" stroke="#3d556d" stroke-width="2.6"/>
+<path data-u="g" data-v="h" data-w="3" d="M 442.0,53.0 L 442.0,153.0" stroke="#3d556d" stroke-width="2.6"/>
+</g><g font-family="system-ui,sans-serif" text-anchor="middle" dominant-baseline="central">
+<text x="74.5" y="58.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="74.5" y="147.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">3</text>
+<text x="176" y="58.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="158" y="123.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">1</text>
+<text x="250" y="56.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="248" y="149.5" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">4</text>
+<text x="286" y="103" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">1</text>
+<text x="371" y="21" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="381" y="113" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">2</text>
+<text x="371" y="155" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">1</text>
+<text x="457" y="103" fill="#3d556d" font-size="19" font-weight="700" stroke="#f8fbff" stroke-width="6" paint-order="stroke">3</text>
+<g data-node="a"><circle cx="41" cy="103" r="17" fill="#daf1f1" stroke="#146c72" stroke-width="2.5"/><text x="41" y="103" fill="#18324d" font-size="20" font-weight="700">a</text></g>
+<g data-node="b"><circle cx="124" cy="38" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="124" y="38" fill="#18324d" font-size="20" font-weight="700">b</text></g>
+<g data-node="c"><circle cx="124" cy="168" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="124" y="168" fill="#18324d" font-size="20" font-weight="700">c</text></g>
+<g data-node="d"><circle cx="208" cy="103" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="208" y="103" fill="#18324d" font-size="20" font-weight="700">d</text></g>
+<g data-node="e"><circle cx="300" cy="36" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="300" y="36" fill="#18324d" font-size="20" font-weight="700">e</text></g>
+<g data-node="f"><circle cx="300" cy="170" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="300" y="170" fill="#18324d" font-size="20" font-weight="700">f</text></g>
+<g data-node="g"><circle cx="442" cy="36" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="442" y="36" fill="#18324d" font-size="20" font-weight="700">g</text></g>
+<g data-node="h"><circle cx="442" cy="170" r="17" fill="#ffffff" stroke="#3d556d" stroke-width="2.5"/><text x="442" y="170" fill="#18324d" font-size="20" font-weight="700">h</text></g>
+</g></svg>

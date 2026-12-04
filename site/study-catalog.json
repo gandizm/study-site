@@ -207,6 +207,20 @@
           "url": "communications-ch6-answers.txt"
         }
       ]
+    },
+    {
+      "subject": "data-structures",
+      "title": "作业5 · 图的存储、遍历与应用",
+      "url": "data-structures-homework5.html",
+      "published_on": "2026-12-04",
+      "description": "五道图题：AOE 工期、最小生成树、邻接表和遍历、最短路径、拓扑排序。简洁可抄答案和逐题辅导分开。",
+      "action": "打开作业5逐题辅导",
+      "links": [
+        {
+          "label": "可抄答案 / 打印",
+          "url": "data-structures-homework5-answers.html"
+        }
+      ]
     }
   ]
 }
