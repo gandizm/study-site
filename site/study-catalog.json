@@ -53,6 +53,21 @@
   ],
   "assignments": [
     {
+      "subject": "em",
+      "title": "第五章 · 时变电磁场与平面电磁波十二题",
+      "url": "em-ch5-practice.html",
+      "published_on": "2026-12-06",
+      "published_at": "2026-12-06T15:22:02Z",
+      "description": "教材第161–163页的十二道指定题，每题独立附原题图、可抄解答及书和两套课件的解题依据。",
+      "action": "打开十二题可抄版",
+      "links": [
+        {
+          "label": "第五章补充课件 · 84页",
+          "url": "em-ch5-supplement.html"
+        }
+      ]
+    },
+    {
       "subject": "network",
       "title": "第三章 · 数据链路层作业（3）：以太网",
       "url": "network-ethernet-homework.html",

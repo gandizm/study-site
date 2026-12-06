@@ -148,6 +148,11 @@ def install(path):
     text = re.sub(r'(?m)^[ \t]+$', '', text)
     text = text.replace('</head>', f'<link rel="stylesheet" href="{BASE}study-navigation.css?v={VERSION}">\n</head>', 1)
     text = re.sub(r'(<body\b[^>]*>)\s*', lambda m: m.group(1) + '\n' + navigation(rel) + '\n', text, count=1)
+    if rel.as_posix() == 'ppt5.html':
+        text = re.sub(r'<!-- em-ch5-links:start -->.*?<!-- em-ch5-links:end -->', '', text, flags=re.S)
+        extra = ('<!-- em-ch5-links:start --><nav aria-label="本章作业与补充课件" style="display:flex;flex-wrap:wrap;gap:1em;justify-content:center;padding:.65em">'
+                 '<a href="em-ch5-practice.html">第五章十二题 · 原题与可抄答案</a><a href="em-ch5-supplement.html">夏振兴补充课件 · 84页</a></nav><!-- em-ch5-links:end -->')
+        text = text.replace(NAV_END, NAV_END + extra, 1)
     text = text.replace('</body>', f'<script src="{BASE}study-navigation.js?v={VERSION}"></script>\n</body>', 1)
     path.write_text(text)
 

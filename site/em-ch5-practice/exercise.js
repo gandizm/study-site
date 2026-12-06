@@ -1,0 +1,1 @@
+'use strict';(()=>{const q=s=>Array.from(document.querySelectorAll(s));document.querySelector('#expand')?.addEventListener('click',e=>{const a=q('details.lesson');const v=!a.every(x=>x.open);a.forEach(x=>x.open=v);e.target.textContent=v?'收起全部讲解':'展开全部讲解';}); document.querySelector('#print')?.addEventListener('click',()=>window.print());})();
