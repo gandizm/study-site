@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>以太网四题 · 逐题辅导 | 计算机网络</title>
+<meta name="description" content="第三章数据链路层作业（3）：以太网。四道原题、简洁答案、独立讲解与老师课件原页。">
+<link rel="stylesheet" href="course-hub.css"><link rel="stylesheet" href="network-aloha-homework.css">
+<style>.aloha .eth-block{max-width:53em;margin:.55em 0}.aloha .eth-block b{color:var(--teal)}.aloha .eth-links{margin-top:.8rem;padding-top:.45rem;border-top:1px solid var(--edge)}.aloha .eth-links a{display:inline-block;padding:.17em .1em}.aloha .eth-mode{font-weight:700}@media print{.eth-links,.eth-mode,.ah-answerlink,.study-global-nav{display:none!important}.aloha .ah-question{break-inside:avoid}.aloha .ah-meta{color:#222}.aloha h1{font-size:22pt}.aloha .ah-intro{font-size:9pt}}</style>
+<link rel="stylesheet" href="/study-site/study-navigation.css?v=20261112">
+</head><body>
+<!-- study-nav:start -->
+<nav class="study-global-nav" aria-label="全站科目导航"><a class="study-home" href="/study-site/courses.html">学习首页</a><details class="study-subject-menu" open><summary>科目 · 计算机网络</summary><div class="study-subject-links"><a href="/study-site/network.html" aria-current="true">计算机网络</a><a href="/study-site/communications.html">通信原理</a><a href="/study-site/dsp.html">数字信号处理</a><a href="/study-site/ppt.html">电磁场与电磁波</a><a href="/study-site/data-structures.html">数据结构</a><a href="/study-site/party-school.html">党校学习</a></div></details></nav>
+<!-- study-nav:end -->
+<main class="aloha" id="top">
+<header class="ah-hero"><p class="ah-kicker">计算机网络 · 第三章 数据链路层作业（3）</p><h1>以太网 · 四题逐讲</h1>
+<p class="ah-intro">先分清三件事：信号要走多久，带宽是大家轮流用还是每人独占，以及广播能传到哪里。每题可对照老师课件原页。<br>满分 50 分 · 截止 12 月 10 日 22:47</p>
+<div class="ah-tools"><a class="eth-mode" href="network-ethernet-answers.html">切到可抄答案</a><a href="network-ethernet-answers.txt">纯文本答案</a><a href="network.html#homework">计网作业目录</a></div></header>
+<div class="ah-layout"><aside class="ah-menu"><h2>按题跳转</h2><nav aria-label="四题目录"><a href="#q1"><span class="ah-id">01</span>读懂 10BASE5</a><a href="#q2"><span class="ah-id">02</span>最短帧长</a><a href="#q3"><span class="ah-id">03</span>十个站各分多少带宽</a><a href="#q4"><span class="ah-id">04</span>交换机与 VLAN</a></nav></aside><div class="ah-content">
+<article class="ah-question" id="q1" aria-labelledby="h1">
+<p class="ah-meta">第 1 题 · 15 分</p><h2 id="h1">读懂 10BASE5</h2>
+<div class="ah-stem"><strong>原题：</strong>试说明 10BASE-T 中的“10”、“BASE”和“5”所代表的意思。</div>
+<p class="eth-block"><b>怎么想：</b> 原题型号写作 10BASE-T，实际列出的三个待解释项是“10”“BASE”“5”。课件命名图用 10BASE5 作例，因此只解释所问的三项。500 m 限制的是一段电缆，不是经过中继器后的全网跨度。</p><p class="ah-result">“10”表示数据传输速率为 10 Mb/s；“BASE”表示采用基带传输；“5”表示 10BASE5 粗同轴电缆每段最长为 5 × 100 m = 500 m。</p>
+<div class="eth-links ah-ppt"><strong>老师课件：</strong> <a href="courses/source-pages/a2c39fe57d843d33ee28/source.pdf#page=6" target="_blank" rel="noopener">局域网参考模型和 IEEE 802 标准 · P6：命名图</a> · <a href="courses/source-pages/a2c39fe57d843d33ee28/source.pdf#page=9" target="_blank" rel="noopener">同课件 P9：粗缆段长度</a></div><a class="ah-answerlink" href="network-ethernet-answers.html#q1">只看这题的可抄答案 →</a>
+</article>
+<article class="ah-question" id="q2" aria-labelledby="h2">
+<p class="ah-meta">第 2 题 · 10 分</p><h2 id="h2">最短帧长</h2>
+<div class="ah-stem"><strong>原题：</strong>假定 2 km 长的 CSMA/CD 网络的数据率为 1 Gb/s。设信号在网络上的传播速率为 200000 km/s。求能够使用此协议的最短帧长。</div>
+<p class="eth-block"><b>怎么想：</b> 想象两端 A 和 B。A 先发，信号几乎走到 B 时，B 因尚未听到 A 也开始发送。碰撞影响还要从远端传回 A。若 A 早已发完整帧，就无法边发边发现这次碰撞。所以整帧发送时间至少要覆盖一个往返，而不是一个单程。这里按题设共享、半双工链路并忽略设备延迟计算，不能直接套用标准以太网的 64 B。</p><p class="ah-result">单程传播时延 τ = 2 / 200000 s = 10 μs。<br>最坏情况下须经过往返时间 2τ = 20 μs 才能检测到碰撞，故最短帧长为 10⁹ bit/s × 20 × 10⁻⁶ s = 20000 bit = 2500 B。</p>
+<div class="eth-links ah-ppt"><strong>老师课件：</strong> <a href="courses/source-pages/36159844db8afe147019/source.pdf#page=11" target="_blank" rel="noopener">CSMA/CD 协议 · P11：争用期</a> · <a href="courses/source-pages/36159844db8afe147019/source.pdf#page=14" target="_blank" rel="noopener">同课件 P14：最小帧长算例</a></div><a class="ah-answerlink" href="network-ethernet-answers.html#q2">只看这题的可抄答案 →</a>
+</article>
+<article class="ah-question" id="q3" aria-labelledby="h3">
+<p class="ah-meta">第 3 题 · 15 分</p><h2 id="h3">十个站各分多少带宽</h2>
+<div class="ah-stem"><strong>原题：</strong>有 10 个站连接到以太网上。试计算一下三种情况下每一个站所能得到的带宽。<br>（1）10 个站都连接到一个 10 Mb/s 以太网集线器；<br>（2）10 个站都连接到一个 100 Mb/s 以太网集线器；<br>（3）10 个站都连接到一个 10 Mb/s 以太网交换机。</div>
+<p class="eth-block"><b>怎么想：</b> 集线器接的是一条大家轮流用的路。题中取十个站同等繁忙、忽略碰撞和协议开销时的平均份额；若只一个站发，它并不被锁在 1/10。交换机给每站一条独立接入链路，全双工端口每个方向均为 10 Mb/s。若多站都向同一出口发送，仍会争用那个出口，不能把端口速率当成端到端吞吐量保证。</p><p class="ah-result">（1）10 个站共享 10 Mb/s，平均每站 10/10 = 1 Mb/s；<br>（2）共享 100 Mb/s，平均每站 100/10 = 10 Mb/s；<br>（3）交换机各端口独占带宽，每站为 10 Mb/s。</p>
+<div class="eth-links ah-ppt"><strong>老师课件：</strong> <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=22" target="_blank" rel="noopener">扩展的局域网 · P22：独占与共享</a> · <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=24" target="_blank" rel="noopener">同课件 P24：N 个站的比较</a></div><a class="ah-answerlink" href="network-ethernet-answers.html#q3">只看这题的可抄答案 →</a>
+</article>
+<article class="ah-question" id="q4" aria-labelledby="h4">
+<p class="ah-meta">第 4 题 · 10 分</p><h2 id="h4">交换机与 VLAN</h2>
+<div class="ah-stem"><strong>原题：</strong>以太网交换机有何特点？用它怎样组成虚拟局域网？</div>
+<p class="eth-block"><b>怎么想：</b> 例如把端口 1、2 划入 VLAN 10，端口 3、4 划入 VLAN 20。从端口 1 发出的广播可到端口 2，不会仅因端口 3、4 在同一台交换机上就发给它们。若两台交换机之间的同一条链路承载多个 VLAN，干道可用 802.1Q 标签区分它们；普通终端接入口不必都带标签。记住两种边界：交换端口分隔冲突域，VLAN 分隔广播域。</p><p class="ah-result">以太网交换机是工作在数据链路层的多端口网桥。它学习源 MAC 地址与入端口的对应关系，按目的 MAC 地址转发帧。各端口隔离冲突域，通常支持全双工，不同端口对可同时通信，专用交换芯片使转发速度较高。<br>将交换机端口按需要划入不同 VLAN，同一 VLAN 构成一个逻辑广播域，不受物理位置限制。跨交换机可用 802.1Q 干道承载多个 VLAN；不同 VLAN 之间通信需要三层转发。</p>
+<div class="eth-links ah-ppt"><strong>老师课件：</strong> <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=13" target="_blank" rel="noopener">扩展的局域网 · P13：转发表自学习</a> · <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=23" target="_blank" rel="noopener">同课件 P23：交换机特点</a> · <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=26" target="_blank" rel="noopener">同课件 P26：VLAN 定义</a> · <a href="courses/source-pages/d9b66a8b8f8104031256/source.pdf#page=31" target="_blank" rel="noopener">同课件 P31：802.1Q</a></div><a class="ah-answerlink" href="network-ethernet-answers.html#q4">只看这题的可抄答案 →</a>
+</article>
+</div></div><footer class="ah-source"><a href="#top">回顶部</a> · <a href="network.html#homework">计网作业目录</a></footer></main>
+
+<script src="/study-site/study-navigation.js?v=20261112"></script>
+</body></html>

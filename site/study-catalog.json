@@ -54,6 +54,20 @@
   "assignments": [
     {
       "subject": "network",
+      "title": "第三章 · 数据链路层作业（3）：以太网",
+      "url": "network-ethernet-homework.html",
+      "published_on": "2026-12-06",
+      "description": "四道简答：10BASE5 命名、CSMA/CD 最短帧长、共享与独占带宽、交换机与 VLAN。每题附老师课件原页。",
+      "action": "打开以太网四题",
+      "links": [
+        {
+          "label": "可抄答案 / 打印",
+          "url": "network-ethernet-answers.html"
+        }
+      ]
+    },
+    {
+      "subject": "network",
       "title": "第三章 · 数据链路层作业（2）：ALOHA 协议",
       "url": "network-aloha-homework.html",
       "published_on": "2026-11-23",
@@ -224,4 +238,3 @@
     }
   ]
 }
-

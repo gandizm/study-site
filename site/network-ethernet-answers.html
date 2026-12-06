@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>以太网四题 · 可抄答案 | 计算机网络</title>
+<meta name="description" content="第三章数据链路层作业（3）：以太网。四道原题、简洁答案、独立讲解与老师课件原页。">
+<link rel="stylesheet" href="course-hub.css"><link rel="stylesheet" href="network-aloha-homework.css">
+<style>.aloha .eth-block{max-width:53em;margin:.55em 0}.aloha .eth-block b{color:var(--teal)}.aloha .eth-links{margin-top:.8rem;padding-top:.45rem;border-top:1px solid var(--edge)}.aloha .eth-links a{display:inline-block;padding:.17em .1em}.aloha .eth-mode{font-weight:700}@media print{.eth-links,.eth-mode,.ah-answerlink,.study-global-nav{display:none!important}.aloha .ah-question{break-inside:avoid}.aloha .ah-meta{color:#222}.aloha h1{font-size:22pt}.aloha .ah-intro{font-size:9pt}}</style>
+<link rel="stylesheet" href="/study-site/study-navigation.css?v=20261112">
+</head><body>
+<!-- study-nav:start -->
+<nav class="study-global-nav" aria-label="全站科目导航"><a class="study-home" href="/study-site/courses.html">学习首页</a><details class="study-subject-menu" open><summary>科目 · 计算机网络</summary><div class="study-subject-links"><a href="/study-site/network.html" aria-current="true">计算机网络</a><a href="/study-site/communications.html">通信原理</a><a href="/study-site/dsp.html">数字信号处理</a><a href="/study-site/ppt.html">电磁场与电磁波</a><a href="/study-site/data-structures.html">数据结构</a><a href="/study-site/party-school.html">党校学习</a></div></details></nav>
+<!-- study-nav:end -->
+<main class="aloha" id="top">
+<header class="ah-hero"><p class="ah-kicker">计算机网络 · 第三章 数据链路层作业（3）</p><h1>以太网 · 可抄答案</h1>
+<p class="ah-intro">四道简答，只保留作答步骤。<br>满分 50 分 · 截止 12 月 10 日 22:47</p>
+<div class="ah-tools"><a class="eth-mode" href="network-ethernet-homework.html">切到逐题辅导</a><a href="network-ethernet-answers.txt">纯文本答案</a><button type="button" hidden data-copy="all">复制四题答案</button><button type="button" id="ethprint" hidden>打印答案</button><a href="network.html#homework">计网作业目录</a></div><span class="ah-status" role="status" id="ethstatus"></span></header>
+<div class="ah-layout"><aside class="ah-menu"><h2>按题跳转</h2><nav aria-label="四题目录"><a href="#q1"><span class="ah-id">01</span>读懂 10BASE5</a><a href="#q2"><span class="ah-id">02</span>最短帧长</a><a href="#q3"><span class="ah-id">03</span>十个站各分多少带宽</a><a href="#q4"><span class="ah-id">04</span>交换机与 VLAN</a></nav></aside><div class="ah-content">
+<article class="ah-question" id="q1" aria-labelledby="h1">
+<p class="ah-meta">第 1 题 · 15 分</p><h2 id="h1">读懂 10BASE5</h2>
+<div class="ah-answer"><p class="ah-step" id="ans1">“10”表示数据传输速率为 10 Mb/s；“BASE”表示采用基带传输；“5”表示 10BASE5 粗同轴电缆每段最长为 5 × 100 m = 500 m。</p></div><div class="ah-foot"><a class="ah-answerlink" href="network-ethernet-homework.html#q1">看原题和讲解</a><button type="button" data-copy="1" hidden>复制第 1 题</button></div>
+</article>
+<article class="ah-question" id="q2" aria-labelledby="h2">
+<p class="ah-meta">第 2 题 · 10 分</p><h2 id="h2">最短帧长</h2>
+<div class="ah-answer"><p class="ah-step" id="ans2">单程传播时延 τ = 2 / 200000 s = 10 μs。<br>最坏情况下须经过往返时间 2τ = 20 μs 才能检测到碰撞，故最短帧长为 10⁹ bit/s × 20 × 10⁻⁶ s = 20000 bit = 2500 B。</p></div><div class="ah-foot"><a class="ah-answerlink" href="network-ethernet-homework.html#q2">看原题和讲解</a><button type="button" data-copy="2" hidden>复制第 2 题</button></div>
+</article>
+<article class="ah-question" id="q3" aria-labelledby="h3">
+<p class="ah-meta">第 3 题 · 15 分</p><h2 id="h3">十个站各分多少带宽</h2>
+<div class="ah-answer"><p class="ah-step" id="ans3">（1）10 个站共享 10 Mb/s，平均每站 10/10 = 1 Mb/s；<br>（2）共享 100 Mb/s，平均每站 100/10 = 10 Mb/s；<br>（3）交换机各端口独占带宽，每站为 10 Mb/s。</p></div><div class="ah-foot"><a class="ah-answerlink" href="network-ethernet-homework.html#q3">看原题和讲解</a><button type="button" data-copy="3" hidden>复制第 3 题</button></div>
+</article>
+<article class="ah-question" id="q4" aria-labelledby="h4">
+<p class="ah-meta">第 4 题 · 10 分</p><h2 id="h4">交换机与 VLAN</h2>
+<div class="ah-answer"><p class="ah-step" id="ans4">以太网交换机是工作在数据链路层的多端口网桥。它学习源 MAC 地址与入端口的对应关系，按目的 MAC 地址转发帧。各端口隔离冲突域，通常支持全双工，不同端口对可同时通信，专用交换芯片使转发速度较高。<br>将交换机端口按需要划入不同 VLAN，同一 VLAN 构成一个逻辑广播域，不受物理位置限制。跨交换机可用 802.1Q 干道承载多个 VLAN；不同 VLAN 之间通信需要三层转发。</p></div><div class="ah-foot"><a class="ah-answerlink" href="network-ethernet-homework.html#q4">看原题和讲解</a><button type="button" data-copy="4" hidden>复制第 4 题</button></div>
+</article>
+</div></div><footer class="ah-source"><a href="#top">回顶部</a> · <a href="network.html#homework">计网作业目录</a></footer></main>
+<script>(()=>{const blocks=Array.from(document.querySelectorAll('.ah-step'));const status=document.getElementById('ethstatus');for(const b of document.querySelectorAll('button[data-copy]')){b.hidden=false;b.addEventListener('click',async()=>{const k=b.dataset.copy;const single=k!=='all';const txt=single?blocks[Number(k)-1].innerText:blocks.map((x,i)=>'第 '+(i+1)+' 题\n'+x.innerText).join('\n\n');try{if(!navigator.clipboard)throw 0;await navigator.clipboard.writeText(txt);status.textContent=single?'已复制第 '+k+' 题。':'已复制四题答案。'}catch(e){status.textContent='请长按选择答案，或打开顶部的纯文本版。';if(single){const range=document.createRange();range.selectNodeContents(blocks[Number(k)-1]);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)}}})}const p=document.getElementById('ethprint');p.hidden=false;p.addEventListener('click',()=>window.print())})();</script>
+<script src="/study-site/study-navigation.js?v=20261112"></script>
+</body></html>
