@@ -54,6 +54,14 @@
   "assignments": [
     {
       "subject": "em",
+      "title": "第12、13周 · 平面波、损耗与极化",
+      "url": "em-week1213-homework.html",
+      "published_on": "2026-12-12",
+      "description": "七道指定题，逐题附教材原题图和可抄解答。5.5-4（b）只求磁场强度复振幅；5.7-3 不算倾角与轴比。",
+      "action": "打开本周七题可抄版"
+    },
+    {
+      "subject": "em",
       "title": "第五章 · 时变电磁场与平面电磁波十二题",
       "url": "em-ch5-practice.html",
       "published_on": "2026-12-06",
