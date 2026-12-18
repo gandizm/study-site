@@ -1,0 +1,18 @@
+.h1218 .h1218-original{white-space:pre-line}
+.h1218 .h1218-tree{display:block;width:min(100%,var(--tree-width));min-width:min(100%,var(--tree-width));height:auto;margin:0 auto;color:#124b6b}
+.h1218 .h1218-tree line{stroke:#567695;stroke-width:1.6}
+.h1218 .h1218-tree circle{fill:#fff;stroke:#226583;stroke-width:1.5}
+.h1218 .h1218-tree text{fill:#173a53;font:600 13px system-ui,sans-serif;text-anchor:middle}
+.h1218 .ds5-scroll{margin:.7rem 0}
+.h1218 .ds5-scroll th,.h1218 .ds5-scroll td{white-space:normal}
+.h1218 .ds5-refs{margin-top:.75rem}
+.h1218 .h1218-caveat,.h1218 .h1218-lesson{border-top:1px solid #cbd8e6;margin:.7rem 0;padding-top:.6rem}
+.h1218 .h1218-caveat summary{cursor:pointer;color:#0d557f;font-weight:650;padding:.35rem 0}
+.h1218 .ds5-copy-source{max-width:100%;width:100%;min-height:8rem}
+.h1218 .ds5-note{overflow-wrap:anywhere}
+@media(max-width:620px){
+.h1218 .h1218-tree{min-width:min(var(--tree-width),520px)}
+.h1218 .ds5-wrap{width:calc(100% - 1rem);padding-top:.6rem}
+.h1218 .ds5-scroll :is(td,th){padding:.35rem .4rem}
+}
+@media print{.h1218 .h1218-tree{min-width:0;width:min(100%,var(--tree-width));max-height:68mm}.h1218 .ds5-figure{break-inside:avoid}.h1218 .ds5-note,.h1218 .ds5-card{break-inside:avoid-page}}

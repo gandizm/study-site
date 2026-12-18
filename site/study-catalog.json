@@ -258,6 +258,34 @@
           "url": "data-structures-homework5-answers.html"
         }
       ]
+    },
+    {
+      "subject": "network",
+      "title": "第四章 · 网络层作业（1）",
+      "url": "network-ch4-homework1.html",
+      "published_on": "2026-12-17",
+      "description": "六题：IPv4 分片、子网与聚合、网络层两种服务、地址块与 IP 分类。答案和逐题讲解各一页。",
+      "action": "打开网络层作业（1）",
+      "links": [
+        {
+          "label": "可抄答案 / 打印",
+          "url": "network-ch4-homework1-answers.html"
+        }
+      ]
+    },
+    {
+      "subject": "data-structures",
+      "title": "作业6 · 折半查找、散列与查找树",
+      "url": "data-structures-homework6.html",
+      "published_on": "2026-12-18",
+      "description": "四题：折半判定树、随机探测、二叉排序树、AVL。附查找长度计算、树图和第七章课件回看。",
+      "action": "打开作业6逐题辅导",
+      "links": [
+        {
+          "label": "可抄答案 / 打印",
+          "url": "data-structures-homework6-answers.html"
+        }
+      ]
     }
   ]
 }
