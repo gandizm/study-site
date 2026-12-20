@@ -64,26 +64,19 @@ for f in forms:
   if s not in maths:maths.append(s)
 # Preserve the source slides' distinction: d with a single-letter accent, or a rule above both letters.
 # An independently drawn rule (not a fixed-width macron) is required for the latter.
-_diff_tex={'emdiff':lambda x:r'\mathrm{d}\bar{'+x+'}', 
-           'emidiff':lambda x:r'd\bar{'+x+'}',
+_diff_tex={'emdiff':lambda x:r'\mathrm{d}\overline{'+x+'}',
+           'emidiff':lambda x:r'd\overline{'+x+'}',
            'emgdiff':lambda x:r'\overline{d'+x+'}'}
 def mconv(s):
  s=s.replace(r'{\rm Cu}',r'{\mathrm{Cu}}')
  return re.sub(r'\\(emdiff|emidiff|emgdiff)\s*\{([sl])\}',
                lambda m:' '+_diff_tex[m[1]](m[2])+' ',
-               s.replace(r'\emvec',r'\bar').replace(r'\emunit',r'\hat'))
-_group_acc = re.compile(r'<mover><mrow>(<mi>d</mi><mi>[sl]</mi>)</mrow><mo accent="true">¯</mo></mover>')
-_hat_acc = re.compile(r'<mover>(<mi>[^<]+</mi>)<mo accent="true">̂</mo></mover>')
+               s.replace(r'\emvec',r'\overline').replace(r'\emunit',r'\hat'))
 def reliable_accents(tex, el):
- # A combining circumflex as a separate <mo> can have zero painted width (even on current Chromium).
- # U+02C6 is a spacing circumflex, and an accent-specific <mover> keeps it over the base.
- el, hats=_hat_acc.subn(r'<mover accent="true" data-em-mark="hat">\1<mo stretchy="false" style="font-size:.81em">ˆ</mo></mover>',el)
- # Likewise a detached combining dot can appear offset or disappear with different math fonts.
- el, dots=re.subn('<mo accent="true">̇</mo>', '<mo stretchy="false">˙</mo>', el)
- el, groups=_group_acc.subn(r'<mrow data-em-mark="group-bar" style="border-top:.065em solid currentColor;padding-top:.08em">\1</mrow>',el)
- if hats!=tex.count(r'\emunit{') or groups!=tex.count(r'\emgdiff{') or dots!=len(re.findall(r'\\dot(?![A-Za-z])',tex)):
-  raise ValueError('MathML accent geometry disagrees with the source: '+tex)
- return el
+ # Keep the native mover tree, including complete directed differentials.
+ return (re.sub(r'<mo accent="true">[¯‾]</mo>', '<mo stretchy="true" accent="true">¯</mo>', el)
+         .replace('<mo accent="true">̂</mo>','<mo accent="true" stretchy="false">ˆ</mo>')
+         .replace('<mo accent="true">̇</mo>','<mo accent="true" stretchy="false">˙</mo>'))
 inp='\n\n'.join('$$'+mconv(s)+'$$' for s in maths)
 p=subprocess.run(['pandoc','-f','markdown','-t','html5','--mathml','--wrap=none'],input=inp,capture_output=True,text=True,check=True)
 els=re.findall(r'<p>(.*?)</p>',p.stdout,re.S)
@@ -147,7 +140,7 @@ T=['''% !TeX program = xelatex
 \hypersetup{hidelinks,unicode=true}
 \setlength{\parindent}{0pt}\setlength{\parskip}{1.8pt}
 \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
-\newcommand{\emvec}[1]{\mathord{\mkern1.15mu\overline{\mkern-1.15mu#1\mkern-.2mu}\mkern.2mu}}
+\newcommand{\emvec}[1]{\overline{#1}}
 \newcommand{\emunit}[1]{\hat{#1}}
 \newcommand{\emdiff}[1]{\mathrm{d}\emvec{#1}} % 直体 d，横只覆盖符号
 \newcommand{\emidiff}[1]{d\emvec{#1}} % 斜体 d，横只覆盖符号
@@ -205,4 +198,3 @@ W.mkdir(parents=True,exist_ok=True)
 (DEST/'em-highlight-formulas.html').write_text('\n'.join(out),encoding='utf-8')
 (W/'em-highlights.tex').write_text('\n'.join(T)+'\n',encoding='utf-8')
 print(f'{len(forms)} cards; {green} green; {len(M)} distinct rendered expressions; pages {rr}/{tt}; wrote HTML + .tex only.')
-

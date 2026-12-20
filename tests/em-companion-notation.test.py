@@ -28,7 +28,7 @@ for prefix,counts in (('ppt',expected),('em-math-preview-',previews)):
         for occurrence in found:
             label,tex,ref=occurrence.groups()
             tex=unescape(tex);label=unescape(label)
-            assert ref in symbols and tex.replace(r'\emvec{',r'\bar{').replace(r'\emunit{',r'\hat{').replace(r'\emdiff{',r'\overline{\mathrm d ')==label
+            assert ref in symbols and tex.replace(r'\emvec{',r'\overline{').replace(r'\emunit{',r'\hat{').replace(r'\emdiff{',r'\overline{\mathrm d ')==label
             node=symbols[ref]
             # A symbol already maps its negative math baseline into a viewport.
             # Reapplying its negative y to the outer SVG puts its ink below the
@@ -44,13 +44,13 @@ for prefix,counts in (('ppt',expected),('em-math-preview-',previews)):
                 if x.tag.endswith('use'):
                     assert x.get('{http://www.w3.org/1999/xlink}href','')[1:] in glyphs
             assert r'\emvec{0}' not in tex and r'\emdiff{r}' not in tex
-            # A full-width overline and a font's narrow fixed macron must both
+            # A narrow fixed macron and the old manually inset horizontal rule must
             # fail: this is the reported defect, not just a count of accents.
             witness=re.fullmatch(r'\\emvec\{([AEr])\}',tex)
             if witness:
                 rule=next(e for e in leaves if e.tag.endswith('svg') and e.get('width'))
                 ratio=float(rule.get('width'))/float(node.get('viewBox').split()[2])
-                assert .79<=ratio<=.94,(tex,ratio)
+                assert .96<=ratio<=1.04,(tex,ratio)
                 width_witnesses.add(witness[1])
             # Each semantic accent has an actual SVG accent over its base.
             movers=[x for x in leaves if x.get('data-mml-node')=='mover']

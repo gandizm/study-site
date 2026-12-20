@@ -54,6 +54,20 @@
   "assignments": [
     {
       "subject": "em",
+      "title": "第四次作业 · 平面波的反射与折射",
+      "url": "em-hw4-answers.html",
+      "published_on": "2026-12-20",
+      "description": "教材第194–196页十题。手抄主解与逐题辅导分开，可直接跳转任课老师的第六章原课件。",
+      "action": "打开十题可抄答案",
+      "links": [
+        {
+          "label": "逐题辅导与示意图",
+          "url": "em-hw4.html"
+        }
+      ]
+    },
+    {
+      "subject": "em",
       "title": "第12、13周 · 平面波、损耗与极化",
       "url": "em-week1213-homework.html",
       "published_on": "2026-12-12",

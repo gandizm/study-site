@@ -54,7 +54,7 @@ const questions=[
 ];
 const sourceNote='钟顺时《电磁场与波》第2版（2015），ISBN 9787302389484。页码区分印刷页、PDF文件页与PPT物理页。本页提供核对后的题目条件转述、原创题解和自绘示意，不公开教材扫描页。';
 const head=(title,extra='')=>`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="第10—11周电磁场六题：分离变量、相量、复 Maxwell 方程与复坡印廷矢量。教材原题、可抄答案、详细推导及原PPT。"><title>${title}</title><link rel="stylesheet" href="/study-site/homework-20261028.css"><link rel="stylesheet" href="/study-site/em-energy-wedge.css"><link rel="stylesheet" href="/study-site/em-week1011.css?v=20261129"></head><body${extra}><main id="top">`;
-const notationNote='<aside class="em-note"><strong>符号与相量约定</strong><p>矢量在主字母上方加短横线，单位方向只加尖帽；下标和撇号放在横线外。第5章相量保留圆点。5.3-2 用峰值（最大值）相量，平均功率带 ½；5.3-4 用有效值相量，不再乘 ½。</p></aside>';
+const notationNote='<aside class="em-note"><strong>符号与相量约定</strong><p>矢量在主字母上方加与字母同宽的横线，单位方向只加尖帽；下标和撇号放在横线外。第5章相量保留圆点。5.3-2 用峰值（最大值）相量，平均功率带 ½；5.3-4 用有效值相量，不再乘 ½。</p></aside>';
 (async()=>{
  let bodies='',answers='';
  for(const q of questions){

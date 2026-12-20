@@ -1,0 +1,8 @@
+/* The visible ink is the unmodified output of MathJax TeX/NewCM; semantic MathML
+   remains in the accessibility tree. No manual bar crop, offset or hat scaling. */
+.em-canonical{position:relative}
+.em-canonical>.em-semantic{position:absolute!important;left:0;top:0;clip-path:inset(50%);height:1px!important;width:1px!important;overflow:hidden!important;white-space:nowrap}
+.em-canonical-display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.24em 0 .32em}
+.em-drawn mjx-container{display:inline-block}.em-drawn mjx-container>svg{display:inline;max-width:none;overflow:visible}
+.em-canonical-display .em-drawn{display:block;min-width:min-content}.em-canonical-display mjx-container{margin:0}
+@media print{.em-canonical-display{overflow:visible}}

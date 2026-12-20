@@ -157,8 +157,10 @@ def install(path):
     path.write_text(text)
 
 if __name__ == '__main__':
-    # Install reviewed, same-origin formula glyphs only into the 7 EM chapter
-    # readers and their excerpts, before the usual navigation-only pass.
+    # Install verified same-origin mathematical glyphs in the course notebook,
+    # seven readers/excerpts and second chapter before the navigation pass.
+    subprocess.run(['node', str(ROOT / 'scripts/compose-em-native-math.cjs')], check=True)
+    subprocess.run(['node', str(ROOT / 'scripts/compose-em-legacy-ch2.cjs')], check=True)
     subprocess.run(['node', str(ROOT / 'scripts/compose-em-companion-notation.cjs')], check=True)
     subprocess.run(['python3', str(ROOT / 'tests/em-companion-notation.test.py')], check=True)
     homepage = home()
@@ -175,5 +177,6 @@ if __name__ == '__main__':
     for path in sorted(SITE.rglob('*.html')):
         if not is_preview(path.relative_to(SITE)):
             install(path); count += 1
+    subprocess.run(['python3',str(ROOT/'tests/em-native-accents-hw4.test.py')],check=True)
     print(f'Rendered two homepages, {len(SUBJECTS)} subject homework sections and {count} subject-only navigation bars.')
 

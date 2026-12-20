@@ -4,45 +4,45 @@
   "files": [
     {
       "target": "site/em-week1011-homework.html",
-      "bytes": 1334516,
-      "sha256": "09a6fcc9629e45f98fdd9d7fbea122209b86a7f4207541574b01ba290e483fed",
+      "bytes": 1325242,
+      "sha256": "e14f888013c29fd89072f72ca921f936aec13668fc78800f0490fe46deba333b",
       "chunks": [
         {
           "file": "em-week1011-homework.html.001.b64",
           "bytes": 65536,
-          "sha256": "4b9abda60f6d7adfc2dc7f1dd8f75f4c759e9296c58380f1eeec0f5d5f3ae0c5"
+          "sha256": "df9dddbb29048e4638c394d8ab8d872e80affaf1e4f4b62278791c2ce2c5e17c"
         },
         {
           "file": "em-week1011-homework.html.002.b64",
           "bytes": 65536,
-          "sha256": "0c6b0ad2d40adf5dac6445cc18da6384bc52f7da1dbb00bc2d4e5059bab06678"
+          "sha256": "3f90ad4b334892a4ed2057eeb9c0d5acb1047ef9d0f47c2e09e3ac663fda293c"
         },
         {
           "file": "em-week1011-homework.html.003.b64",
           "bytes": 65536,
-          "sha256": "11cdc9297b28cf8956c886da382c3b29994330c9cd196bfcc6327018c9e5181a"
+          "sha256": "ce7be50d4ce16757693bded1dca3cb98543d35236bee0eeabe02eac6a373bd61"
         },
         {
           "file": "em-week1011-homework.html.004.b64",
-          "bytes": 21696,
-          "sha256": "1c1e714d44b0102585b067c73950ac89825ea204319dacb81657ba43977252ff"
+          "bytes": 18648,
+          "sha256": "165c59624fa0c5b2d008ddea695474d061fa7729ea3dd2b6cabbe94c9400dfaa"
         }
       ]
     },
     {
       "target": "site/em-week1011-answers.html",
-      "bytes": 548758,
-      "sha256": "1fdc3263b7def766b6a30f597a05bcd21b35fbddbf5f0353e18d2bc43f9dd37f",
+      "bytes": 540146,
+      "sha256": "4049b0cd20d42bfffb1665b700d930a042660b54aa49d0c415765f41a1a1fbfe",
       "chunks": [
         {
           "file": "em-week1011-answers.html.001.b64",
           "bytes": 65536,
-          "sha256": "a9e97bd688a7e248292d8ef0bfc112033edae8be6f23ec5faf97bba12d9ca7a3"
+          "sha256": "55af93bc0ae0ea53dbede1a16642f8f69e6449739dcb4eab06ab54807da317a9"
         },
         {
           "file": "em-week1011-answers.html.002.b64",
-          "bytes": 23792,
-          "sha256": "4887cabf27f0baaded1ab70eda6cdf150cf65f422ca3a07fe1e2297264c7c735"
+          "bytes": 22928,
+          "sha256": "09eb77ee9ae55ef90bce34d23c26a835b4b3ae5aa28184caeed571659a26258a"
         }
       ]
     }

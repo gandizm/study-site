@@ -1,7 +1,7 @@
 'use strict';
 // Zhong Shunshi, Electromagnetic Fields and Waves, 2nd ed., pp. 3-4, 59.
 // Shared by both build targets; angle/phasor marks and scalar averages are separate.
-const definitions = String.raw`\def\emvec#1{\mathord{\mkern1.15mu\overline{\mkern-1.15mu#1\mkern-.2mu}\mkern.2mu}}\def\emunit#1{\hat{#1}}\def\emdiff#1{\overline{\mathrm d #1}}`;
+const definitions = String.raw`\def\emvec#1{\overline{#1}}\def\emunit#1{\hat{#1}}\def\emdiff#1{\overline{\mathrm d #1}}`;
 const companionDefinitions = definitions;
 function typesetTex(source) {
   // Retain the published homework's semantic labels for structured consumers.
@@ -24,9 +24,8 @@ function normalizeTex(source) {
 }
 
 // Companion macros express semantics separately from the frozen two-problem release.
-// Keep the short rule on the italic nucleus (never its subscript/prime); do not
-// shorten a directed differential into a single-letter accent. A small rightward
-// optical inset follows the ink, rather than extending to the whole advance width.
+// Use the native TeX overline on the nucleus (never its subscript/prime); do not
+// shorten a directed differential into a single-letter accent. No manual kerning, scaling, or offset is applied.
 const bold = /\\(?:mathbf|boldsymbol)\s*(?:\{\s*(\\[A-Za-z]+|[A-Za-z0-9])\s*\}|(\\[A-Za-z]+|[A-Za-z0-9]))/g;
 function companionTex(source) {
   let tex = source.replace(/\\hat\s*\{\s*\\(?:mathbf|boldsymbol)\s*(?:\{\s*(\\[A-Za-z]+|[A-Za-z0-9])\s*\}|(\\[A-Za-z]+|[A-Za-z0-9]))\s*\}/g,
