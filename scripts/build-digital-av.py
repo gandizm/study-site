@@ -89,10 +89,14 @@ for ch,A in answer_files.items():
   it=qs[str(ch)][i-1];ctx=item['context'];qid=item['id']
   orig=item['question'];sour=it['p'];kind=item['type'];badge=(' homework' if kind in ('课后作业','章末练习') else ''); hw_ord+=int(kind=='课后作业')
   ans.append(f'<article id="{qid}" class="ans-item"><header><div class="ans-label"><span class="chip{badge}">{H(kind)}</span><span>题号 {ch:02}-{i:02}</span>{(f"<span>作业汇总编号 {hw_ord}</span>" if kind=="课后作业" else "")}</div><h2><span class="context">[{H(ctx)}]</span> {H(orig)}</h2><a class="source-page" href="{rd(ch,sour)}">原题 PDF P{sour} ↗</a><a class="ix-back" href="digital-av-index.html?ch={ch}#{qid}">回到索引</a></header><section class="exam-answer"><h3>考试可直接答</h3>{prose(item["short"])}')
+  if item.get('figure'):
+   z=item['figure'];assert (SITE/z['src']).is_file()
+   ans.append(f'<figure class="answer-figure{(" question-crop" if z["src"].endswith(".webp") else "")}"><a href="{H(z["src"])}" aria-label="查看完整图示"><img loading="lazy" src="{H(z["src"])}" alt="{H(z["alt"])}"></a><figcaption>{H(z["caption"])} <a href="{H(z["src"])}">放大图示 ↗</a></figcaption></figure>')
   if item.get('flow'):ans.append('<div class="ans-flow">'+''.join(f'<span>{H(t)}</span>'+(' <b aria-hidden="true">→</b> ' if j<len(item['flow'])-1 else '') for j,t in enumerate(item['flow']))+'</div><p class="flow-note">按需接入：存储与检索；处理与分析。</p>')
   ans.append('</section><details class="ans-deep"><summary>理解与分析　<span>含易错点及课件证据</span></summary>')
   for title,body in item['explanation']:ans.append(f'<section class="deep-block"><h3>{H(title)}</h3><p>{H(body)}</p></section>')
-  ans.append(f'<aside class="ans-caveat"><strong>答题注意</strong><p>{H(item["caveat"])}</p></aside></details><p class="ans-evidence">课件依据：'+ ' · '.join(rl(ch,p,f'P{p}') for p in item['source'])+'</p></article>')
+  related=''.join(' · '+rl(x['ch'],x['p'],x['label']) for x in item.get('related_sources',[]))
+  ans.append(f'<aside class="ans-caveat"><strong>答题注意</strong><p>{H(item["caveat"])}</p></aside></details><p class="ans-evidence">课件依据：'+ ' · '.join(rl(ch,p,f'P{p}') for p in item['source'])+related+'</p></article>')
  ans.append('</main><script defer src="digital-av-answer.js"></script>')
  (SITE/f'digital-av-answers-{ch:02}.html').write_text(close(''.join(ans)))
 
