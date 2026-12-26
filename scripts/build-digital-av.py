@@ -68,7 +68,7 @@ for ch,(name,n,sections,*other) in enumerate(chapters,1):
    for i,it in rr:
     qid=f'q{ch:02}-{i:02}';context=CTX[str(ch)][i-1];qt=it['q']
     # The directly copied first lecture headings are the short text appearing on P19.
-    if ch in answer_files:qt=answer_files[ch][i-1]['question']
+    if ch in answer_files:qt=answer_files[ch][i-1]['question'];context=answer_files[ch][i-1]['context']
     source=it['p'];kind=it['t'];tag=codes[kind];answer=(f'<a class="answer-link" href="digital-av-answers-{ch:02}.html#{qid}">答案 ↗</a>' if ready else '<span class="pending">待整理</span>')
     idx.append(f'<li id="{qid}" class="ix-question" data-t="{H(kind)}" data-ready="{str(ready).lower()}"><div class="ix-qnum"><b>{ch:02}-{i:02}</b><span class="kind {("hw" if kind in ("课后作业","章末练习") else "")}" title="{H(kind)}">{tag}</span></div><div class="ix-qtext"><span class="context">[{H(context)}]</span><span class="original">{H(qt)}</span></div><div class="ix-qlinks"><a class="source-page" href="{rd(ch,source)}">P{source} ↗</a>{answer}<span class="paper-page">答页 <b>—</b></span></div></li>')
    idx.append('</ol></details>')
