@@ -3,12 +3,13 @@
   "homepage_policy": "Only the newest published assignment appears on the homepage; corrections do not make an old assignment new.",
   "subjects": [
     {
-      "id": "network",
-      "name": "计算机网络",
-      "url": "network.html",
-      "label": "COMPUTER NETWORKS",
-      "description": "网络基础、排队论、物理层、链路层、网络层与无线应用。",
-      "scope": "作业归档 · 课件伴读 · 知识图谱"
+      "id": "digital-av",
+      "name": "数字视音频技术与应用A",
+      "url": "digital-av.html",
+      "label": "DIGITAL VIDEO & AUDIO",
+      "description": "从采集、压缩和复用到实际系统，按题目回看课件原页。",
+      "scope": "8 份课件 · 课堂问题与作业索引 · 6 项项目要求",
+      "tab": "数字视音频"
     },
     {
       "id": "communications",
@@ -16,15 +17,8 @@
       "url": "communications.html",
       "label": "COMMUNICATION PRINCIPLES",
       "description": "从时域与频域基础，到模拟调制、数字化与数字传输。",
-      "scope": "作业带做 · 第5—7章辅导 · 原页伴读"
-    },
-    {
-      "id": "dsp",
-      "name": "数字信号处理",
-      "url": "dsp.html",
-      "label": "DIGITAL SIGNAL PROCESSING",
-      "description": "离散信号、傅里叶分析与数字滤波，按两遍路线学习。",
-      "scope": "重绘辅导 · 教材对照 · 原PPT与旧进度"
+      "scope": "作业带做 · 第5—7章辅导 · 原页伴读",
+      "tab": "通原"
     },
     {
       "id": "em",
@@ -32,7 +26,17 @@
       "url": "ppt.html",
       "label": "ELECTROMAGNETICS",
       "description": "矢量分析、场的基本方程、静电边值与电磁波。",
-      "scope": "作业多解 · 330页伴读 · 章节复习"
+      "scope": "作业多解 · 330页伴读 · 章节复习",
+      "tab": "电磁场"
+    },
+    {
+      "id": "network",
+      "name": "计算机网络",
+      "url": "network.html",
+      "label": "COMPUTER NETWORKS",
+      "description": "网络基础、排队论、物理层、链路层、网络层与无线应用。",
+      "scope": "作业归档 · 课件伴读 · 知识图谱",
+      "tab": "计网"
     },
     {
       "id": "data-structures",
@@ -40,7 +44,17 @@
       "url": "data-structures.html",
       "label": "DATA STRUCTURES",
       "description": "线性表、栈与队列、数组、树、图、查找和排序。",
-      "scope": "作业图解 · 独立答案 · 8章原课件"
+      "scope": "作业图解 · 独立答案 · 8章原课件",
+      "tab": "数据结构"
+    },
+    {
+      "id": "dsp",
+      "name": "数字信号处理",
+      "url": "dsp.html",
+      "label": "DIGITAL SIGNAL PROCESSING",
+      "description": "离散信号、傅里叶分析与数字滤波，按两遍路线学习。",
+      "scope": "重绘辅导 · 教材对照 · 原PPT与旧进度",
+      "tab": "DSP"
     },
     {
       "id": "party-school",
