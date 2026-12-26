@@ -53,6 +53,20 @@
   ],
   "assignments": [
     {
+      "subject": "communications",
+      "title": "第七章 · 数字频带传输五题",
+      "url": "communications-ch7-answers.html",
+      "published_on": "2026-12-26",
+      "description": "7.8.1、4、6、7、10：四种已调波、两种差分规则、2ASK门限与四种系统的输入功率。附原题图、手写答案及逐题辅导。",
+      "action": "打开简洁手写答案",
+      "links": [
+        {
+          "label": "逐题学习辅导",
+          "url": "communications-ch7-homework.html"
+        }
+      ]
+    },
+    {
       "subject": "em",
       "title": "第四次作业 · 平面波的反射与折射",
       "url": "em-hw4-answers.html",
