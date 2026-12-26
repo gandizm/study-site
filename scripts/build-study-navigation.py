@@ -68,7 +68,7 @@ def homework(subject):
     items = sorted((a for a in CATALOG['assignments'] if a['subject'] == subject), key=publication_key, reverse=True)
     out = '<section class="study-section" id="homework"><div class="study-section-heading"><h2>作业</h2><p>按作业批次排列，旧题保留在本科目</p></div>'
     if not items and subject == 'digital-av':
-        out += '<p class="study-empty">课件明确布置的43题与第3章5道章末练习已按来源页整理，不作为首页的新作业批次。</p><p><a href="digital-av.html?view=homework#questions">查看课后作业与章末练习 →</a></p>'
+        out += '<p class="study-empty">课件明确布置的43题与第3章5道章末练习已按来源页整理，不作为首页的新作业批次。</p><p><a href="digital-av-index.html?view=homework">查看课后作业与章末练习 →</a></p>'
     elif not items:
         out += '<p class="study-empty">目前没有独立的指定作业页。辅导中的代表例题与自测仍在对应章节，不把它们算成新作业。</p>'
     else:
