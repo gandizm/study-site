@@ -67,6 +67,20 @@
   ],
   "assignments": [
     {
+      "subject": "network",
+      "title": "第四章 · 网络层作业（3）：路由选择",
+      "url": "network-ch4-routing-answers.html",
+      "published_on": "2026-12-27",
+      "description": "两题：从 A 用 Dijkstra 画通路树、写路由表；从 B、A、D 的距离向量更新 C 的路由表。附作业原图。",
+      "action": "打开两题可抄答案",
+      "links": [
+        {
+          "label": "逐题学习辅导",
+          "url": "network-ch4-routing-homework.html"
+        }
+      ]
+    },
+    {
       "subject": "communications",
       "title": "第七章 · 数字频带传输五题",
       "url": "communications-ch7-answers.html",
