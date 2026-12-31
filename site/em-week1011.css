@@ -12,3 +12,13 @@
 .em-answer-only .em-section > p{font-size:1rem;margin:10px 0 0}
 @media(max-width:550px){.em-foundations{padding:14px}}
 @media print{.em-copy-link,.em-answer-only .em-section > p,.em-answer-only .em-roadmap{display:none!important}.em-foundations{background:white;border-color:#999}}
+
+/* EM 3.7: a self-contained question before every solution; primary proof stays open. */
+.em-question-stem{border-left:3px solid #387370;padding:1px 14px 6px;margin:14px 0;background:#f6faf9}
+.em-question-stem h2{margin:8px 0 10px!important;font-size:1.14rem}
+.em-step-nav{display:flex;gap:.4rem .7rem;flex-wrap:wrap;margin:0 0 1em}
+.em-step-nav a{color:#165f62;text-underline-offset:3px}
+.em-body h3[id],.em-body h4[id]{scroll-margin-top:5rem}
+.em-body h4[id]{margin:1.8em 0 .4em;line-height:1.5;font-size:1.1rem;color:#155551}
+@media(max-width:550px){.em-question-stem{padding:1px 9px 4px}.em-step-nav{line-height:1.8}}
+@media print{.em-step-nav{display:none}.em-question-stem{background:white}.em-question-stem h2,.em-body h4[id]{break-after:avoid}}

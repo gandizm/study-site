@@ -87,3 +87,20 @@ js=(S/'em-week1011.js').read_text()
 assert not any(x in js for x in ['localStorage','sessionStorage','indexedDB','fetch(','XMLHttpRequest','window.open'])
 assert (S/'em-week1011-answers.txt').read_text().count('【')==6
 print('PASS: six sourced solutions, accessible static SVGs, original diagrams, both boundary-value checks, four phasor conversions, peak/RMS and complex-power checks, no scans or progress writes.')
+
+# The two separation-of-variables problems must stand alone in both supported views.
+for mode in ('homework','answers'):
+ page=(S/f'em-week1011-{mode}.html').read_text()
+ sections=dict(re.findall(r'<article class="em-section" id="(q\d+)">(.*?)</article>',page,re.S))
+ for q in ('q372','q373'):
+  body=sections[q]
+  assert body.index('class="em-body em-question-stem"')<body.index(f'assets/em-week1011/{q}-boundary.svg')
+  assert body.index(f'assets/em-week1011/{q}-boundary.svg')<body.index('class="em-foundations"' if mode=='homework' else 'class="em-answer"')
+  assert '3.28' in sections['q372'] and '3-5' in sections['q373']
+  if mode=='homework':
+   steps={'q372':('separate','project','integrate','recover'),'q373':('separate','constants','match','field','charge')}[q]
+   assert all(f'id="{q}-{step}"' in body and f'href="#{q}-{step}"' in body for step in steps)
+   assert body.index(f'id="{q}-steps"')<body.index('<details>')
+   assert body.count('data-tex=')>=90
+  else:
+   assert f'em-week1011-homework.html#{q}-steps' in body

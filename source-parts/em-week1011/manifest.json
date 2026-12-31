@@ -4,45 +4,55 @@
   "files": [
     {
       "target": "site/em-week1011-homework.html",
-      "bytes": 1325242,
-      "sha256": "e14f888013c29fd89072f72ca921f936aec13668fc78800f0490fe46deba333b",
+      "bytes": 2824809,
+      "sha256": "2c1f52b250ac2ef5892e47ac5b6df6894494bfa4acc531e4aec378b99c746674",
       "chunks": [
         {
           "file": "em-week1011-homework.html.001.b64",
           "bytes": 65536,
-          "sha256": "df9dddbb29048e4638c394d8ab8d872e80affaf1e4f4b62278791c2ce2c5e17c"
+          "sha256": "262e395b81cff98df1f20fb39ff1cdafed6d2dd291446467a62c334931f5f752"
         },
         {
           "file": "em-week1011-homework.html.002.b64",
           "bytes": 65536,
-          "sha256": "3f90ad4b334892a4ed2057eeb9c0d5acb1047ef9d0f47c2e09e3ac663fda293c"
+          "sha256": "0e05e247c49801ad50f77ce624a3819f03154bec4746b12e0e206c8d0aaf1570"
         },
         {
           "file": "em-week1011-homework.html.003.b64",
           "bytes": 65536,
-          "sha256": "ce7be50d4ce16757693bded1dca3cb98543d35236bee0eeabe02eac6a373bd61"
+          "sha256": "ff93d07d6667352c1e7c1a849ac3aabae9f42a61155077df5b616ca140b70506"
         },
         {
           "file": "em-week1011-homework.html.004.b64",
-          "bytes": 18648,
-          "sha256": "165c59624fa0c5b2d008ddea695474d061fa7729ea3dd2b6cabbe94c9400dfaa"
+          "bytes": 65536,
+          "sha256": "6029db423ae64649aeef95bf9013aa4333871a7eb48f84b6bd8a7cb8df6ec502"
+        },
+        {
+          "file": "em-week1011-homework.html.005.b64",
+          "bytes": 65536,
+          "sha256": "0a0a74892f4f20f6b625132503a4a8cb2896f3a4e73da035bf664b87716fd57b"
+        },
+        {
+          "file": "em-week1011-homework.html.006.b64",
+          "bytes": 64140,
+          "sha256": "fc9951b41fd774877f1d9621335e30e2a6da8dfe36324d50cf380147fe6068f5"
         }
       ]
     },
     {
       "target": "site/em-week1011-answers.html",
-      "bytes": 540146,
-      "sha256": "4049b0cd20d42bfffb1665b700d930a042660b54aa49d0c415765f41a1a1fbfe",
+      "bytes": 763106,
+      "sha256": "9413b25f69ad107de718691f46ecfe26cf5cfbd15ab07695ceb24607678d8dc3",
       "chunks": [
         {
           "file": "em-week1011-answers.html.001.b64",
           "bytes": 65536,
-          "sha256": "55af93bc0ae0ea53dbede1a16642f8f69e6449739dcb4eab06ab54807da317a9"
+          "sha256": "ce0ce0d4f542a6b6a998479f6f83f0ffa47c737c198b660c4b8b15190564e1c3"
         },
         {
           "file": "em-week1011-answers.html.002.b64",
-          "bytes": 22928,
-          "sha256": "09eb77ee9ae55ef90bce34d23c26a835b4b3ae5aa28184caeed571659a26258a"
+          "bytes": 55328,
+          "sha256": "1fb17e5e5042d692e195c41f71c9185457854c6163460c1f4daa44fb7010f4d8"
         }
       ]
     }
