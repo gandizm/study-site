@@ -26,7 +26,10 @@ for f in ['em-week1011-homework.html','em-week1011-answers.html']:
   assert section.count('data-tex=')>=3, (f,q,'missing equations')
   has_foundation='class="em-foundations"' in section
   has_answer='class="em-answer"' in section
-  if learning:
+  if learning and q in ('q372','q373'):
+   assert not has_foundation and not has_answer
+   assert '<summary>方法' not in section and f'em-week1011-answers.html#{q}' in section
+  elif learning:
    assert has_foundation and not has_answer, (f,q,'learning and copy not separated')
    assert section.count('<summary>方法一')==1 and section.count('<summary>方法二')==1, (f,q,'missing two methods')
    assert f'em-week1011-answers.html#{q}' in section
@@ -41,7 +44,7 @@ for f in ['em-week1011-homework.html','em-week1011-answers.html']:
  assert '9787302389484' in t and '有效值' in t and '最大值' in t
  assert not re.search(r'<(?:p|li|h[1-6])[^>]*>[^<]*\\[\[(]',t)
  if f.endswith('homework.html'):
-  assert len(p.details)>=15
+  assert len(p.details)>=8
   assert all('open' not in d for d in p.details if 'study-subject-menu' not in d.get('class',''))
 for q in IDS:assert (R/f'docs/em-week1011/{q}.md').exists()
 for q in ['q372','q373']:ET.parse(S/f'assets/em-week1011/{q}-boundary.svg')
@@ -95,12 +98,15 @@ for mode in ('homework','answers'):
  for q in ('q372','q373'):
   body=sections[q]
   assert body.index('class="em-body em-question-stem"')<body.index(f'assets/em-week1011/{q}-boundary.svg')
-  assert body.index(f'assets/em-week1011/{q}-boundary.svg')<body.index('class="em-foundations"' if mode=='homework' else 'class="em-answer"')
+  first=f'id="{q}-steps"' if mode=='homework' else 'class="em-answer"'
+  assert body.index(f'assets/em-week1011/{q}-boundary.svg') < body.index(first)
+  for title in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数'):assert body.count(title)==1
+  assert [body.index(title) for title in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数')]==sorted(body.index(title) for title in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数'))
+  assert all('由 BC('+i+')' in body for i in 'abcd')
   assert '3.28' in sections['q372'] and '3-5' in sections['q373']
+  for formula in ([r'F_m',r'I_1',r'I_2',r'F_n',r'sin(kh)'] if q=='q372' else [r'Y^\prime(b)',r'F_2',r'E_x',r'E_y',r'\rho_s']):assert formula in body
   if mode=='homework':
    steps={'q372':('separate','project','integrate','recover'),'q373':('separate','constants','match','field','charge')}[q]
-   assert all(f'id="{q}-{step}"' in body and f'href="#{q}-{step}"' in body for step in steps)
-   assert body.index(f'id="{q}-steps"')<body.index('<details>')
-   assert body.count('data-tex=')>=90
+   assert all(f'id="{q}-{step}"' in body for step in steps)
   else:
    assert f'em-week1011-homework.html#{q}-steps' in body

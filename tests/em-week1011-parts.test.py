@@ -16,7 +16,8 @@ verified = module.read_verified(parts)
 assert len(verified) == 2
 lesson = dict(verified)['site/em-week1011-homework.html']
 copy = dict(verified)['site/em-week1011-answers.html']
-assert lesson.count(b'class="em-foundations"') == 6
+assert lesson.count(b'class="em-foundations"') == 4
+assert all(lesson.count(t.encode()) == 2 and copy.count(t.encode()) == 2 for t in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数'))
 assert b'class="em-foundations"' not in copy
 assert copy.count(b'<section class="em-answer"') == 6
 assert lesson.count(b'data-tex=') > copy.count(b'data-tex=') > 0

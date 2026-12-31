@@ -27,10 +27,12 @@ Use mathjax-full@3.2.2 and marked@16.4.2 via NODE_PATH, then run:
     node tests/em-week1011-ui.test.cjs
     python3 tests/study-navigation.test.py
 
-Commit reviewed compressed parts, not reconstructed HTML. The publication workflow uses only standard Python/Node to verify and reconstruct frozen assets. The tutoring page has six default-visible foundations sections and at least two distinct solution routes per question. The hand-copy page uses only the six answer sections, with equivalent compact plain text available. The verifier checks section-level math and distinct teaching/answer page structure instead of freezing formula counts. The homepage uses the first-publication date and optional same-day timestamp; editing an old assignment must not change those fields.
+Commit reviewed compressed parts, not reconstructed HTML. The publication workflow uses only standard Python/Node to verify and reconstruct frozen assets. The two chapter-3 sections use the teacher’s four headings and a single proof. Each of the other four sections retains its foundations and alternative methods. The hand-copy page uses only the six answer sections, with equivalent compact plain text available. The verifier checks section-level math and distinct teaching/answer page structure instead of freezing formula counts. The homepage uses the first-publication date and optional same-day timestamp; editing an old assignment must not change those fields.
 
 Local browser QA covered the 390px viewport (no body overflow), desktop formula rendering and diagrams, all-fold expand/collapse, six-question copy context, dismissal/refocus and the RMS phasor notation. No learning progress or LMS submission was changed.
 
 ## 3.7 revision
 
 The two separation-of-variables exercises show the complete problem data, proof target/subquestions and the existing redrawn diagrams on both the lesson and copy pages. The primary derivations are always visible in the lesson; their step anchors link from the copy version. Do not remove the `<!-- end-question -->` marker that lets the renderer share the same question statement.
+
+The chapter-3 pages follow teacher slides P18–20: (a) B.C., (b) Eq., (c) separated solution, (d) constants. BC(a/b/c/d) label y=0, y=b, x=0, x=a. The first exercise projects the two pieces onto a sine basis; the second compares a single sine mode. Figures, printable copy and plain text use the same labels.

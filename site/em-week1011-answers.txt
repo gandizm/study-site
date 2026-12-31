@@ -2,22 +2,37 @@
 钟顺时《电磁场与波》第2版，印刷104—105、161—162页。
 手写时：矢量字母顶上加与字母同宽的横线，单位方向加尖帽，复相量加圆点；sh 为双曲正弦，ch 为双曲余弦。
 
-【3.7-2】教材第104页：题图3-4的矩形管截面 0≤x≤a、0≤y≤b，内为空气。左、上、下壁接地。将右壁 x=a 的恒电位 U₀ 改成 f(y)=U₀ y/b（下半段）、U₀(1−y/b)（上半段），中点连续取 U₀/2。证明：
-φ=(4U₀/π²)Σₙ₌₁,₃,₅,… [sin(nπ/2)/n²]·[sh(nπx/b)/sh(nπa/b)]·sin(nπy/b)。
-解：φₓₓ+φᵧᵧ=0，设 φ=XY。x 向为双曲型、y 向为三角型。上下两壁 Y(0)=Y(b)=0 给 kₙ=nπ/b、Yₙ∝sin(kₙy)，左壁 X(0)=0 给 Xₙ∝sh(kₙx)。把右壁展开为 ΣKₙsin(kₙy)。
-两边同乘第 n 个正弦积分，异阶为0，同阶为 b/2。记 k=kₙ、h=b/2，
-Kₙ=(2/b)∫₀ᵇf(y)sin(ky)dy=(2U₀/b²)[∫₀ʰ y sin(ky)dy+∫ₕᵇ(b−y)sin(ky)dy]。
-前一段=−h cos(kh)/k+sin(kh)/k²，后一段=h cos(kh)/k+[sin(kh)−sin(kb)]/k²。
-相加，用 kb=nπ，故 Kₙ=4U₀sin(nπ/2)/(n²π²)。代入 φ=ΣₙKₙ[sh(kₙx)/sh(kₙa)]sin(kₙy)，偶数项为零，即为待证式。
-从手稿的 AₙDₙ 到完整积分：https://gandizm.github.io/study-site/em-week1011-homework.html#q372-steps
+【3.7-2】教材第104页，图3-4（“题3.28”指3.7-1）。矩形截面0≤x≤a、0≤y≤b。x=0、y=0、y=b接地；将x=a处的电位改为 f(y)=U₀ y/b（0≤y≤b/2）、U₀(b−y)/b（b/2≤y≤b）。证明下列奇数项电位级数。
+(a) B.C.　(a) φ(x,0)=0；(b) φ(x,b)=0；(c) φ(0,y)=0；(d) φ(a,y)=f(y)。
+(b) Eq.　φₓₓ+φᵧᵧ=0。
+(c) 解式　设φ=XY。X″Y+XY″=0 ⇒ X″/X=−Y″/Y=k²。Y=C cos(ky)+D sin(ky)，X=A ch(kx)+B sh(kx)。
+(d) 定常数
+BC(a) y=0：X(x)Y(0)=0 ⇒ Y(0)=C cos0+D sin0=C=0。
+BC(b) y=b：X(x)Y(b)=0 ⇒ D sin(kb)=0 ⇒ kₙ=nπ/b，n=1,2,…。
+BC(c) x=0：X(0)Y(y)=0 ⇒ X(0)=A ch0+B sh0=A=0。记 Fₙ=BₙDₙ，则 φ=ΣFₙ sh(kₙx) sin(kₙy)。
+BC(d) x=a：f(y)=ΣFₙ sh(kₙa) sin(kₙy)。同乘 sin(kₘy) 积分。异阶正弦乘积从0积分到b为0，同阶为b/2，故 (b/2)Fₘ sh(kₘa)=∫₀ᵇf(y)sin(kₘy)dy。
+令 k=kₘ、h=b/2。代分段f，积分=(U₀/b)(I₁+I₂)。
+I₁=∫₀ʰ y sin(ky)dy=[−y cos(ky)/k+sin(ky)/k²]₀ʰ=−h cos(kh)/k+sin(kh)/k²。
+I₂=∫ₕᵇ(b−y)sin(ky)dy=[−(b−y)cos(ky)/k−sin(ky)/k²]ₕᵇ=−sin(kb)/k²+(b−h)cos(kh)/k+sin(kh)/k²。
+b−h=h，sin(kb)=sin(mπ)=0，故 I₁+I₂=2sin(kh)/k²。
+(b/2)Fₘ sh(ka)=2U₀sin(kh)/(bk²) ⇒ Fₘ=4U₀sin(mπ/2)/[m²π²sh(mπa/b)]。偶数阶为0；改记m为n：
+φ=(4U₀/π²) Σ_{n=1,3,5,…} [sin(nπ/2)/n²] [sh(nπx/b)/sh(nπa/b)] sin(nπy/b)。
+逐行推导：https://gandizm.github.io/study-site/em-week1011-homework.html#q372-steps
 
-【3.7-3】教材第105页：题图3-5的矩形管内为空气，左、下壁接地，上边 ∂φ/∂y|y=b=0；右边 φ(a,y)=U₀sin(3πy/(2b))。求 (a) 管内电位、电场强度，(b) 下内壁 y=0 的面电荷密度。
-解：设 φ=XY，X=A ch(kx)+B sh(kx)，Y=C cos(ky)+D sin(ky)。左壁 X(0)=A=0，下壁 Y(0)=C=0。上壁 Y′(b)=Dk cos(kb)=0 ⇒ kₙ=(2n−1)π/(2b)。
-右壁只含第2阶正弦。令 k=3π/(2b)，得 B₂D₂=U₀/sh(ka)。
-(a) φ=U₀sh(kx)sin(ky)/sh(ka)；
-Ē=−[kU₀/sh(ka)]·[x̂ ch(kx)sin(ky)+ŷ sh(kx)cos(ky)]，Ez=0。
-(b) 下壁导体指向空气为 +ŷ，ρₛ=ε₀Eᵧ(x,0⁺)=−ε₀kU₀sh(kx)/sh(ka)，0<x<a。
-逐壁定常数与两个偏导：https://gandizm.github.io/study-site/em-week1011-homework.html#q373-steps
+【3.7-3】教材第105页，图3-5。矩形管内为空气，边界如下。求 (a) 管内电位及电场强度，(b) y=0处内壁面电荷密度。
+(a) B.C.　(a) φ(x,0)=0；(b) ∂φ/∂y|y=b=0；(c) φ(0,y)=0；(d) φ(a,y)=U₀sin[3πy/(2b)]。
+(b) Eq.　φₓₓ+φᵧᵧ=0。
+(c) 解式　φ=XY ⇒ X″Y+XY″=0 ⇒ X″/X=−Y″/Y=k²。Y=C cos(ky)+D sin(ky)；X=A ch(kx)+B sh(kx)。
+(d) 定常数
+BC(a) y=0：X(x)Y(0)=0 ⇒ Y(0)=C cos0+D sin0=C=0。
+BC(b) y=b：∂φ/∂y=X(x)Y′(y)，所以 Y′(b)=Dk cos(kb)=0 ⇒ kₙ=(2n−1)π/(2b)，n=1,2,…。
+BC(c) x=0：X(0)Y(y)=0 ⇒ X(0)=A ch0+B sh0=A=0。于是 φ=ΣFₙ sh(kₙx)sin(kₙy)，Fₙ=BₙDₙ。
+BC(d) x=a：U₀sin[3πy/(2b)]=ΣFₙ sh(kₙa)sin(kₙy)。匹配角频数 (2n−1)π/(2b)=3π/(2b) ⇒ n=2。
+第2项 F₂ sh(k₂a)=U₀ ⇒ F₂=U₀/sh(k₂a)；n≠2 的项 Fₙ sh(kₙa)=0 ⇒ Fₙ=0。
+题(a)：取 k=k₂=3π/(2b)。φ=U₀sh(kx)sin(ky)/sh(ka)；
+Eₓ=−∂φ/∂x=−kU₀ch(kx)sin(ky)/sh(ka)，Eᵧ=−∂φ/∂y=−kU₀sh(kx)cos(ky)/sh(ka)，Ez=0，Ē=x̂Eₓ+ŷEᵧ。
+题(b)：y=0，法向由导体指向空气为 +ŷ。ρₛ=ε₀Eᵧ(x,0⁺)=−ε₀kU₀sh(kx)cos0/sh(ka)=−ε₀kU₀sh(kx)/sh(ka)，0<x<a。
+逐行推导：https://gandizm.github.io/study-site/em-week1011-homework.html#q373-steps
 
 【5.1-4】
 按 F(t)=Re[Ḟe^(jωt)]，正弦对应 −j。
