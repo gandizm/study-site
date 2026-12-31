@@ -45,7 +45,7 @@ async function render(md){
   return html;
 }
 const questions=[
- {id:'q372',number:'3.7-2',title:'矩形区域 · x=a 的分段电位',pages:'印刷第104页 / PDF第121页',ppt:[['ppt3.html#p18','P18 · 边界、方程与解式'],['ppt3.html#p19','P19 · 逐项代入边界'],['ppt3.html#p20','P20 · 三角函数正交法']]},
+ {id:'q372',number:'3.7-2',title:'矩形区域 · x=a 的分段电位',pages:'印刷第104页 / PDF第121页',ppt:[['ppt3.html#p18','P18 · 边界、方程与解式'],['ppt3.html#p19','P19 · 逐项代入边界'],['ppt3.html#p20','P20 · 课件例题怎样定系数']]},
  {id:'q373',number:'3.7-3',title:'混合边界 · y=b 的导数条件',pages:'印刷第105页 / PDF第122页',ppt:[['ppt3.html#p18','P18 · 边界、方程与解式'],['ppt3.html#p19','P19 · 逐项代入边界'],['ppt3.html#p20','P20 · 比较系数法'],['ppt3.html#p23','P23 · 从电位求电场与面电荷']]},
  {id:'q514',number:'5.1-4',title:'正弦场 · 瞬时式与矢量相量',pages:'印刷第161页 / PDF第178页',ppt:[['ppt5.html#p03','第5章 P3–4 · 正弦量与复数'],['ppt5.html#p06','P6 · 复矢量'],['ppt5.html#p08','P8 · 相量小结与本题']]},
  {id:'q521',number:'5.2-1',title:'时谐场 · 复 Maxwell 方程',pages:'印刷第161页 / PDF第178页',ppt:[['ppt5.html#p10','第5章 P10 · 复 Maxwell 方程'],['ppt5.html#p13','P13 · 同型磁场例题'],['ppt5.html#p17','P17 · 复坡印廷矢量']]},

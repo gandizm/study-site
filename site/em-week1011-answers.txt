@@ -9,13 +9,15 @@
 (d) 定常数
 BC(a) y=0：X(x)Y(0)=0 ⇒ Y(0)=C cos0+D sin0=C=0。
 BC(b) y=b：X(x)Y(b)=0 ⇒ D sin(kb)=0 ⇒ kₙ=nπ/b，n=1,2,…。
-BC(c) x=0：X(0)Y(y)=0 ⇒ X(0)=A ch0+B sh0=A=0。记 Fₙ=BₙDₙ，则 φ=ΣFₙ sh(kₙx) sin(kₙy)。
-BC(d) x=a：f(y)=ΣFₙ sh(kₙa) sin(kₙy)。同乘 sin(kₘy) 积分。异阶正弦乘积从0积分到b为0，同阶为b/2，故 (b/2)Fₘ sh(kₘa)=∫₀ᵇf(y)sin(kₘy)dy。
-令 k=kₘ、h=b/2。代分段f，积分=(U₀/b)(I₁+I₂)。
+BC(c) x=0：X(0)Y(y)=0 ⇒ X(0)=A ch0+B sh0=A=0。各项相加：φ=Σ BₙDₙ sh(kₙx) sin(kₙy)（n从1到∞）。
+BC(d) x=a：f(y)=Σ Kₙ sin(kₙy)，其中 Kₙ=BₙDₙ sh(kₙa)，是边界上的正弦系数。
+教材印刷第95页例3.7-2直接用 Kₙ=(2/b)∫₀ᵇ f(y)sin(kₙy)dy；本题按第96页例3.7-3的做法分段积分。
+令 k=kₙ、h=b/2。Kₙ=(2/b){∫₀ʰ(U₀y/b)sin(ky)dy + ∫ₕᵇ[U₀(b−y)/b]sin(ky)dy}=(2U₀/b²)(I₁+I₂)。
 I₁=∫₀ʰ y sin(ky)dy=[−y cos(ky)/k+sin(ky)/k²]₀ʰ=−h cos(kh)/k+sin(kh)/k²。
 I₂=∫ₕᵇ(b−y)sin(ky)dy=[−(b−y)cos(ky)/k−sin(ky)/k²]ₕᵇ=−sin(kb)/k²+(b−h)cos(kh)/k+sin(kh)/k²。
-b−h=h，sin(kb)=sin(mπ)=0，故 I₁+I₂=2sin(kh)/k²。
-(b/2)Fₘ sh(ka)=2U₀sin(kh)/(bk²) ⇒ Fₘ=4U₀sin(mπ/2)/[m²π²sh(mπa/b)]。偶数阶为0；改记m为n：
+b−h=h，两项余弦相消；sin(kb)=sin(nπ)=0，故 I₁+I₂=2sin(kh)/k²。
+代回：Kₙ=(2U₀/b²)·2sin(kh)/k²=4U₀sin(nπ/2)/(nπ)²。
+BₙDₙ=Kₙ/sh(kₙa)。偶数阶Kₙ=0，代回管内解，只剩奇数：
 φ=(4U₀/π²) Σ_{n=1,3,5,…} [sin(nπ/2)/n²] [sh(nπx/b)/sh(nπa/b)] sin(nπy/b)。
 逐行推导：https://gandizm.github.io/study-site/em-week1011-homework.html#q372-steps
 

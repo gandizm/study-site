@@ -104,7 +104,15 @@ for mode in ('homework','answers'):
   assert [body.index(title) for title in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数')]==sorted(body.index(title) for title in ('(a) B.C.', '(b) Eq.', '(c) 解式', '(d) 定常数'))
   assert all('由 BC('+i+')' in body for i in 'abcd')
   assert '3.28' in sections['q372'] and '3-5' in sections['q373']
-  for formula in ([r'F_m',r'I_1',r'I_2',r'F_n',r'sin(kh)'] if q=='q372' else [r'Y^\prime(b)',r'F_2',r'E_x',r'E_y',r'\rho_s']):assert formula in body
+  for formula in ([r'K_n',r'I_1',r'I_2',r'B_nD_n',r'sin(kh)'] if q=='q372' else [r'Y^\prime(b)',r'F_2',r'E_x',r'E_y',r'\rho_s']):assert formula in body
+  if q=='q372':
+   # The printed textbook uses the ready-made Fourier sine coefficient before the piecewise integration.
+   assert r'K_n=\frac{2}{b}\int_0^b' in body
+   assert body.index(r'K_n=\frac{2}{b}\int_0^b') < body.index(r'I_1')
+   assert r'B_nD_n=\frac{K_n}{\operatorname{sh}(k_na)}' in body
+   assert '第95页例3.7-2' in body and 'J_{nm}' not in body
+   if mode=='homework':
+    assert '第96页例3.7-3' in body and r'A_nD_n=\frac{K_n}{e^{-k_na}-e^{k_na}}' in body
   if mode=='homework':
    steps={'q372':('separate','project','integrate','recover'),'q373':('separate','constants','match','field','charge')}[q]
    assert all(f'id="{q}-{step}"' in body for step in steps)
