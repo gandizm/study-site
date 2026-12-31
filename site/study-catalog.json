@@ -342,6 +342,20 @@
           "url": "data-structures-homework6-answers.html"
         }
       ]
+    },
+    {
+      "subject": "em",
+      "title": "第16周 · 斜入射、介质棒与电基本振子",
+      "url": "em-week16-answers.html",
+      "published_on": "2026-12-31",
+      "description": "6.4-2、6.4-3、7.2-3：教材原题、手写答案和分步推导，附题图 6-5 及老师课件逐页回看。",
+      "action": "打开三题可抄答案",
+      "links": [
+        {
+          "label": "看三题逐步解析",
+          "url": "em-week16-homework.html"
+        }
+      ]
     }
   ]
 }
